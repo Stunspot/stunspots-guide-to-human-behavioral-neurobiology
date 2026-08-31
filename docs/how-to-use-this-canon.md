@@ -66,7 +66,7 @@ source_type: "source_report | compiled_pack | omnibus"
 report_code: "A-L, if applicable"
 volume: "1-4, if applicable"
 path: "repository-relative path"
-license: "CC BY-NC-SA 4.0"
+license: "CC BY 4.0"
 author: "Sam “stunspot” Walker / Collaborative Dynamics"
 ```
 

@@ -85,7 +85,7 @@ Use it for archival import, local search, or long-context systems. Avoid it in s
 canon: "Stunspot's Guide to Human Behavioral Neurobiology"
 version: "1.0"
 release_date: "2026-06-28"
-license: "CC BY-NC-SA 4.0"
+license: "CC BY 4.0"
 author: "Sam “stunspot” Walker / Collaborative Dynamics"
 pack_type: "source_report | compiled_pack | omnibus"
 report_code: "A-L if applicable"

@@ -90,7 +90,7 @@ These paths are intentionally referenced by public copy or page metadata and may
 ## Metadata Consistency Notes
 
 - `CITATION.cff`, `README.md`, `STATUS.md`, and `manifest.json` use version `1.0` and release date `2026-06-28`.
-- License is stated as `CC BY-NC-SA 4.0` in public copy and `CC-BY-NC-SA-4.0` in CFF metadata.
+- License is stated as `CC BY 4.0` in public copy and `CC-BY-4.0` in CFF metadata.
 - Author attribution is Sam “stunspot” Walker / Collaborative Dynamics.
 - No `zenodo.json` file is present in this release.
 - `COPY_CONTEXT.md` is not present; public positioning is reconstructed from the manifest, documentation pages, and sampled corpus headings/content.
