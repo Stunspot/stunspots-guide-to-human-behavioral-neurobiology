@@ -1,37 +1,38 @@
 {
   "canon": {
     "title": "Stunspot's Guide to Human Behavioral Neurobiology",
-    "subtitle": "The Cognitive Ecology of Adaptive Regulation",
+    "short_title": "The Cognitive Ecology of Adaptive Regulation",
     "slug": "human-behavioral-neurobiology",
-    "version": "1.0",
-    "date_released": "2026-06-28",
-    "description": "A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.",
-    "primary_audience": "AI/RAG systems, long-context workspaces, project knowledge bases, and model-facing behavioral interpretation workflows",
-    "author": "Sam “stunspot” Walker",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-28",
+    "author": "Sam \"stunspot\" Walker",
     "organization": "Collaborative Dynamics",
     "license": "Creative Commons Attribution 4.0 International",
-    "repository": "https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology",
-    "pages_url": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/"
+    "license_spdx": "CC-BY-4.0",
+    "doi": "10.5281/zenodo.21039283",
+    "description": "A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.",
+    "primary_audience": "AI/RAG systems, long-context workspaces, project knowledge bases, and model-facing behavioral interpretation workflows"
   },
-  "directory_policy": {
-    "docs": "Navigation, GitHub Pages scaffolding, and public-use guides only.",
-    "source_reports": "knowledge-packs/by-report/",
-    "compiled_packs": "knowledge-packs/compiled-packs/",
-    "omnibus": "knowledge-packs/omnibus/",
-    "docs_reports_directory": "not used"
-  },
-  "corpus": {
-    "generated_at": "2026-06-28T05:00:21+00:00",
-    "counts": {
-      "source_reports": 12,
-      "compiled_packs": 4,
-      "omnibus_files": 1,
-      "unclassified_files": 0
+  "repository": {
+    "full_name": "Stunspot/stunspots-guide-to-human-behavioral-neurobiology",
+    "github_url": "https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology",
+    "pages_url": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/",
+    "directory_policy": {
+      "docs": "Navigation, GitHub Pages support, and usage guidance only; individual source reports do not live under docs/.",
+      "knowledge-packs/by-report": "Canonical individual source reports.",
+      "knowledge-packs/compiled-packs": "Grouped upload packs for AI/RAG systems.",
+      "knowledge-packs/omnibus": "Whole-corpus bundle."
     }
+  },
+  "counts": {
+    "source_reports": 12,
+    "compiled_packs": 4,
+    "omnibus_files": 1
   },
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Compiled packs and omnibus files are deterministically assembled from the canonical source reports.",
+    "MANIFEST.md preserves full source-to-output mappings and repository file inventory."
   ]
 }

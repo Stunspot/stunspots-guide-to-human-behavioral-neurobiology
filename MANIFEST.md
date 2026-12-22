@@ -1,18 +1,30 @@
 # Manifest — Stunspot's Guide to Human Behavioral Neurobiology
 
-Generated: 2026-06-28T05:00:21+00:00  
-Audited: 2026-06-28  
-Source directory: Local build source directory omitted from public release. Source filenames and generated repo paths are preserved below.
+Generated: 2026-12-22T10:00:00Z  
+Public canon reconciliation pass: 2026-12-22 (v1.1)
+
 ## Citation and Archive
 
 **DOI:** https://doi.org/10.5281/zenodo.21039283  
 **Zenodo Record:** https://zenodo.org/records/21039283
 
-## Public Positioning
+## Canon Identity
 
-**The Cognitive Ecology of Adaptive Regulation.** A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.
+- Title: Stunspot's Guide to Human Behavioral Neurobiology
+- Short positioning: The Cognitive Ecology of Adaptive Regulation
+- Version: 1.1
+- Release date: 2026-12-22 (v1.0 initial public release: 2026-06-28)
+- Author attribution: Sam “stunspot” Walker / Collaborative Dynamics
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- Repository: `Stunspot/stunspots-guide-to-human-behavioral-neurobiology`
 
-This repository is a model-facing Markdown knowledge canon for AI/RAG ingestion, long-context reasoning, project knowledge bases, and source-traceable behavioral interpretation. It is human-readable, but its primary design target is AI systems that need a stable reasoning substrate for behavior under embodied, metabolic, social, cultural, digital, and systemic constraints.
+## Directory Policy
+
+- `docs/` contains GitHub Pages navigation, usage guidance, layout, and site assets.
+- `knowledge-packs/by-report/` contains the 12 canonical individual source reports.
+- `knowledge-packs/compiled-packs/` contains the 4 grouped upload packs deterministically compiled from the source reports.
+- `knowledge-packs/omnibus/` contains the whole-corpus bundle deterministically compiled from the 12 source reports.
+- Do not create `docs/reports/`; individual reports do not live under `docs/` in this repository.
 
 ## Counts
 
@@ -21,28 +33,23 @@ This repository is a model-facing Markdown knowledge canon for AI/RAG ingestion,
 - Omnibus files: 1
 - Unclassified corpus files: 0
 
-## Directory Policy
+## Top-Level Repository Files
 
-- `docs/` contains navigation, GitHub Pages scaffolding, and public-use guides.
-- `knowledge-packs/by-report/` contains the canonical individual source reports.
-- `knowledge-packs/compiled-packs/` contains grouped upload packs.
-- `knowledge-packs/omnibus/` contains the whole-corpus bundle.
-- No `docs/reports/` directory is used.
-- Hero and social-preview image references are retained as placeholders for later asset creation.
-
-## Repository Files
-
-### Top-Level Metadata and Public Copy
-
+- `.editorconfig`
+- `.gitattributes`
+- `.gitignore`
 - `README.md`
 - `LICENSE.md`
 - `CITATION.cff`
 - `CHANGELOG.md`
+- `CONTRIBUTING.md`
+- `SECURITY.md`
+- `SUPPORT.md`
 - `STATUS.md`
 - `MANIFEST.md`
 - `manifest.json`
 
-### Documentation / GitHub Pages
+## Documentation and Site Files
 
 - `docs/index.md`
 - `docs/canon-map.md`
@@ -52,45 +59,50 @@ This repository is a model-facing Markdown knowledge canon for AI/RAG ingestion,
 - `docs/_layouts/default.html`
 - `docs/assets/css/style.css`
 - `docs/assets/brand/coldwire-bg.jpg`
-
-### Referenced Image Placeholders
-
-These paths are intentionally referenced by public copy or page metadata and may be added later:
-
-- `docs/assets/brand/readme-hero.png`
 - `docs/assets/brand/pages-hero.png`
+- `docs/assets/brand/readme-hero.jpg`
+- `docs/assets/brand/readme-hero.png`
+- `docs/assets/brand/social-preview.jpg`
 - `docs/assets/brand/social-preview.png`
+- `knowledge-packs/README.md`
 
-## Source Reports
+## Repository Automation & Issue Templates (`.github/`)
 
-- `A` — `A. Field Ontology, Levels of Analysis, and Causal Boundaries.md` → `knowledge-packs/by-report/a-field-ontology-levels-of-analysis-and-causal-boundaries.md`
-- `B` — `B. Operational Epistemology, Evidence Tiers, and Causal Humility.md` → `knowledge-packs/by-report/b-operational-epistemology-evidence-tiers-and-causal-humility.md`
-- `C` — `C. Predictive Processing, Active Inference, and Allostatic Control.md` → `knowledge-packs/by-report/c-predictive-processing-active-inference-and-allostatic-control.md`
-- `D` — `D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition.md` → `knowledge-packs/by-report/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md`
-- `E` — `E. Neuromodulation, Endocrine Signaling, and Motivational Tuning.md` → `knowledge-packs/by-report/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md`
-- `F` — `F. Stress, Sleep, Immunity, and Autonomic State Dynamics.md` → `knowledge-packs/by-report/f-stress-sleep-immunity-and-autonomic-state-dynamics.md`
-- `G` — `G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint.md` → `knowledge-packs/by-report/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md`
-- `H` — `H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging.md` → `knowledge-packs/by-report/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md`
-- `I` — `I. Culture, Narrative, Ideology, and Collective Prediction Systems.md` → `knowledge-packs/by-report/i-culture-narrative-ideology-and-collective-prediction-systems.md`
-- `J` — `J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition.md` → `knowledge-packs/by-report/j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md`
-- `K` — `K. Feedback Loops, Phase Transitions, and Systemic Failure Modes.md` → `knowledge-packs/by-report/k-feedback-loops-phase-transitions-and-systemic-failure-modes.md`
-- `L` — `L. State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails.md` → `knowledge-packs/by-report/l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md`
+- `.github/workflows/line-ending-policy.yml`
+- `.github/pull_request_template.md`
+- `.github/ISSUE_TEMPLATE/config.yml`
+- `.github/ISSUE_TEMPLATE/broken-link-or-file-issue.yml`
+- `.github/ISSUE_TEMPLATE/source-quality-or-citation-note.yml`
+- `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml`
 
-## Compiled Packs
+## Source Reports (`knowledge-packs/by-report/`)
 
-- `[KNOWLEDGE] - Volume 1. A-D Foundations of Adaptive Regulation.md` → `knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`
-- `[KNOWLEDGE] - Volume 2. E-G Major Operating Domains I.md` → `knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`
-- `[KNOWLEDGE] - Volume 3. H-J Major Operating Domains II.md` → `knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`
-- `[KNOWLEDGE] - Volume 4. K-L Constraint, Breakdown, and Diagnostic Layers.md` → `knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`
+- `A` — *A. Field Ontology, Levels of Analysis, and Causal Boundaries* → `knowledge-packs/by-report/a-field-ontology-levels-of-analysis-and-causal-boundaries.md`
+- `B` — *B. Operational Epistemology, Evidence Tiers, and Causal Humility* → `knowledge-packs/by-report/b-operational-epistemology-evidence-tiers-and-causal-humility.md`
+- `C` — *C. Predictive Processing, Active Inference, and Allostatic Control* → `knowledge-packs/by-report/c-predictive-processing-active-inference-and-allostatic-control.md`
+- `D` — *D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition* → `knowledge-packs/by-report/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md`
+- `E` — *E. Neuromodulation, Endocrine Signaling, and Motivational Tuning* → `knowledge-packs/by-report/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md`
+- `F` — *F. Stress, Sleep, Immunity, and Autonomic State Dynamics* → `knowledge-packs/by-report/f-stress-sleep-immunity-and-autonomic-state-dynamics.md`
+- `G` — *G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint* → `knowledge-packs/by-report/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md`
+- `H` — *H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging* → `knowledge-packs/by-report/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md`
+- `I` — *I. Culture, Narrative, Ideology, and Collective Prediction Systems* → `knowledge-packs/by-report/i-culture-narrative-ideology-and-collective-prediction-systems.md`
+- `J` — *J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition* → `knowledge-packs/by-report/j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md`
+- `K` — *K. Feedback Loops, Phase Transitions, and Systemic Failure Modes* → `knowledge-packs/by-report/k-feedback-loops-phase-transitions-and-systemic-failure-modes.md`
+- `L` — *L. State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails* → `knowledge-packs/by-report/l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md`
 
-## Omnibus
+## Compiled Packs (`knowledge-packs/compiled-packs/`)
 
-- `[KNOWLEDGE] - Human Behavioral Neurobiology - Omnibus.md` → `knowledge-packs/omnibus/knowledge-human-behavioral-neurobiology-omnibus.md`
+- **Volume 1 (A–D)** — *Foundations of Adaptive Regulation* (`A, B, C, D`) → `knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`
+- **Volume 2 (E–G)** — *Major Operating Domains I* (`E, F, G`) → `knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`
+- **Volume 3 (H–J)** — *Major Operating Domains II* (`H, I, J`) → `knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`
+- **Volume 4 (K–L)** — *Constraint, Breakdown, and Diagnostic Layers* (`K, L`) → `knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`
 
-## Metadata Consistency Notes
+## Omnibus (`knowledge-packs/omnibus/`)
 
-- `CITATION.cff`, `README.md`, `STATUS.md`, and `manifest.json` use version `1.0` and release date `2026-06-28`.
-- License is stated as `CC BY 4.0` in public copy and `CC-BY-4.0` in CFF metadata.
-- Author attribution is Sam “stunspot” Walker / Collaborative Dynamics.
-- No `zenodo.json` file is present in this release.
-- `COPY_CONTEXT.md` is not present; public positioning is reconstructed from the manifest, documentation pages, and sampled corpus headings/content.
+- **Complete Omnibus (A–L)** → `knowledge-packs/omnibus/knowledge-human-behavioral-neurobiology-omnibus.md`
+
+## Source Authority Notes
+
+- Source reports (`knowledge-packs/by-report/`) are the canonical individual units.
+- Compiled packs and the omnibus are generated deterministically from the canonical source reports without drift.
+- `manifest.json` preserves machine-readable release metadata.

@@ -1,34 +1,29 @@
 # Status
 
-*Stunspot's Guide to Human Behavioral Neurobiology* is at **v1.0 public release**.
-
-This is a complete release package built from an existing model-authored knowledge corpus and organized for AI/RAG ingestion, long-context use, source traceability, and public reference.
+*Stunspot's Guide to Human Behavioral Neurobiology* is at **v1.1**: a reconciled, citation-cleaned, scientifically verified, and operationally unified public release of the Cognitive Ecology of Adaptive Regulation canon as a model-facing Markdown knowledge corpus.
 
 ## Release Facts
 
-- Version: 1.0
-- Release date: 2026-06-28
+- Version: 1.1
+- Release date: 2026-12-22 (initial v1.0 release: 2026-06-28)
 - Source reports: 12
 - Compiled packs: 4
 - Omnibus files: 1
-- License: Creative Commons Attribution 4.0 International
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 - Author attribution: Sam “stunspot” Walker / Collaborative Dynamics
 
-## Corpus Maturity
+## Maturity
 
-The corpus is usable as a first public canon release. The source reports are the canonical individual units. Compiled packs and the omnibus are convenience formats for AI/RAG upload, local indexing, and long-context workflows.
+This release is suitable for AI/RAG ingestion, source-level inspection, citation-aware retrieval, long-context reference, and model-facing behavioral interpretation workflows.
 
-This release is intentionally model-facing: it prioritizes stable terminology, source-to-output mapping, report sequence clarity, directory transparency, and retrieval usefulness over consumer-product smoothness.
+The corpus is intentionally dense and model-facing. All 12 source reports share consistent operational architecture (inherited foundations, core mechanism/ecology schemas, failure-mode repair tables, before/after imitation patterns, RAG-ready Canon IDs `A-MBM` through `L-UCR`, boundary discipline, source conflict maps, doctrine capsules, and curated Primary Anchor Bibliographies), unified by Report L's runtime artifact registry and selective lens-trigger routing matrix. Source reports are the canonical individual units; compiled packs and the omnibus are deterministically generated convenience formats.
 
-## Known Release Notes
+## Directory Policy
 
-- `COPY_CONTEXT.md` is not present in this repository; public positioning has been reconstructed from `MANIFEST.md`, `manifest.json`, the documentation pages, and sampled source-report/compiled-pack structure.
-- `docs/` is navigation and GitHub Pages scaffolding, not the report corpus.
-- Source reports live in `knowledge-packs/by-report/`.
-- Compiled upload packs live in `knowledge-packs/compiled-packs/`.
-- The omnibus lives in `knowledge-packs/omnibus/`.
-- Hero and social-preview image references are intentionally retained as placeholders for later asset creation.
-- No `zenodo.json` file is present in this release.
+- `docs/` contains navigation, GitHub Pages support, and human guidance.
+- `knowledge-packs/by-report/` contains the 12 canonical source reports.
+- `knowledge-packs/compiled-packs/` contains the 4 recommended upload packs.
+- `knowledge-packs/omnibus/` contains the one-file whole-corpus bundle.
 
 ## Use Boundaries
 

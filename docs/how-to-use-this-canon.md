@@ -49,8 +49,8 @@ A good assistant should:
 3. **Route behavior through constraints.** Before attributing a behavior to personality, motivation, pathology, or morality, map the affordance landscape: energy, threat, social cost, incentives, sleep, recovery, scarcity, and platform design.
 4. **Use state-trait guardrails.** A repeated state in a stable ecology is not automatically a trait. A constrained policy is not automatically a deficit.
 5. **Respect causal humility.** Do not convert population-level findings, proxy measures, or generalized mechanisms into individualized diagnosis.
-6. **Avoid folk neurochemistry.** Dopamine is not "pleasure juice." Cortisol is not "bad stress chemical." Oxytocin is not "the love molecule." The canon is allergic to that nonsense, as it should be.
-7. **Name uncertainty.** Where evidence is insufficient, say what can be responsibly inferred and what remains only a hypothesis.
+6. **Avoid folk neurochemistry and debunked neuro-myths.** Dopamine is not "pleasure juice" (it tracks reward prediction error and incentive salience). Serotonin is not "the happiness chemical." Cortisol is not "bad stress juice." Oxytocin is not "the love molecule." The "triune brain" and "left-brain vs. right-brain" tropes are retired heuristics, not evolutionary neuroanatomy.
+7. **Name uncertainty and route selectively.** Where evidence is insufficient, say what can be responsibly inferred and what remains only a hypothesis. Use Report L's Unified Canon Registry and Selective Lens-Trigger Router (`L-UCR`) to activate only the domain lenses (`A-MBM` through `L-UCR`) triggered by the case.
 
 ## For RAG / Retrieval Systems
 
@@ -60,8 +60,8 @@ Recommended retrieval metadata:
 
 ```yaml
 canon: "Stunspot's Guide to Human Behavioral Neurobiology"
-version: "1.0"
-release_date: "2026-06-28"
+version: "1.1"
+release_date: "2026-12-22"
 source_type: "source_report | compiled_pack | omnibus"
 report_code: "A-L, if applicable"
 volume: "1-4, if applicable"

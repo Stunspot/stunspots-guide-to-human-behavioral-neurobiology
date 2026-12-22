@@ -1,164 +1,231 @@
 # A. Field Ontology, Levels of Analysis, and Causal Boundaries
 
-## **Foundational Ontology: Cognition as a Scale-Free Regulatory Ecology**
+## 1. Abstract
 
-The architectural framework of human behavior cannot be sufficiently explained by isolating neurobiology, relying on folk psychology, or treating social interactions as mere decoration for neural activity. Instead, cognition must be conceptualized as a distributed, scale-free regulatory ecology. This field ontology is anchored in the Free Energy Principle (FEP) and its behavioral implementation, active inference, which formalize how adaptive self-organizing systems maintain structural, operational, and phenotypic coherence against entropic decay.1 Living organisms do not passively process environmental inputs; they exist as recursive, prediction-driven loops where the boundary between the internal architecture of the system and the external world is defined statistically rather than purely anatomically.4
-
-Under this paradigm, the primary imperative of any self-organizing entity is to minimize variational free energy, an information-theoretic bound on surprise or the negative log-evidence of the system’s generative model.4 This foundational imperative is expressed through the coherence principle:
-
-delta A = 0
-
-This principle describes how locally bounded systems maintain homeostatic and phenotypic coherence within a wider environment under conditions of persistent uncertainty.2 Active inference extends this formulation by demonstrating that organisms minimize prediction error through two complementary pathways: perceptual inference, which updates internal beliefs to align with sampled sensory data, and active inference proper, which alters the environment through action to fulfill internal predictions.3 Action and perception are therefore fundamentally inseparable; action drives perception by selecting the sensory streams that confirm the generative model's primary assumptions.3
-
-This regulatory ecology operates across nested spatial and temporal scales, ranging from intracellular molecular cascades to macro-scale socio-cultural institutions.8 To trace the evolutionary lineage of this architecture, the computational framework can be observed in its simplest form within bacterial taxis.10 This molecular blueprint demonstrates that even single-celled organisms utilize proximal internal states indexed by basic homeostatic requirements to navigate environmental resource gradients, providing the foundational template for embodiment.10
-
-As biological systems scale in complexity, the brain's gray matter becomes partitioned into specialized cognitive and physiological homeostatic domains.10 These distinct domains are integrated dynamically through the twin mechanisms of affect and self-efficacy, utilizing the structural principle of redundancy to preserve regulatory stability across changing environments.10
-
-To optimize these processing loops, the brain implements predictive coding as a primary signal compression strategy, functioning analogously to signal processing formats such as MP3 encoding or electronic toys like the Speak & Spell.4 Rather than continuously transmitting comprehensive sensory streams, the expected features of an input signal are suppressed top-down, ensuring that only unexpected features—the prediction errors—are conveyed up the processing hierarchy.4
-
-However, given the vast number of internal and external variables an organism must navigate, inference and learning can easily become computationally intractable.4 To prevent systemic collapse, these complex computations must be continuously tested, calibrated, and modeled *in silico* or scaffolded through external configurations to ensure survival.4
-
-## **Mathematical Individuation and the Mechanics of Statistical Boundaries**
-
-The formal individuation of an adaptive system within this scale-free hierarchy is achieved through the construct of the Markov blanket.5 A Markov blanket establishes a statistical partition between the internal states of a system (mu) and its external environment (eta).5 This boundary is not a rigid physical barrier but a conditional independence framework composed of a bipartition into sensory states (s) and active states (a).5 Internal states can influence external states only via active states, and external states can influence internal states only via sensory states.5 This shielding mechanism ensures that internal states remain insulated from direct external perturbations, allowing the system to maintain its structural integrity while participating in continuous bidirectional exchanges with its niche.5
-
-This structural partitioning reveals that the boundaries of cognition are flexible and context-dependent.5 Depending on the specific focus of inquiry, the relevant Markov blanket can sit at the level of a single neuron, an entire organism's skin membrane, or an extended socio-technical system.5 Cognition is therefore defined by the variational mechanics that straddle and integrate across these boundaries rather than by any single internal locus.5
-
-When individual agents interact repeatedly within an ecology, their active and sensory states become coupled, giving rise to emergent macro-scale blankets.9 This multiscale integration is compatible with distributed cognition frameworks, demonstrating that what is traditionally categorized as "mind" extends beyond the skull into constitutive engagements with artifacts and social institutions.11
-
-| Scale of Analysis | Internal States (mu) | Sensory States (s) | Active States (a) | External States (eta) |
-| :---- | :---- | :---- | :---- | :---- |
-| **Micro (Cellular/Molecular)** | Intracellular metabolic states, nuclear signaling pathways, and flagellar motor controls.5 | Surface receptors, membrane channel configurations, and biochemical sensory gradients.5 | Actin filaments, cytoskeletal remodeling, secretory outputs, and flagellar rotation.5 | Extracellular matrix, local chemical gradients, and adjacent cellular structures.5 |
-| **Meso (Organismic/Neural)** | Hierarchical neural networks, visceromotor prediction fields, and cognitive homeostatic gray matter.7 | Afferent interoceptive, proprioceptive, and exteroceptive sensory pathways.7 | Autonomic effectors, somatic motor systems, and selected action policies.6 | Proximal physical environment, immediate sensory affordances, and physical tools.5 |
-| **Macro (Social/Eusocial)** | Internalized Regimes of Expectations, shared mental models, and colony-level prior beliefs.9 | Patterned socio-cultural signals, normative feedbacks, and local pheromone configurations.9 | Collective practices, institutional policies, and collective foraging actions.9 | Transgenerational macro-niches, physical designer environments, and ecological resource networks.17 |
-
-This structural matrix illustrates how biological optimization is replicated across disparate substrates.9 The statistical shielding provided by the Markov blanket allows systems at any scale to maintain a coherent internal model, ensuring that macro-scale collective behaviors inherit the same variational mechanics that govern micro-scale cellular dynamics.5
-
-## **Neuroenergetics, Predictive Interoception, and Allostatic Architecture**
-
-At the organismic level, the primary task of the generative model is the regulation of physiological stability, a challenge that shifts the focus from classical homeostasis to predictive allostasis.18 While homeostasis describes reactive negative feedback loops designed to keep internal parameters clamped at rigid, localized setpoints, allostasis represents feedforward control where the brain anticipates future physiological demands and adapts parameters preemptively to match expected environmental challenges.10
-
-Proof of this predictive regulation is visible in daily physiological rhythms, such as the natural elevation of blood pressure in the morning before standing up, or the downregulation of heart rates during sleep to match reduced metabolic demands.10 These variations, rather than signifying error or failure, are explicitly designed to minimize regulatory mismatch and optimize energy expenditure across fluctuating environments.19
-
-This predictive orchestration is mediated by the distributed allostatic-interoceptive brain network, which controls the body's immune, endocrine, and autonomic systems.14 The structural baseline of this network is detailed by the Embodied Predictive Interoception Coding (EPIC) model, which integrates cortical laminar architecture with the principles of active inference.7 Less-differentiated, agranular and dysgranular visceromotor cortices within limbic regions—specifically the anterior insula and cingulate cortices—function as the origin of top-down interoceptive predictions.7
-
-These predictions cascade down to highly differentiated granular sensory cortices, such as the primary interoceptive cortex in the dorsal mid-to-posterior insula, where they are compared against ascending visceral sensations.7 The structural tension between these layers computes interoceptive prediction errors, which are either sent back up the cortical hierarchy to modify the generative model or resolved by driving autonomic effectors to alter the internal state of the body.7
-
-This architectural flow relies on precision weighting, which scales the influence of prediction errors based on their estimated reliability or inverse variance.4 Precision functions as an associative learning rate or sensory volume control; highly reliable prediction errors demand immediate belief updating, whereas low-precision signals are discounted as random environmental noise.4 The global management of this predictive loop is sustained by an integrated network architecture combining the default mode network (DMN) and the salience network (SN) through highly connected rich-club hubs, such as the midcingulate cortex and the anterior insula.15 Limbic regions within the salience network indirectly modulate the precision of incoming inputs by acting upon the reticular nucleus encircling the thalamus, thereby filtering the sensory information allowed to reach the cortex via thalamocortical pathways.15
-
-Crucially, the brain exhibits continuous structural and neurochemical plasticity across these regions in response to allostatic demands.21 While short-term challenges promote adaptive learning and growth, chronic activation of these pathways causes significant structural and molecular wear-and-tear.21 Prolonged anxiety and constant anticipation of threat drive the continuous output of allostatic biomediators, altering baseline physiological states.18
-
-Over time, this chronic strain results in epigenetic modifications, such as the permanent thickening of blood vessel walls to sustain elevated cardiac output and the down-regulation of stress hormone receptors.19 A key feature of disorders of stress adaptation is the loss of this structural resilience; however, because this plasticity is bidirectional, the reversibility of these maladaptive neural modifications underpins long-term treatment efficacy and recovery.22
-
-| Regulatory State | Mechanistic Definition | Attentional & Precision Profile | Plastic & Pathophysiological Outcomes |
-| :---- | :---- | :---- | :---- |
-| **Allostatic Accommodation** | Moment-to-moment feedforward adjustment of internal parameters to maintain stability through environmental change.18 | Dynamic tuning of sensory precision based on clear, context-specific contingencies.4 | Healthy structural and neurochemical plasticity; prompt mobilization and termination of physiological responses.22 |
-| **Allostatic Load** | Cumulative physiological and psychological burden caused by incomplete recovery or sluggish termination of allostatic responses.18 | Chronic elevation of threat-related sensory precision; heightened vigilance against potential environmental risks.22 | Subtle regional alterations in neural connectivity; initial downregulation of stress hormone receptors; elevated physiological baselines.19 |
-| **Allostatic Overload** | Exhaustion of regulatory capacity occurring when chronic challenges exceed the physiological and psychological buffering limits.13 | Central sensitization; severe distortion of interoceptive accuracy paired with pathologically fixed or aberrant precision signals.4 | Permanent vascular remodeling (e.g., thickened blood vessels); severe loss of neural resilience; development of systemic pathologies.19 |
-
-This physiological progression highlights that the internal systems of the body cannot be evaluated in isolation from external behaviors.22 Lifestyle behaviors—including diet, sleep architecture, physical exercise, and alcohol or nicotine consumption—are not merely personal choices but are dynamic components of the organism's allostatic loop, directly altering the metabolic resources available to maintain neural and somatic resilience.22
-
-## **The Metabolic Economy of Social Baselines and Eusocial Scale-Up**
-
-The human brain is an exceptionally expensive metabolic organ, consuming approximately 20% of the body’s total energy expenditure at rest.24 Because it operates almost exclusively on glucose oxidized at near-maximum rates, it possesses virtually no intrinsic metabolic reserve, meaning that managing the neural energy budget is a matter of immediate survival.24 Social Baseline Theory (SBT) addresses this constraint by demonstrating that the human brain is phylogenetically designed to assume immediate proximity to a familiar, predictable social network as its default ecological state.25 Social integration functions as a primary strategy for energy conservation through two distinct mechanics: risk distribution and load sharing.24
-
-Risk distribution reduces the individual metabolic cost of environmental vigilance.24 A coupled social group provides multiple eyes and ears to monitor for environmental dangers, allowing individual members to down-regulate costly prefrontal vigilance circuits and conserve neural resources.24 Load sharing involves the direct outsourcing of physical and cognitive tasks—such as resource gathering, collective problem solving, and mutual emotion regulation—to trusted network members.25 Secure interpersonal bonds, supported by oxytocinergic, dopaminergic, and endogenous opioid signaling, allow individual brains to treat the capacities of social partners as an extension of their own regulatory model.25
-
-Conversely, relative social isolation or perceived loneliness constitutes a direct violation of this baseline evolutionary assumption.25 When social support is absent or perceived as unreliable, the brain is forced to repatriate its outsourced regulatory functions, operating at a significantly higher individual metabolic expense.24 This metabolic shift triggers a cascade of physiological adaptations:
-
-                        │  
-                        ▼  
-[Chronic Activation of HPA Axis]  
-                        │  
-                        ▼
-
-                        │  
-                        ▼  
-[Upregulated Glucose Foraging & Upregulated Carbohydrate Craving]  
-                        │  
-                        ▼
-
-This cascade highlights that behaviors often labeled as failures of self-control, such as the elevated consumption of sugar-containing beverages by lonely individuals, are actually direct systemic compensations driven by an energy-depleted brain attempting to restore its depleted glucose reserves.24 Over a trans-temporal timeline, this chronic allostatic strain damages peripheral tissues, leading to systemic insulin resistance, cardiovascular disease, and a elevated risk for type 2 diabetes.18 What appears at a micro-level as a localized metabolic disorder is revealed at a macro-level to be a failure of social co-regulation.
-
-This multiscale Bayesian framework maps precisely onto collective biological systems, demonstrating that social co-regulation is a scale-free property of life.9 For example, the collective behavior of an ant colony can be modeled using a Partially Observable Markov Decision Process (POMDP) under active inference.8 Eusocial insect colonies operate as a unified unit of function shaped by natural selection, reflecting changes to a shared, multi-level inferential scheme.9
-
-Through stigmergic regulation, individual foragers utilize a single trail pheromone molecule to cache behavioral information directly into the environment.9 Even though each individual nestmate has highly limited access to incoming sensory information, the collective group successfully solves complex foraging problems by reading and modifying these environmental pheromone trails.9 Information-seeking and goal-seeking values are outsourced to the niche, showing how group-level optimization emerges naturally from coupled active inference agents.9
-
-## **Cultural Niche Construction, Material Culture, and the Dialectic of Entropy**
-
-To stabilize these metabolic demands over long timescales, human communities actively engineer their environments through cultural niche construction, a process where the neural niche and the environmental niche co-evolve.12 This framework rejects a naive model of the brain as an unconstrained general learning device.28 Instead, as articulated by Stanislas Dehaene’s concept of neuronal recycling, cultural practices and cognitive tools are constrained by evolutionarily pre-existing neural precursors, transforming the cognitive system through deep historical processes of enculturation.28
-
-This material entanglement is reflected in cognitive archaeology, which demonstrates that the human mind and its functions are the result of engagements with material culture rather than simply its cause.11 Artifact records serve as a "fossil trail" not just of the products of past thought (the grist), but of parts of the thinking machinery itself (the mill).11 For example, a blind man's cane does not merely provide data to the hand; it constitutively extends the man's perceptual experience through the reachability affordances it physically creates, demonstrating that tools are actively integrated into the organism's active inference loops.11
-
-Human communities scale this material integration by establishing Regimes of Expectations (ROEs), which are shared, normative frameworks that prescribe typical and admitted forms of social behavior, preferences, and values within a given community.17 ROEs organize the social world to make it highly predictable for individual agents, functioning via three core mechanisms:
-
-* **Natural Pedagogy:** Individual agents acquire ROEs during ontogeny through implicit learning biases, automatically copying, imitating, and inferring the expectations of authoritative, prestigious, or trusted in-group figures.17 This mechanism shifts policy selection from dangerous individual trial-and-error to structured, group-vetted assimilation.17  
-* **Epistemic Authority:** Environmental and social cues signaling prestige act as markers of reliability, directing the agent’s attentional resources toward high-value normative behaviors and minimizing the computational energy spent on evaluating alternative paths.17  
-* **Deontic Cues and Value:** Human environments are intentionally structured with deontic cues—physical or material markers that denote explicit social rules (e.g., traffic signals or architectural layouts).17 These cues possess deontic value, a computational property that directly shapes policy selection by dominating individual pragmatic or hedonistic utilities.17 This configuration allows the epistemic and pragmatic values of behavior to be cached directly into the material environment, which effectively "learns" and preserves the behavioral history of its denizens across transgenerational timescales.17
-
-Crucially, this regulatory ecology operates through a complex dialectic of entropy.12 While standard cultural practices are negentropic—meaning they seek to reduce entropy and maximize predictability across scales—human systems also willfully engage in entropic cultural practices.12 This deliberate engagement with uncertainty is foundational to human play, creative activities, and cultural entertainment.12 Humans regularly navigate unexpected musical patterns, laugh at unpredictable comedy punchlines, participate in games involving unpredictable dice throws or card draws, and engage in the open-ended, exploratory walking practices of the psychogeographic *dérive* (drift).12
-
-This entropic engagement is explained through the active inference model of aesthetic experience, which conceptualizes art and play as an epistemic arc composed of three parts: curiosity, epistemic action, and the "aha" experience.29 Artworks and playful behaviors intentionally construct, sustain, and manipulate uncertainty rather than rushing to immediate closure.29
-
-By navigating these controlled doses of unpredictability, the generative model refines its learning capacity, preventing the system from becoming overfitted to a static environment.12 This dialectic defuses overconfident, reductionist models by demonstrating that play, openness, and lingering uncertainty are core requirements of adaptive cognitive design.12
-
-## **Epistemic Guardrails and Cross-Level Causal Grammar**
-
-To govern the interpretation of human behavior within this interpretive constitution, explicit cross-level reasoning rules must be enforced to prevent reductionist, moralizing, or overconfident explanations. When analyzing behavioral, somatic, or psychological dysfunctions, it is an epistemic error to locate the "lesion" exclusively within a single sub-system or localized neural molecule.30 Complex phenotypic states represent multi-scale misfits across the brain-body-niche continuum, driven by suboptimal parameter settings within the generative model.6
-
-To ensure systemic rigor, the following causal grammar must be maintained:
-
-1. **Causal Claims Must Specify Statistical Insulation:** No macro-scale cultural force or social norm can directly alter internal neural states without explicitly passing through and updating the sensory and active states of the relevant Markov blankets.5 All top-down formatting must be accounted for through specific attentional, precision, or visceromotor routing mechanisms.17  
-2. **Pathology is an Inversion of Predictive Efficiency:** Biological and psychological disorders should be framed as a systemic loss of predictive flexibility—where the generative model fails to maintain allostatic variability and becomes locked in metabolically inefficient configurations.20  
-3. **Behavior is Non-Moralistic Optimization:** Maladaptive behaviors must be interpreted as the generative model's optimal, resource-constrained solution to aberrant precision weighting or depleted metabolic baselines, rather than as willful moral failures.6  
-4. **Developmental Timing Formats the Baseline Trajectory:** The impact of environmental stressors is heavily dependent on developmental stage and timing.23 Early childhood represents a period of extreme plasticity where environmental risks and parenting behaviors (such as maternal grooming patterns) directly format DNA methylation and neural development.23 These early experiences establish the foundational settings of the generative model, meaning that adult psychopathology often reflects structural adaptations optimized for early adversity but mismatched with current contexts.23
-
-| Systemic Condition | Micro-Scale Mechanism (Neural & Interoceptive) | Meso-Scale Manifestation (Organismic & Somatic) | Macro-Scale Failure (Socio-Cultural & Niche) | Prohibited Interpretive Fallacy |
-| :---- | :---- | :---- | :---- | :---- |
-| **Depression** | Loss of confidence in social contingencies; pathologically fixed prior beliefs that resist sensory updates; inaccurate precision signaling.8 | Marked reduction in active exploration; somatic energy conservation posture; flattening of interoceptive accuracy.8 | Withdrawal from social co-regulation; complete breakdown of load-sharing mechanisms, causing severe metabolic isolation.15 | **The Reductionist Synaptic Fallacy:** Framing the condition merely as a localized serotonin deficiency or chemical imbalance to be fixed entirely by manipulating low-level mechanisms.20 |
-| **Borderline Personality Features** | Rapid depletion of prefrontal metabolic resources; unstable dopamine and oxytocin dynamics.26 | Severe affect dysregulation; fragmentation of the Internal Working Model connecting prefrontal, amygdalar, and hippocampal circuits.26 | Hyper-reactivity to social cues; frantic avoidance of isolation; entrapment within chaotic, invalidating relational environments.26 | **The Moralizing Character Fallacy:** Classifying interpersonal instability as a willful character defect or manipulative behavioral choice rather than an energy-starved regulatory strategy.26 |
-| **Attention-Deficit / Hyperactivity Dynamics** | Constitutional imbalances in dopaminergic and noradrenergic supplies, causing rapid exhaustion of executive precision weighting.26 | High responsivity to environmental stimuli; behavioral hyperactivity and impulsivity driven to gain control over a randomized sensory stream.26 | Entanglement within chaotic or high-expressed-emotion (EE) environments; failure to scaffold routines via stable deontic cues.26 | **The Overconfident Linear Fallacy:** Assuming a direct, unmediated causal arrow from a single genetic locus or neurological marker straight to complex classroom or workplace behaviors.30 |
-| **Essential Hypertension** | Persistent top-down visceromotor predictions of extreme threat, overriding local baroreceptor negative feedback loops.7 | Epigenetic and structural remodeling of the vasculature, including the permanent thickening of blood vessel walls.19 | Chronic exposure to unbuffered structural or environmental stressors; complete exhaustion of allostatic accommodation capacity.18 | **The Low-Level Mechanistic Fallacy:** Treating elevated blood pressure strictly as an isolated plumbing failure, ignoring the brain's central role as the master controller of physiological adjustment.20 |
-
-## **Systematic Guidelines for Strategic Application**
-
-To implement Report A as the interpretive constitution for all subsequent research and design applications within the knowledge-base canon, human systems must be evaluated through three integrated dimensions:
-
-* **The Metabolic Ledger:** Every behavioral policy carries an energetic cost that must be accounted for.24 Before designing interventions to alter behavior or modify an organization's regime of expectations, designers must map the social, physical, and cognitive resources currently buffering the agent's prefrontal energy consumption.17 If an intervention removes a social support network, a material tool, or an environmental routine without providing an alternative method for load sharing, the system will naturally slide toward compensatory, high-entropy actions to protect its remaining metabolic reserves.12  
-* **The Predictive Topography:** Interventions must target the appropriate layer of the prediction-error hierarchy.7 If an organizational or clinical system exhibits chronic allostatic load, modifying macro-scale rules will remain ineffective if the agents' low-level visceromotor networks are locked in central sensitization.7 True systemic change requires alignment across scales, ensuring that ascending sensory predictability is actively matched by top-down deontic structuring.14  
-* **Niche Legibility and Play:** The physical and informational environments engineered by institutions must present clear, low-friction deontic cues that allow agents to effortlessly cache their processing costs.17 High-stress, ambiguous, or rapidly shifting environments distort precision weighting, trigger false inferences, and force agents back onto highly inefficient, localized trial-and-error behaviors.4 However, designer environments must also provide structured spaces for entropic play and aesthetic exploration, allowing generative models to safely test uncertainty and maintain systemic resilience.12 Building a sustainable cognitive ecology requires designing settings that actively stabilize the metabolic and predictive demands of the organisms living within them.12
-
-#### **Works cited**
-
-1. Active Inference in Psychology and Psychiatry: Progress to Date? - MDPI, accessed May 12, 2026, [https://www.mdpi.com/1099-4300/26/10/833](https://www.mdpi.com/1099-4300/26/10/833)  
-2. The Awareness-First Theory: A Coherence Principle Underlying Active Inference and Physical Law - MDPI, accessed May 12, 2026, [https://www.mdpi.com/1099-4300/28/3/306](https://www.mdpi.com/1099-4300/28/3/306)  
-3. A tale of two densities: active inference is enactive inference - PMC - NIH, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7418871/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7418871/)  
-4. What we think about when we think about predictive processing - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7509909/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7509909/)  
-5. Multiscale integration: beyond internalism and externalism, accessed May 12, 2026, [https://d-nb.info/1180963857/34](https://d-nb.info/1180963857/34)  
-6. Simulating homeostatic, allostatic and goal-directed forms of interoceptive control using Active Inference | bioRxiv, accessed May 12, 2026, [https://www.biorxiv.org/content/10.1101/2021.02.16.431365v1.full-text](https://www.biorxiv.org/content/10.1101/2021.02.16.431365v1.full-text)  
-7. Interoceptive predictions in the brain - PMC - NIH, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/)  
-8. Karl FRISTON | University College London, London | UCL | Institute of Neurology | Research profile - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/profile/Karl-Friston](https://www.researchgate.net/profile/Karl-Friston)  
-9. Active Inferants: An Active Inference Framework for Ant Colony Behavior - Frontiers, accessed May 12, 2026, [https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2021.647732/full](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2021.647732/full)  
-10. I like therefore I can, and I can therefore I like: the role of self-efficacy and affect in active inference of allostasis - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10839114/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10839114/)  
-11. A computational approach to selective attention in embodied approaches to cognitive archaeology - Royal Society Publishing, accessed May 12, 2026, [https://royalsocietypublishing.org/rsif/article/21/219/20240508/90771/A-computational-approach-to-selective-attention-in](https://royalsocietypublishing.org/rsif/article/21/219/20240508/90771/A-computational-approach-to-selective-attention-in)  
-12. (PDF) Entropy, prediction and the cultural ecosystem of human cognition - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/publication/368901371_Entropy_prediction_and_the_cultural_ecosystem_of_human_cognition](https://www.researchgate.net/publication/368901371_Entropy_prediction_and_the_cultural_ecosystem_of_human_cognition)  
-13. A predictive coding framework of allostatic-interoceptive overload in frontotemporal dementia - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11286203/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11286203/)  
-14. What Are the Functions of Interoception and Allostasis and Their Contribution to Neurologic Symptoms?, accessed May 12, 2026, [https://www.neurology.org/doi/10.1212/WNL.0000000000214366](https://www.neurology.org/doi/10.1212/WNL.0000000000214366)  
-15. An active inference theory of allostasis and interoception in ..., accessed May 12, 2026, [https://royalsocietypublishing.org/rstb/article/371/1708/20160011/42178/An-active-inference-theory-of-allostasis-and](https://royalsocietypublishing.org/rstb/article/371/1708/20160011/42178/An-active-inference-theory-of-allostasis-and)  
-16. Evidence for a Large-Scale Brain System Supporting Allostasis and Interoception in Humans | bioRxiv, accessed May 12, 2026, [https://www.biorxiv.org/content/10.1101/098970v1.full-text](https://www.biorxiv.org/content/10.1101/098970v1.full-text)  
-17. Regimes of Expectations: An Active Inference Model of Social ..., accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6452780/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6452780/)  
-18. Resilience phenotypes derived from an active inference account of allostasis - Frontiers, accessed May 12, 2026, [https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1524722/full](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2025.1524722/full)  
-19. Allostasis - Wikipedia, accessed May 12, 2026, [https://en.wikipedia.org/wiki/Allostasis](https://en.wikipedia.org/wiki/Allostasis)  
-20. Principles of allostasis: optimal design, predictive regulation, pathophysiology and rational therapeutics. Peter Sterling IN: - University of Pennsylvania, accessed May 12, 2026, [https://retina.anatomy.upenn.edu/pdfiles/6277.pdf](https://retina.anatomy.upenn.edu/pdfiles/6277.pdf)  
-21. Allostasis and the human brain: Integrating models of stress from the social and life sciences - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2808193/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2808193/)  
-22. Stress- and Allostasis-Induced Brain Plasticity - PMC - NIH, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC4251716/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4251716/)  
-23. Allostasis and the developing human brain: Explicit consideration of implicit models, accessed May 12, 2026, [https://www.cambridge.org/core/journals/development-and-psychopathology/article/allostasis-and-the-developing-human-brain-explicit-consideration-of-implicit-models/852D17DA64C4A1E33CEF2F10A96F7B6E](https://www.cambridge.org/core/journals/development-and-psychopathology/article/allostasis-and-the-developing-human-brain-explicit-consideration-of-implicit-models/852D17DA64C4A1E33CEF2F10A96F7B6E)  
-24. Loneliness, Social Integration and Consumption of Sugar-Containing Beverages: Testing the Social Baseline Theory - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/publication/264629675_Loneliness_Social_Integration_and_Consumption_of_Sugar-Containing_Beverages_Testing_the_Social_Baseline_Theory](https://www.researchgate.net/publication/264629675_Loneliness_Social_Integration_and_Consumption_of_Sugar-Containing_Beverages_Testing_the_Social_Baseline_Theory)  
-25. Loneliness, Social Integration and Consumption of Sugar ..., accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC4126698/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4126698/)  
-26. From Attention Deficit/Hyperactivity Disorder to Borderline Personality Disorder: A Developmental Integrated Perspective - Cronicon, accessed May 12, 2026, [https://ecronicon.net/assets/ecpp/pdf/ECPP-03-00087.pdf](https://ecronicon.net/assets/ecpp/pdf/ECPP-03-00087.pdf)  
-27. Loneliness increases the risk of type 2 diabetes: a 20 year follow-up – results from the HUNT study - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9729154/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9729154/)  
-28. Neural Plasticity, Neuronal Recycling and Niche Construction - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/publication/264808774_Neural_Plasticity_Neuronal_Recycling_and_Niche_Construction](https://www.researchgate.net/publication/264808774_Neural_Plasticity_Neuronal_Recycling_and_Niche_Construction)  
-29. Karl Friston: Publications - PhilPeople, accessed May 12, 2026, [https://philpeople.org/profiles/karl-friston/publications?order=added](https://philpeople.org/profiles/karl-friston/publications?order=added)  
-30. What is bipolar disorder? A disease model of dysregulated energy expenditure - Ovid, accessed May 12, 2026, [https://www.ovid.com/journals/nebior/pdf/10.1016/j.neubiorev.2020.04.006~what-is-bipolar-disorder-a-disease-model-of-dysregulated](https://www.ovid.com/journals/nebior/pdf/10.1016/j.neubiorev.2020.04.006~what-is-bipolar-disorder-a-disease-model-of-dysregulated)
+This report establishes the **field ontology and interpretive constitution** for *Stunspot's Guide to Human Behavioral Neurobiology: The Cognitive Ecology of Adaptive Regulation*. It defines human cognition and behavior not as isolated brain outputs, neurotransmitter moods, or static personality traits, but as a **distributed, multi-scale regulatory ecology** spanning cellular energetics, predictive interoception, autonomic and endocrine physiology, social co-regulation, material culture, and institutional niches. Synthesizing systems neuroscience, allostasis, active inference, embodied cognitive ecology, and developmental psychobiology, Report A supplies the foundational level-of-analysis rules, causal boundaries, and anti-myth guardrails inherited by Reports B through L.
 
 ---
+
+## 2. Executive Orientation
+
+An AI assistant reasoning about human behavior fails predictably when it collapses levels of analysis—explaining workplace burnout as a single hormone, reducing depression to a "serotonin shortage," repeating debunked pop-neuroscience slogans ("reptilian brain," "left-brained vs. right-brained"), or treating an environment-constrained survival strategy as a permanent character flaw.
+
+Report A builds the corrective foundation: **human behavior is embodied adaptive regulation under multi-scale constraint**. The central nervous system did not evolve primarily to contemplate abstract propositions in a vacuum; it evolved to regulate a metabolically expensive body moving through an uncertain physical and social world. Understanding why a person acts, hesitates, withdraws, escalates, or burns out requires mapping how internal physiology, predictive models, energy budgets, social scaffolding, and external affordances interact across nested timescales—without skipping intermediate mechanisms or reifying formal models as literal anatomy.
+
+---
+
+## 3. Foundational Thesis
+
+**Human cognition and behavior emerge from a distributed, metabolically constrained regulatory ecology operating across coupled biological, organismic, social, and cultural levels.**
+
+No single level of analysis—gene, receptor, circuit, hormone, trait, or social structure—is causally sovereign. Macro-level cultural, economic, and digital forces alter biology only through concrete sensory, behavioral, and relational interfaces; micro-level molecular events shape complex human behavior only by propagating through circuits, networks, somatic states, and situated environments.
+
+---
+
+## 4. Foundational Ontology: Cognition as a Multi-Scale Regulatory Ecology
+
+Living organisms persist against thermodynamic decay by actively regulating internal physiological states across changing environments. Rather than passively awaiting stimuli and issuing reflexive outputs, complex nervous systems operate as **recursive prediction-and-control loops** that anticipate upcoming demands and coordinate perception with action.
+
+Two complementary formalisms anchor this interpretive spine (whose exact epistemic boundaries—formal model vs. literal mechanism—are calibrated in Report B):
+
+- **Variational Free Energy & Active Inference (Friston, Parr, Pezzulo):** Models self-organizing adaptive agents as maintaining phenotypic coherence by minimizing variational free energy (`F = E_q[ln q(s) - ln p(o, s)]`), an information-theoretic upper bound on sensory surprise under an internal generative model. Agents reduce prediction error through two coupled routes: *perceptual inference* (updating internal beliefs to fit sensory data) and *active inference* (acting on the world or adjusting bodily effectors so incoming sensory streams match viable expectations). Action and perception are thus coupled loops rather than isolated stages.
+- **Hierarchical Predictive Coding & Signal Compression (Rao & Ballard; Clark):** Models sensory cortices as suppressing predictable features of incoming signals via top-down feedback so that ascending pathways preferentially transmit unexplained discrepancies (**prediction errors**). This compression conserves signaling bandwidth and metabolic energy across hierarchical cortical levels.
+
+Across evolutionary and developmental scales, regulatory control runs from simple gradient navigation in single cells (such as bacterial chemotaxis) through vertebrate brainstem-subcortical-cortical loops up to human cultural institutions. Crucially, human evolution did **not** build the brain by stacking an ancient "reptilian" layer beneath a "mammalian limbic" layer and a "rational neocortex." Comparative neuroanatomy establishes that basal ganglia, brainstem survival circuits, and pallial/cortical homologs exist across vertebrates and evolved together through continuous reorganization rather than geological layering.
+
+---
+
+## 5. Statistical Boundaries and Multiscale Individuation (`A-MBM`)
+
+To locate causal boundaries cleanly without confusing physical skin with the functional boundary of cognition, the canon uses the formal construct of the **Markov blanket** (originally introduced by Judea Pearl in graphical probability models and extended to biological self-organization by Karl Friston). A Markov blanket partitions a modeled system into **internal states (`μ`)** and **external states (`η`)**, separated by **sensory states (`s`)** and **active states (`a`)**. Internal states influence external states only through active states, and external states influence internal states only through sensory states.
+
+Used with strict epistemic discipline (Report B), Markov blankets serve as an **analytical modeling tool** for identifying interfaces across scales: at the cellular level they correspond closely to physical plasma membranes; at organismic and socio-technical levels they represent researcher-defined modeling partitions rather than literal physical walls. When individual agents couple repeatedly through shared artifacts, language, and institutions, distributed cognition emerges across those interfaces without invoking any disembodied "group mind."
+
+### Artifact `A-MBM`: Multiscale Level-of-Analysis & Interface Matrix
+
+| Scale of Analysis | Modeled Internal States (`μ`) | Sensory Interface (`s`) | Active Interface (`a`) | External Niche (`η`) | Dominant Timescale | Primary Causal Bridge to Adjacent Scales |
+|---|---|---|---|---|---|---|
+| **Micro (Cellular / Molecular)** | Intracellular metabolic state, gene expression, synaptic weights, organelle quality | Membrane receptors, ion channels, transporters, chemical gradients | Vesicular release, cytoskeletal remodeling, secretion, action potentials | Extracellular matrix, astrocytes, microvasculature, interstitial fluid | Milliseconds to hours (plasticity: days) | Receptor/channel dynamics → local circuit excitability & synaptic gain |
+| **Meso (Circuit / Organismic)** | Hierarchical neural networks, visceromotor predictive maps, endocrine/autonomic state | Exteroceptive, proprioceptive, and interoceptive afferent pathways | Autonomic effectors, HPA/endocrine output, somatic motor policies | Physical terrain, tools, immediate caregivers/peers, task interfaces | Milliseconds to weeks (calibration: years) | Network state & bodily budget → perceived affordances & selected action policies |
+| **Macro (Social / Institutional / Cultural)** | Shared Regimes of Expectations, institutional rules, collective narratives & norms | Normative feedback, media streams, prestige/status signals, formal sanctions | Collective practices, laws, spatial design, pedagogical & platform policies | Ecological infrastructure, economic systems, transgenerational niches | Weeks to generations | Physical/digital/relational cues → individual sensory states & precision weighting |
+
+---
+
+## 6. Predictive Interoception and Allostatic Architecture
+
+At the organismic scale, biological regulation moves beyond classical **homeostasis** (reactive negative feedback clamping localized parameters such as blood pH around narrow setpoints) to **allostasis** (Sterling & Eyer, 1988; McEwen, 1998)—anticipatory, feedforward regulation in which the brain predicts future physiological demands and pre-adjusts autonomic, endocrine, metabolic, and immune parameters *before* deficits occur.
+
+Everyday physiological rhythms illustrate predictive allostasis: blood pressure and cortisol rise in anticipation of morning waking and upright posture; heart rate and core temperature decline during sleep to match reduced metabolic demand. These shifts are not deviations from ideal constancy; they are efficiency-optimizing adjustments to forecasted load.
+
+Neuroanatomically, predictive interoception is modeled by the **Embodied Predictive Interoception Coding (EPIC)** architecture (Barrett & Simmons, 2015) and related interoceptive-allostatic frameworks (Craig, 2002; Critchley & Harrison, 2013):
+
+- **Top-Down Visceromotor Predictions:** Agranular and dysgranular limbic cortices—including the anterior insula, anterior/midcingulate cortex, and posterior ventromedial/orbitofrontal prefrontal cortex—lack a fully developed granular Layer IV and project descending visceromotor commands to brainstem/hypothalamic autonomic centers and efferent copies (interoceptive predictions) to sensory cortices.
+- **Ascending Interoceptive Prediction Errors:** Visceral afferents travel via vagal, glossopharyngeal, and spinothalamic lamina I pathways through the brainstem and thalamus to granular primary interoceptive cortex in the dorsal mid-to-posterior insula, where mismatches between predicted and incoming bodily states are computed.
+- **Precision Weighting & Network Hubs:** Large-scale hubs across the **salience network (SN)** and **default mode network (DMN)**—especially anterior insula and midcingulate cortex—coordinate precision weighting (estimating the reliability of ascending error signals versus top-down priors), assisted by ascending neuromodulators and thalamocortical gating via the thalamic reticular nucleus.
+
+Because neural and peripheral tissues exhibit bidirectional plasticity, allostatic regulation traces a continuum from adaptive flexibility to chronic wear-and-tear:
+
+| Regulatory State | Mechanistic Definition | Attentional & Precision Profile | Plastic & Pathophysiological Outcomes |
+|---|---|---|---|
+| **Allostatic Accommodation** | Moment-to-moment feedforward adjustment maintaining viability through changing demands | Dynamic, context-sensitive precision tuning; prompt mobilization and termination | Adaptive synaptic plasticity; intact autonomic flexibility and metabolic recovery |
+| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping baseline baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
+| **Allostatic Overload** | Demand exceeds physiological and ecological buffering capacity | Rigid threat priors, central sensitization, or somatic dissociation (blunted interoception) | Structural vascular remodeling (arterial stiffening/hypertrophy), epigenetic shifts (e.g., *NR3C1* methylation), metabolic/immune dysregulation, systemic disease risk |
+
+Notice the mechanistic precision here: chronic vascular wall thickening (smooth-muscle hypertrophy and arterial stiffening) is **structural vascular remodeling**, whereas chronic stress-induced changes in glucocorticoid receptor gene (*NR3C1*) expression involve **epigenetic modifications** such as DNA methylation. Both occur under chronic allostatic overload, but keeping structural remodeling distinct from epigenetic regulation preserves causal clarity.
+
+---
+
+## 7. Social Baselines, Cultural Niches, and the Dialectic of Play
+
+The human brain constitutes roughly 2% of adult body mass yet consumes approximately 20% of resting metabolic energy while holding minimal intrinsic carbohydrate reserve (primarily astrocytic glycogen). **Social Baseline Theory (SBT)** (Coan & Sbarra, 2015) establishes that human brains evolved to expect proximity to familiar, reliable social partners as their default energy-saving environment through two mechanisms:
+
+- **Risk Distribution:** Shared environmental vigilance lowers the individual prefrontal and autonomic cost of scanning for hazards.
+- **Load Sharing:** Trusted partners directly share physical, cognitive, and emotional regulatory tasks, effectively expanding the organism's available regulatory budget.
+
+When reliable social scaffolding disappears, the brain repatriates those outsourced vigilance costs, driving sustained physiological strain:
+
+```text
+[Social Isolation / Perceived Unreliability]
+                    │
+                    ▼
+[Repatriated Threat Vigilance & Higher Prefrontal Control Cost]
+                    │
+                    ▼
+[Sustained Sympathetic & HPA-Axis Mobilization]
+                    │
+                    ▼
+[Elevated Metabolic Demand & Compensatory High-Energy Food Seeking]
+                    │
+                    ▼
+[Long-Term Allostatic Load: Insulin Resistance & Cardiovascular Risk]
+```
+
+What folk morality labels "poor self-control" (for instance, elevated consumption of calorie-dense or sugar-containing foods under prolonged loneliness) often reflects a real systemic compensation within an energy-taxed allostatic loop, which across decades contributes to elevated cardiometabolic and type 2 diabetes risk.
+
+Over longer timescales, human communities stabilize metabolic and predictive demands through **cultural niche construction** and **neuronal recycling** (Dehaene & Cohen, 2007)—co-opting evolutionarily older neural circuits for cultural tools such as literacy, numeracy, and material artifacts—and through shared **Regimes of Expectations (ROEs)** (Constant et al., 2019; Veissière et al., 2020):
+
+- **Natural Pedagogy:** Ostensive cues (eye contact, infant-directed speech, pointing) let developing humans acquire generalizable cultural norms rapidly rather than by costly individual trial and error (Csibra & Gergely, 2009).
+- **Epistemic Authority & Prestige Bias:** Learners selectively attend to prestigious, reliable demonstrators, conserving search energy.
+- **Deontic Cues:** Physical and institutional markers (road signs, workspace layouts, formal rules) cache shared expectations directly into the environment, lowering online decision friction.
+
+Crucially, adaptive cultures balance **negentropic stabilization** (reducing uncertainty through routines, norms, and tools) with **structured entropic play** (art, humor, games, exploration, curiosity). Controlled encounters with safe uncertainty prevent internal generative models from overfitting to static niches and preserve behavioral flexibility across changing environments.
+
+---
+
+## 8. Cross-Level Causal Grammar & Anti-Myth Guardrails (`A-CLG`)
+
+### Artifact `A-CLG`: Four Mandatory Rules of Cross-Level Causal Grammar
+
+1. **Specify Mediating Interfaces (No Causal Teleportation):** No macro-scale cultural, economic, or digital force alters internal neural states without passing through concrete sensory, behavioral, relational, or somatic interfaces—and no single gene or molecule explains complex social behavior without traversing circuit, organismic, and ecological levels.
+2. **Treat Pathology as Multi-Scale Loss of Flexibility:** Behavioral and somatic dysfunctions typically reflect coupled mismatches across brain, body, developmental history, and niche—not a single broken synaptic switch.
+3. **Separate Regulatory Optimization from Moral Character:** Behaviors that appear destructive or irrational from outside frequently represent resource-constrained policies optimized for local threat, scarcity, or past niches—never default to moral indictment before mapping constraints.
+4. **Index Developmental Timing and Plasticity (Not Hardwired Destiny):** Early adversity shapes physiological calibration through sensitive-period neuroplasticity and epigenetic regulation (e.g., *NR3C1* HPA-axis tuning), while heritability estimates describe population-level variance in a specific environment—never immutable individual destiny (Turkheimer, 2000; Meaney & Szyf, 2005).
+
+### Systemic Condition Multiscale Matrix
+
+| Condition / Pattern | Micro-Scale Mechanism (Neural & Interoceptive) | Meso-Scale Manifestation (Organismic & Somatic) | Macro-Scale Context (Socio-Cultural & Niche) | Prohibited Interpretive Fallacy |
+|---|---|---|---|---|
+| **Depressive Phenotypes** | Altered reward-effort valuation, neuroimmune signaling, rigid low-efficacy priors in subsets | Energy conservation posture, motor slowing, sleep/circadian disruption, anhedonia | Breakdown of social co-regulation, chronic loss, unbuffered structural strain | **Synaptic Reductionism:** Reducing a heterogeneous syndrome to a simple "serotonin chemical imbalance." |
+| **Borderline-Adjacent Instability** | Rapid prefrontal regulatory fatigue under threat; high affective reactivity | Acute emotional lability; unstable interpersonal safety models | Chronic invalidation, attachment volatility, intense abandonment/exclusion risk | **Moralizing Character Fallacy:** Labeling threat-driven survival regulation as willful manipulation. |
+| **ADHD-Spectrum Dynamics** | Atypical frontostriatal catecholaminergic tuning; steep delay/effort-cost gradients | Variable attentional gating, restlessness, stimulation-seeking under low-salience tasks | Mismatched rigid environments, notification-saturated interfaces, weak external scaffolding | **Linear Single-Gene Fallacy:** Treating a polygenic, context-sensitive neurodevelopmental profile as a single-locus defect. |
+| **Essential Hypertension** | Persistent descending sympathetic/visceromotor drive resetting baroreflex operating range | Vascular smooth-muscle hypertrophy, arterial stiffening, renal sodium retention | Chronic unbuffered psychosocial strain, sleep/shift disruption, resource precarity | **Isolated Plumbing Fallacy:** Treating systemic blood-pressure trajectories purely as local pipe failure while ignoring central allostatic load. |
+
+### Foundational Pop-Neuroscience Myths Retired in Report A
+
+| Retired Myth | Why It Fails Empirically | Canon-Safe Replacement |
+|---|---|---|
+| **The Triune Brain ("Reptilian / Limbic / Neocortex" layers)** | Comparative neuroanatomy shows homologous basal ganglia, limbic, and pallial/cortical circuits across vertebrates; evolution reorganized integrated circuits rather than stacking new brains atop old ones (Cesario et al., 2020). | Describe specific functional circuits (e.g., brainstem survival circuits, corticostriatal loops, prefrontal regulatory networks) operating as integrated vertebrate architectures. |
+| **Left-Brain vs. Right-Brain Personalities** | While specific functions (such as perisylvian language production or aspects of visuospatial attention) show lateralization, resting-state neuroimaging finds no evidence for globally "left-brained" analytical vs. "right-brained" creative personality types (Nielsen et al., 2013). | Describe distributed bilateral network dynamics (e.g., frontoparietal control, default mode, salience networks) without hemispheric personality stereotyping. |
+| **"Hardwired" / Genetic Determinism** | Behavioral traits are massively polygenic, developmentally plastic, and sensitive to gene–environment interplay; population heritability does not mean individual immutability (Turkheimer, 2000). | Describe conserved developmental baselines, polygenic predispositions, and plastic gene–environment trajectories. |
+| **"The Brain Decides / Wants"** | Anthropomorphizing isolated regions ("the amygdala hijacked them") erases organism-environment coupling and multi-network integration. | Describe organism-level policy selection shaped by interacting neural circuits, bodily state, and ecological cues. |
+
+---
+
+## 9. Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`A-MBM` / `A-CLG`) |
+|---|---|---|---|
+| **Single-Level Reductionism** | Explaining multi-scale behavior solely via one neurotransmitter, gene, or brain region | "Procrastination is just low dopamine in the prefrontal cortex." | Map micro, meso, and macro layers via `A-MBM`; specify mediating interfaces before attributing causality. |
+| **Causal Teleportation** | Jumping from macro culture/tech directly to cellular biology without intermediate pathways | "Social media directly rewires teenage synapses into depression." | Trace exact interface routing: platform affordance → attention/sleep/social-comparison shifts → allostatic & neural adaptation. |
+| **Pop-Neuro Anatomy Mythology** | Deploying triune-brain or left/right-brain tropes as literal neuroscience | "Stress triggers your primitive reptilian brain to override your logical left hemisphere." | Replace with verified circuit physiology (e.g., catecholaminergic PFC impairment and subcortical threat mobilization). |
+| **Model-as-Anatomy Reification** | Treating Markov blankets or Free Energy equations as physical brain organs | "Your phone literally creates a physical Markov blanket inside your cortex." | Label formal tools explicitly as mathematical/conceptual models unless verified at a concrete physical boundary (Report B). |
+| **Moralizing State Constraints** | Reading energy-conserving or threat-calibrated policies as character defects | "Isolated people lack discipline because they eat too much sugar." | Run the Metabolic Ledger check: account for social baseline loss, sleep debt, and resource constraints before judging willpower. |
+
+---
+
+## 10. Assistant Imitation Patterns
+
+### Pattern 1: Retiring the Triune Brain Myth Under Stress
+
+- **Naive:** *"When your boss yells at you, your ancient reptilian brain hijacks your rational neocortex and forces you into a primitive fight-or-flight loop."*
+- **Canon-Disciplined (`A-MBM`, `A-CLG`):** *"Acute social threat triggers rapid catecholaminergic and autonomic mobilization that impairs prefrontal recurrent control circuits while prioritizing fast subcortical and habitual defensive responses. That shift is not an 'ancient reptile brain' taking over—it is an integrated vertebrate threat-regulation architecture trading slow deliberation for rapid protection under perceived danger."*
+
+### Pattern 2: Preventing Causal Teleportation on Burnout
+
+- **Naive:** *"Corporate burnout happens because toxic culture depletes cortisol and breaks your brain's wiring."*
+- **Canon-Disciplined (`A-MBM`, `A-CLG`):** *"Organizational conditions shape physiology through concrete interfaces: unpredictable workloads, high surveillance, low autonomy, and disrupted recovery windows sustain sympathetic and HPA-axis mobilization. Over months, incomplete recovery accumulates as allostatic load—altering sleep depth, inflammatory signaling, and prefrontal effort valuation—rather than a vague 'broken brain' caused by culture by magic."*
+
+---
+
+## 11. Boundary Discipline: What Report A Owns vs. Later Reports
+
+| Concept | Report A Treatment | Deepened In |
+|---|---|---|
+| Evidence hierarchy, proxy limits & formal-model boundaries | Ontological separation of scales | **Report B** (Operational Epistemology, Evidence Tiers, and Causal Humility) |
+| Predictive processing, Expected Free Energy & precision weighting | High-level regulatory spine | **Report C** (Predictive Processing, Active Inference, and Allostatic Control) |
+| ATP budgets, astrocytes, mitochondria & fatigue signaling | Brain's ~20% metabolic constraint | **Report D** (Neuroenergetics, Metabolic Constraint, and the Cost of Cognition) |
+| Specific neuromodulators, hormones & immune cytokines | General biomediator role | **Report E** (Neuromodulation) & **Report F** (Stress, Sleep, Immunity & Autonomic State) |
+| Affordances, coalitions, culture & digital interfaces | Niche construction preview | **Reports G–J** (Behavioral Ecology, Social, Culture, Digital Ecologies) |
+| Nonlinear tipping points, state–trait guardrails & runtime routing | Multiscale pathology contrast | **Report K** (Feedback Loops) & **Report L** (Diagnostic Guardrails & Canon Unification) |
+
+---
+
+## 12. Source Conflict and Debate Map
+
+- **FEP / Active Inference Realism vs. Instrumentalism:** Some theorists treat the Free Energy Principle and Markov blankets as literal physical descriptions of living systems across all scales; critics (Bruineberg et al., 2022) show that macro-scale blankets depend heavily on researcher modeling choices. **Canon Position:** Adopt active inference as a productive formal organizing model while reserving literal mechanism claims for empirically verified neurobiological pathways (audited rigorously in Report B).
+- **Evolutionary Localization vs. Network Constructionism:** Classical evolutionary psychology emphasizes domain-specific modular adaptations, whereas constructionist and neuroecological frameworks (Barrett, 2017; Pessoa, 2022) emphasize degenerate, dynamically reconfigured brain-wide networks shaped by culture and development. **Canon Position:** Preserve evolutionary conservation of survival and metabolic circuitry while rejecting naive one-region-one-emotion localization and triune-brain layering.
+
+---
+
+## 13. Doctrine Capsule
+
+1. Treat human behavior as **embodied adaptive regulation** across nested micro, meso, and macro scales—never as isolated brain trivia or free-floating personality.
+2. Enforce **interface routing** (`A-MBM`): macro forces reach biology only via sensory, social, and behavioral interfaces; molecules reach behavior only via circuits, states, and niches.
+3. Retire **triune-brain**, **left/right-brain**, and **"hardwired" genetic determinism** myths permanently.
+4. Distinguish **homeostasis** (reactive setpoint maintenance) from **allostasis** (anticipatory feedforward trajectory control) and track the continuum from accommodation → load → overload.
+5. Keep **structural remodeling** (e.g., vascular hypertrophy) distinct from **epigenetic regulation** (e.g., DNA methylation of stress-response genes).
+6. Account for **Social Baseline Theory**: reliable social proximity is a real bioenergetic resource, not sentimental garnish.
+7. Balance **niche legibility** (low-friction deontic cues) with **safe entropic play** so generative models stay adaptable without overfitting.
+8. Interpret anomalous behavior through **non-moralistic constraint analysis** (`A-CLG`) before invoking deficit or character labels.
+
+---
+
+## 14. What Report A Gives the Canon
+
+Report A establishes the **ontological constitution** of the entire 12-report canon. Through `A-MBM` and `A-CLG`, it fixes the levels of analysis, rules out causal teleportation and pop-neuroscience anatomy myths, and hands off a clean multi-scale map to **Report B**, which builds the canon's operational epistemology, evidence tiers, and claim-warrant grammar.
+
+---
+
+## Primary Anchor Bibliography
+
+- Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (Eds.). (2021). *Principles of Neural Science* (6th ed.). McGraw-Hill.
+- Sterling, P., & Eyer, J. (1988). "Allostasis: A New Paradigm to Explain Arousal Pathology." In S. Fisher & J. Reason (Eds.), *Handbook of Life Stress, Cognition and Health* (pp. 629–649). John Wiley & Sons.
+- McEwen, B. S. (1998). "Protective and Damaging Effects of Stress Mediators." *New England Journal of Medicine*, 338(3), 171–179.
+- Sterling, P. (2012). "Allostasis: A Model of Predictive Regulation." *Physiology & Behavior*, 106(1), 5–15.
+- Friston, K. (2010). "The Free-Energy Principle: A Unified Brain Theory?" *Nature Reviews Neuroscience*, 11(2), 127–138.
+- Parr, T., Pezzulo, G., & Friston, K. J. (2022). *Active Inference: The Free Energy Principle in Mind, Brain, and Behavior*. MIT Press.
+- Rao, R. P. N., & Ballard, D. H. (1999). "Predictive Coding in the Visual Cortex: A Functional Interpretation of Some Extra-Classical Receptive-Field Effects." *Nature Neuroscience*, 2(1), 79–87.
+- Barrett, L. F., & Simmons, W. K. (2015). "Interoceptive Predictions in the Brain." *Nature Reviews Neuroscience*, 16(7), 419–429.
+- Craig, A. D. (2002). "How Do You Feel? Interoception: The Sense of the Physiological Condition of the Body." *Nature Reviews Neuroscience*, 3(8), 655–666.
+- Critchley, H. D., & Harrison, N. A. (2013). "Visceral Influences on Brain and Behavior." *Neuron*, 77(4), 624–638.
+- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Coan, J. A., & Sbarra, D. A. (2015). "Social Baseline Theory: The Social Regulation of Risk and Effort." *Current Opinion in Psychology*, 1, 87–91.
+- Csibra, G., & Gergely, G. (2009). "Natural Pedagogy." *Trends in Cognitive Sciences*, 13(4), 148–153.
+- Dehaene, S., & Cohen, L. (2007). "Cultural Recycling of Cortical Maps." *Neuron*, 56(2), 384–398.
+- Cesario, J., Johnson, D. J., & Eisthen, H. L. (2020). "Your Brain Is Not an Onion With a Tiny Reptile Inside." *Current Directions in Psychological Science*, 29(3), 255–260.
+- Pessoa, L. (2022). *The Entangled Brain: How Perception, Cognition, and Emotion Are Woven Together*. MIT Press.
+- Nielsen, J. A., Zielinski, B. A., Ferguson, M. A., Lainhart, J. E., & Anderson, J. S. (2013). "An Evaluation of the Left-Brain vs. Right-Brain Hypothesis with Resting State Functional Connectivity Magnetic Resonance Imaging." *PLOS ONE*, 8(8), e71275.
+- Turkheimer, E. (2000). "Three Laws of Behavior Genetics and What They Mean." *Current Directions in Psychological Science*, 9(5), 160–164.
+- Meaney, M. J., & Szyf, M. (2005). "Environmental Programming of Stress Responses through DNA Methylation: Life at the Interface between a Dynamic Environment and a Fixed Genome." *Dialogues in Clinical Neuroscience*, 7(2), 103–123.
+- Constant, A., Ramstead, M. J. D., Veissière, S. P. L., & Friston, K. (2019). "Regimes of Expectations: An Active Inference Model of Social Conformity and Human Decision Making." *Frontiers in Psychology*, 10, 679.
+- Sapolsky, R. M. (2017). *Behave: The Biology of Humans at Our Best and Worst*. Penguin Press.

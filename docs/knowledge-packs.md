@@ -66,10 +66,10 @@ Compiled packs are the recommended default upload shape.
 
 | Pack | Coverage | Path |
 |---|---|---|
-| Volume 1. A-D Foundations of Adaptive Regulation | Foundational ontology, evidence discipline, predictive/allostatic engine, metabolic ledger | [`knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md) |
-| Volume 2. E-G Major Operating Domains I | Chemical tuning, stress/sleep/immunity, behavioral ecology, affordance landscapes | [`knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md) |
-| Volume 3. H-J Major Operating Domains II | Social regulation, culture/narrative/ideology, digital attention ecologies | [`knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md) |
-| Volume 4. K-L Constraint, Breakdown, and Diagnostic Layers | Feedback loops, systemic failure modes, state-trait differentiation, diagnostic guardrails | [`knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md) |
+| Volume 1. A-D — Foundations of Adaptive Regulation | Foundational ontology, evidence discipline, predictive/allostatic engine, metabolic ledger | [`knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md) |
+| Volume 2. E-G — Major Operating Domains I | Chemical tuning, stress/sleep/immunity, behavioral ecology, affordance landscapes | [`knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md) |
+| Volume 3. H-J — Major Operating Domains II | Social regulation, culture/narrative/ideology, digital attention ecologies | [`knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md) |
+| Volume 4. K-L — Constraint, Breakdown, and Diagnostic Layers | Feedback loops, systemic failure modes, state-trait differentiation, diagnostic guardrails, and runtime unification (`L-UCR`) | [`knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md) |
 
 ## Omnibus
 
@@ -83,8 +83,8 @@ Use it for archival import, local search, or long-context systems. Avoid it in s
 
 ```yaml
 canon: "Stunspot's Guide to Human Behavioral Neurobiology"
-version: "1.0"
-release_date: "2026-06-28"
+version: "1.1"
+release_date: "2026-12-22"
 license: "CC BY 4.0"
 author: "Sam “stunspot” Walker / Collaborative Dynamics"
 pack_type: "source_report | compiled_pack | omnibus"
