@@ -77,7 +77,7 @@ Because neural and peripheral tissues exhibit bidirectional plasticity, allostat
 | Regulatory State | Mechanistic Definition | Attentional & Precision Profile | Plastic & Pathophysiological Outcomes |
 |---|---|---|---|
 | **Allostatic Accommodation** | Moment-to-moment feedforward adjustment maintaining viability through changing demands | Dynamic, context-sensitive precision tuning; prompt mobilization and termination | Adaptive synaptic plasticity; intact autonomic flexibility and metabolic recovery |
-| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping baseline baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
+| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping physiological baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
 | **Allostatic Overload** | Demand exceeds physiological and ecological buffering capacity | Rigid threat priors, central sensitization, or somatic dissociation (blunted interoception) | Structural vascular remodeling (arterial stiffening/hypertrophy), epigenetic shifts (e.g., *NR3C1* methylation), metabolic/immune dysregulation, systemic disease risk |
 
 Notice the mechanistic precision here: chronic vascular wall thickening (smooth-muscle hypertrophy and arterial stiffening) is **structural vascular remodeling**, whereas chronic stress-induced changes in glucocorticoid receptor gene (*NR3C1*) expression involve **epigenetic modifications** such as DNA methylation. Both occur under chronic allostatic overload, but keeping structural remodeling distinct from epigenetic regulation preserves causal clarity.
@@ -227,7 +227,7 @@ Report A establishes the **ontological constitution** of the entire 12-report ca
 - Barrett, L. F., & Simmons, W. K. (2015). "Interoceptive Predictions in the Brain." *Nature Reviews Neuroscience*, 16(7), 419–429.
 - Craig, A. D. (2002). "How Do You Feel? Interoception: The Sense of the Physiological Condition of the Body." *Nature Reviews Neuroscience*, 3(8), 655–666.
 - Critchley, H. D., & Harrison, N. A. (2013). "Visceral Influences on Brain and Behavior." *Neuron*, 77(4), 624–638.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Coan, J. A., & Sbarra, D. A. (2015). "Social Baseline Theory: The Social Regulation of Risk and Effort." *Current Opinion in Psychology*, 1, 87–91.
 - Csibra, G., & Gergely, G. (2009). "Natural Pedagogy." *Trends in Cognitive Sciences*, 13(4), 148–153.
 - Dehaene, S., & Cohen, L. (2007). "Cultural Recycling of Cortical Maps." *Neuron*, 56(2), 384–398.
@@ -539,7 +539,7 @@ Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG
 - Pearl, J. (2009). *Causality: Models, Reasoning, and Inference* (2nd ed.). Cambridge University Press.
 - Poldrack, R. A. (2006). "Can Cognitive Processes Be Inferred from Neuroimaging Data?" *Trends in Cognitive Sciences*, 10(2), 59–63.
 - Poldrack, R. A. (2011). "Inferring Mental States from Neuroimaging Data: From Reverse Inference to Large-Scale Decoding." *Neuron*, 72(5), 692–697.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Colombo, M., & Palacios, P. (2021). "Non-Equilibrium Thermodynamics and the Free Energy Principle in Biology." *Biology & Philosophy*, 36(5), Article 41.
 - Ioannidis, J. P. A. (2005). "Why Most Published Research Findings Are False." *PLOS Medicine*, 2(8), e124.
 - Open Science Collaboration (2015). "Estimating the Reproducibility of Psychological Science." *Science*, 349(6251), aac4716.
@@ -904,7 +904,7 @@ Bottom-up biophysical energy audits of mammalian cortical grey matter (Attwell &
 - **Resting Potential Maintenance (~20%):** Sustaining baseline membrane polarization across neurons and glia.
 - **Presynaptic Release & Vesicular Recycling (~9%):** Transmitter cycling and `Ca2+` clearance.
 
-Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, neural channel capacity scales **quadratically (non-linearly)** with metabolic expenditure (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
+Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, metabolic expenditure scales **quadratically (non-linearly)** with neural information capacity (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Niven, Anderson, & Laughlin, 2007; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
 
 ---
 
@@ -1159,7 +1159,7 @@ Report D owns the **metabolic ledger, cognitive control pricing, fatigue differe
 
 ## 14. Doctrine Capsule
 
-1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and channel capacity scales quadratically with metabolic cost (`E ∝ I²`).
+1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and metabolic expenditure scales quadratically with neural information capacity (`E ∝ I²`).
 2. **Inhibition is active work**, not a passive pause—sustained suppression taxes GABAergic and conflict-monitoring systems.
 3. Retire literal **"willpower = blood glucose"** depletion; model cognitive effort through **Expected Value of Control (EVC)** and **opportunity cost**.
 4. Treat **fatigue as a degenerate regulatory signal** (`D-FAT`)—never collapse sleepiness, sickness behavior, inflammation, motivational shifts, burnout, and post-exertional illness into one label.
@@ -1181,6 +1181,7 @@ Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`
 - Attwell, D., & Laughlin, S. B. (2001). "An Energy Budget for Signaling in the Grey Matter of the Brain." *Journal of Cerebral Blood Flow & Metabolism*, 21(10), 1133–1145.
 - Harris, J. J., Jolivet, R., & Attwell, D. (2012). "Synaptic Energy Use and Supply." *Neuron*, 75(5), 762–777.
 - Laughlin, S. B., de Ruyter van Steveninck, R. R., & Anderson, J. C. (1998). "The Metabolic Cost of Neural Information." *Nature Neuroscience*, 1(1), 36–41.
+- Niven, J. E., Anderson, J. C., & Laughlin, S. B. (2007). "Fly Photoreceptors Demonstrate Energy-Information Trade-Offs in Neural Coding." *PLOS Biology*, 5(4), e116.
 - Sterling, P., & Laughlin, S. (2015). *Principles of Neural Design*. MIT Press.
 - Levy, W. B., & Calvert, V. G. (2021). "Communication Consumes 35 Times More Energy than Computation in the Human Cortex, but Both Costs Are Needed to Predict Synapse Number." *Proceedings of the National Academy of Sciences*, 118(18), e2008173118.
 - Pellerin, L., & Magistretti, P. J. (1994). "Glutamate Uptake into Astrocytes Stimulates Aerobic Glycolysis: A Mechanism Coupling Neuronal Activity to Glucose Utilization." *Proceedings of the National Academy of Sciences*, 91(22), 10625–10629.

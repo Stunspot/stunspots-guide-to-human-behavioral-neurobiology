@@ -139,7 +139,7 @@ Cues do not deliver neutral data; they **advertise state-weighted policies**:
 
 ### Artifact `G-AVT`: Avoidance Typology, Habit Automation & Action Feedback Loops
 
-#### Twelve Avoidance Variants (Preventing Single-Label Pathologizing)
+#### Ten Avoidance Variants (Preventing Single-Label Pathologizing)
 
 | Avoidance Variant | Core Function | Short-Term Payout | Long-Term Risk | Guardrail |
 |---|---|---|---|---|

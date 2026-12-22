@@ -94,7 +94,7 @@ Because neural and peripheral tissues exhibit bidirectional plasticity, allostat
 | Regulatory State | Mechanistic Definition | Attentional & Precision Profile | Plastic & Pathophysiological Outcomes |
 |---|---|---|---|
 | **Allostatic Accommodation** | Moment-to-moment feedforward adjustment maintaining viability through changing demands | Dynamic, context-sensitive precision tuning; prompt mobilization and termination | Adaptive synaptic plasticity; intact autonomic flexibility and metabolic recovery |
-| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping baseline baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
+| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping physiological baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
 | **Allostatic Overload** | Demand exceeds physiological and ecological buffering capacity | Rigid threat priors, central sensitization, or somatic dissociation (blunted interoception) | Structural vascular remodeling (arterial stiffening/hypertrophy), epigenetic shifts (e.g., *NR3C1* methylation), metabolic/immune dysregulation, systemic disease risk |
 
 Notice the mechanistic precision here: chronic vascular wall thickening (smooth-muscle hypertrophy and arterial stiffening) is **structural vascular remodeling**, whereas chronic stress-induced changes in glucocorticoid receptor gene (*NR3C1*) expression involve **epigenetic modifications** such as DNA methylation. Both occur under chronic allostatic overload, but keeping structural remodeling distinct from epigenetic regulation preserves causal clarity.
@@ -244,7 +244,7 @@ Report A establishes the **ontological constitution** of the entire 12-report ca
 - Barrett, L. F., & Simmons, W. K. (2015). "Interoceptive Predictions in the Brain." *Nature Reviews Neuroscience*, 16(7), 419–429.
 - Craig, A. D. (2002). "How Do You Feel? Interoception: The Sense of the Physiological Condition of the Body." *Nature Reviews Neuroscience*, 3(8), 655–666.
 - Critchley, H. D., & Harrison, N. A. (2013). "Visceral Influences on Brain and Behavior." *Neuron*, 77(4), 624–638.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Coan, J. A., & Sbarra, D. A. (2015). "Social Baseline Theory: The Social Regulation of Risk and Effort." *Current Opinion in Psychology*, 1, 87–91.
 - Csibra, G., & Gergely, G. (2009). "Natural Pedagogy." *Trends in Cognitive Sciences*, 13(4), 148–153.
 - Dehaene, S., & Cohen, L. (2007). "Cultural Recycling of Cortical Maps." *Neuron*, 56(2), 384–398.
@@ -556,7 +556,7 @@ Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG
 - Pearl, J. (2009). *Causality: Models, Reasoning, and Inference* (2nd ed.). Cambridge University Press.
 - Poldrack, R. A. (2006). "Can Cognitive Processes Be Inferred from Neuroimaging Data?" *Trends in Cognitive Sciences*, 10(2), 59–63.
 - Poldrack, R. A. (2011). "Inferring Mental States from Neuroimaging Data: From Reverse Inference to Large-Scale Decoding." *Neuron*, 72(5), 692–697.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Colombo, M., & Palacios, P. (2021). "Non-Equilibrium Thermodynamics and the Free Energy Principle in Biology." *Biology & Philosophy*, 36(5), Article 41.
 - Ioannidis, J. P. A. (2005). "Why Most Published Research Findings Are False." *PLOS Medicine*, 2(8), e124.
 - Open Science Collaboration (2015). "Estimating the Reproducibility of Psychological Science." *Science*, 349(6251), aac4716.
@@ -921,7 +921,7 @@ Bottom-up biophysical energy audits of mammalian cortical grey matter (Attwell &
 - **Resting Potential Maintenance (~20%):** Sustaining baseline membrane polarization across neurons and glia.
 - **Presynaptic Release & Vesicular Recycling (~9%):** Transmitter cycling and `Ca2+` clearance.
 
-Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, neural channel capacity scales **quadratically (non-linearly)** with metabolic expenditure (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
+Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, metabolic expenditure scales **quadratically (non-linearly)** with neural information capacity (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Niven, Anderson, & Laughlin, 2007; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
 
 ---
 
@@ -1176,7 +1176,7 @@ Report D owns the **metabolic ledger, cognitive control pricing, fatigue differe
 
 ## 14. Doctrine Capsule
 
-1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and channel capacity scales quadratically with metabolic cost (`E ∝ I²`).
+1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and metabolic expenditure scales quadratically with neural information capacity (`E ∝ I²`).
 2. **Inhibition is active work**, not a passive pause—sustained suppression taxes GABAergic and conflict-monitoring systems.
 3. Retire literal **"willpower = blood glucose"** depletion; model cognitive effort through **Expected Value of Control (EVC)** and **opportunity cost**.
 4. Treat **fatigue as a degenerate regulatory signal** (`D-FAT`)—never collapse sleepiness, sickness behavior, inflammation, motivational shifts, burnout, and post-exertional illness into one label.
@@ -1198,6 +1198,7 @@ Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`
 - Attwell, D., & Laughlin, S. B. (2001). "An Energy Budget for Signaling in the Grey Matter of the Brain." *Journal of Cerebral Blood Flow & Metabolism*, 21(10), 1133–1145.
 - Harris, J. J., Jolivet, R., & Attwell, D. (2012). "Synaptic Energy Use and Supply." *Neuron*, 75(5), 762–777.
 - Laughlin, S. B., de Ruyter van Steveninck, R. R., & Anderson, J. C. (1998). "The Metabolic Cost of Neural Information." *Nature Neuroscience*, 1(1), 36–41.
+- Niven, J. E., Anderson, J. C., & Laughlin, S. B. (2007). "Fly Photoreceptors Demonstrate Energy-Information Trade-Offs in Neural Coding." *PLOS Biology*, 5(4), e116.
 - Sterling, P., & Laughlin, S. (2015). *Principles of Neural Design*. MIT Press.
 - Levy, W. B., & Calvert, V. G. (2021). "Communication Consumes 35 Times More Energy than Computation in the Human Cortex, but Both Costs Are Needed to Predict Synapse Number." *Proceedings of the National Academy of Sciences*, 118(18), e2008173118.
 - Pellerin, L., & Magistretti, P. J. (1994). "Glutamate Uptake into Astrocytes Stimulates Aerobic Glycolysis: A Mechanism Coupling Neuronal Activity to Glucose Utilization." *Proceedings of the National Academy of Sciences*, 91(22), 10625–10629.
@@ -1307,7 +1308,7 @@ Synthesized in hypothalamic paraventricular (PVN) and supraoptic (SON) nuclei, *
 
 ### Cortisol, Metabolic Hormones, Cytokines, and State Stabilizers
 
-- **Cortisol (HPA Axis):** Essential circadian and allostatic fuel allocator acting through high-affinity **mineralocorticoid receptors (MR, ~90% basal occupancy)** maintaining baseline rhythm/excitability and lower-affinity **glucocorticoid receptors (GR)** mobilized during morning awakening peaks and acute stress to redirect glucose via hepatic gluconeogenesis and mobilize defensive policies. Chronic unresolving hypercortisolemia drives **glucocorticoid resistance** and **Mitochondrial Allostatic Load (MALT)**—depleting anti-apoptotic mitochondrial `Bcl-2` buffers, provoking calcium overload, hyper-fission, and sterile `mtDNA`-driven neuroinflammation (Picard & McEwen, 2014).
+- **Cortisol (HPA Axis):** Essential circadian and allostatic fuel allocator acting through high-affinity **mineralocorticoid receptors (MR, ~90% basal occupancy)** maintaining baseline rhythm/excitability and lower-affinity **glucocorticoid receptors (GR)** mobilized during morning awakening peaks and acute stress to redirect glucose via hepatic gluconeogenesis and mobilize defensive policies. Chronic unresolving hypercortisolemia drives **glucocorticoid resistance** and **Mitochondrial Allostatic Load (MALT)**—depleting anti-apoptotic mitochondrial `Bcl-2` buffers, provoking calcium overload, hyper-fission, and sterile `mtDNA`-driven neuroinflammation (Picard, Juster, & McEwen, 2014).
 - **Metabolic Hormones (Leptin, Insulin, Ghrelin, GLP-1):** Translate somatic wealth directly into mesolimbic effort valuation: **leptin** (`LepR`) and **insulin** dampen VTA reward-work breakpoints and enhance striatal DAT clearance (blunted under central insulin/leptin resistance); **ghrelin** (`GHSR1a` in VTA) increases dopaminergic firing and effort breakpoints under fasting; **GLP-1** (short-lived ~2 min endogenous gut hormone acting primarily via vagal afferents and circumventricular organs, paired with central hindbrain NTS preproglucagon neurons projecting to hypothalamus, septum, and VTA/NAc) dampens food-cue salience and alters mesolimbic reward valuation—while long-acting pharmacological GLP-1R agonists act predominantly through circumventricular, hypothalamic, and hindbrain circuits rather than magically injecting "moral willpower."
 - **Immune Cytokines (`IL-1β`, `IL-6`, `TNF-α`, `IFN-α`):** Communicate systemic infection or injury via fast vagal afferents and humoral endothelial pathways (`PGE2`, tight-junction permeability shifts), upregulating striatal DAT clearance and reducing dopamine availability to enforce **sickness behavior**—an active energy-conservation policy shifting organisms from "won't" to capability-bounded "can't" (Dantzer et al., 2008; Felger & Miller, 2012).
 - **State Stabilizers & Endocrine Context:** Lateral hypothalamic **orexin (hypocretin)** neurons stabilize wake–sleep state boundaries via dense locus coeruleus and monoaminergic projections (loss causes narcolepsy/cataplexy; Li, Hu, & de Lecea, 2014); tuberomammillary **histamine** sustains cortical wakefulness; pineal **melatonin** provides circadian dark-phase timing (not mechanical sedation); **thyroid hormones (`T3/T4`)** calibrate basal neural metabolic velocity; and **gonadal steroids (testosterone, estrogens)** modulate context-dependent status-maintenance and reproductive probabilities within prevailing cultural rules rather than hard-coding aggression (Eisenegger et al., 2011; Sapolsky, 2017).
@@ -1506,7 +1507,7 @@ Report E installs the **chemical tuning-board** (`E-SCT`, `E-RCM`, `E-MTM`, `E-C
 - Shamay-Tsoory, S. G., & Abu-Akel, A. (2016). "The Social Salience Hypothesis of Oxytocin." *Biological Psychiatry*, 79(3), 194–202.
 - Nave, G., Camerer, C., & McCullough, M. (2015). "Does Oxytocin Increase Trust in Humans? A Critical Review of Research." *Perspectives on Psychological Science*, 10(6), 772–789.
 - De Dreu, C. K. W., Greer, L. L., Handgraaf, M. J. J., Shalvi, S., Van Kleef, G. A., Baas, M., Ten Velden, F. S., Van Dijk, E., & Feith, S. W. W. (2010). "The Neuropeptide Oxytocin Regulates Parochial Altruism in Intergroup Conflict Among Humans." *Science*, 328(5984), 1408–1411.
-- Picard, M., & McEwen, B. S. (2014). "Mitochondrial Allostatic Load Puts the 'Gluc' Back in Glucocorticoids." *Nature Reviews Endocrinology*, 10(5), 303–310.
+- Picard, M., Juster, R.-P., & McEwen, B. S. (2014). "Mitochondrial Allostatic Load Puts the 'Gluc' Back in Glucocorticoids." *Nature Reviews Endocrinology*, 10(5), 303–310.
 - Dantzer, R., O'Connor, J. C., Freund, G. G., Johnson, R. W., & Kelley, K. W. (2008). "From Inflammation to Sickness and Depression: When the Immune System Subjugates the Brain." *Nature Reviews Neuroscience*, 9(1), 46–56.
 - Felger, J. C., & Miller, A. H. (2012). "Cytokine Effects on the Basal Ganglia and Dopamine Function: The Subcortical Source of Inflammatory Malaise." *Frontiers in Neuroendocrinology*, 33(3), 315–327.
 - Li, J., Hu, Z., & de Lecea, L. (2014). "The Hypocretins/Orexins: Integrators of Multiple Physiological Functions." *British Journal of Pharmacology*, 171(2), 332–350.
@@ -1945,7 +1946,7 @@ Cues do not deliver neutral data; they **advertise state-weighted policies**:
 
 ### Artifact `G-AVT`: Avoidance Typology, Habit Automation & Action Feedback Loops
 
-#### Twelve Avoidance Variants (Preventing Single-Label Pathologizing)
+#### Ten Avoidance Variants (Preventing Single-Label Pathologizing)
 
 | Avoidance Variant | Core Function | Short-Term Payout | Long-Term Risk | Guardrail |
 |---|---|---|---|---|
@@ -3398,7 +3399,7 @@ The canon is complete.
 - Vasilyeva, N., Gopnik, A., & Lombrozo, T. (2018). "The Development of Structural Thinking About Social Categories." *Developmental Psychology*, 54(9), 1735–1744.
 - Amemiya, J., Mortenson, E., Heyman, G. D., & Walker, C. M. (2023). "Thinking Structurally: A Cognitive Framework for Understanding How People Attribute Inequality to Structural Causes." *Perspectives on Psychological Science*, 18(2), 259–274.
 - Astle, D. E., & Fletcher-Watson, S. (2020). "Beyond the Core-Deficit Hypothesis in Developmental Disorders." *Current Directions in Psychological Science*, 29(5), 431–437.
-- Martinez, G. J., Grover, T., Mattingly, S. M., Mark, G., D'Mello, S., Aledavood, T., Robles-Granda, P., Nies, K., Striegel, A., & Chawla, N. (2022). "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers." *JMIR Human Factors*, 9(3), e33754.
+- Martinez, G. J., Grover, T., Mattingly, S. M., Mark, G., D'Mello, S., Aledavood, T., Akbar, F., Robles-Granda, P., & Striegel, A. (2022). "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers." *JMIR Human Factors*, 9(3), e33754.
 - Looser, R. R., Metzenthin, P., Helfricht, S., Kudielka, B. M., Loerbroks, A., Thayer, J. F., & Fischer, J. E. (2010). "Cortisol Is Significantly Correlated with Cardiovascular Responses During High Levels of Stress in Critical Care Personnel." *Psychosomatic Medicine*, 72(3), 281–289.
 - American Psychiatric Association (2022). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev., DSM-5-TR). American Psychiatric Publishing.
 - World Health Organization (2019). *International Classification of Diseases for Mortality and Morbidity Statistics* (11th rev., ICD-11). World Health Organization.

@@ -37,7 +37,7 @@ Bottom-up biophysical energy audits of mammalian cortical grey matter (Attwell &
 - **Resting Potential Maintenance (~20%):** Sustaining baseline membrane polarization across neurons and glia.
 - **Presynaptic Release & Vesicular Recycling (~9%):** Transmitter cycling and `Ca2+` clearance.
 
-Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, neural channel capacity scales **quadratically (non-linearly)** with metabolic expenditure (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
+Because neural communication consumes roughly an order of magnitude more energy than local computation (Levy & Calvert, 2021 estimate ~35-fold communication-to-computation ratio in cortical wiring), evolution enforces **sparse distributed coding** (typically fewer than ~15% of cortical neurons simultaneously active) and energy-efficient synaptic transmission optimizing bits per joule rather than raw bit rate. Crucially, metabolic expenditure scales **quadratically (non-linearly)** with neural information capacity (`E ∝ I²`): achieving a 5-fold increase in information capacity demands roughly a **25-fold increase in energy cost** (Laughlin et al., 1998; Niven, Anderson, & Laughlin, 2007; Sterling & Laughlin, 2015). High-resolution, sustained precision control therefore hits steep biophysical cost walls rapidly.
 
 ---
 
@@ -292,7 +292,7 @@ Report D owns the **metabolic ledger, cognitive control pricing, fatigue differe
 
 ## 14. Doctrine Capsule
 
-1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and channel capacity scales quadratically with metabolic cost (`E ∝ I²`).
+1. Cognition is **energy-constrained control** (`D-NEL`): postsynaptic signaling dominates cortical ATP use, and metabolic expenditure scales quadratically with neural information capacity (`E ∝ I²`).
 2. **Inhibition is active work**, not a passive pause—sustained suppression taxes GABAergic and conflict-monitoring systems.
 3. Retire literal **"willpower = blood glucose"** depletion; model cognitive effort through **Expected Value of Control (EVC)** and **opportunity cost**.
 4. Treat **fatigue as a degenerate regulatory signal** (`D-FAT`)—never collapse sleepiness, sickness behavior, inflammation, motivational shifts, burnout, and post-exertional illness into one label.
@@ -314,6 +314,7 @@ Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`
 - Attwell, D., & Laughlin, S. B. (2001). "An Energy Budget for Signaling in the Grey Matter of the Brain." *Journal of Cerebral Blood Flow & Metabolism*, 21(10), 1133–1145.
 - Harris, J. J., Jolivet, R., & Attwell, D. (2012). "Synaptic Energy Use and Supply." *Neuron*, 75(5), 762–777.
 - Laughlin, S. B., de Ruyter van Steveninck, R. R., & Anderson, J. C. (1998). "The Metabolic Cost of Neural Information." *Nature Neuroscience*, 1(1), 36–41.
+- Niven, J. E., Anderson, J. C., & Laughlin, S. B. (2007). "Fly Photoreceptors Demonstrate Energy-Information Trade-Offs in Neural Coding." *PLOS Biology*, 5(4), e116.
 - Sterling, P., & Laughlin, S. (2015). *Principles of Neural Design*. MIT Press.
 - Levy, W. B., & Calvert, V. G. (2021). "Communication Consumes 35 Times More Energy than Computation in the Human Cortex, but Both Costs Are Needed to Predict Synapse Number." *Proceedings of the National Academy of Sciences*, 118(18), e2008173118.
 - Pellerin, L., & Magistretti, P. J. (1994). "Glutamate Uptake into Astrocytes Stimulates Aerobic Glycolysis: A Mechanism Coupling Neuronal Activity to Glucose Utilization." *Proceedings of the National Academy of Sciences*, 91(22), 10625–10629.

@@ -68,7 +68,7 @@ Because neural and peripheral tissues exhibit bidirectional plasticity, allostat
 | Regulatory State | Mechanistic Definition | Attentional & Precision Profile | Plastic & Pathophysiological Outcomes |
 |---|---|---|---|
 | **Allostatic Accommodation** | Moment-to-moment feedforward adjustment maintaining viability through changing demands | Dynamic, context-sensitive precision tuning; prompt mobilization and termination | Adaptive synaptic plasticity; intact autonomic flexibility and metabolic recovery |
-| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping baseline baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
+| **Allostatic Load** | Cumulative physiological wear from repeated stressors, failed habituation, or delayed termination | Elevated threat precision; heightened vigilance; creeping physiological baselines | Initial glucocorticoid-receptor desensitization; hippocampal/PFC dendritic remodeling; elevated resting pressure |
 | **Allostatic Overload** | Demand exceeds physiological and ecological buffering capacity | Rigid threat priors, central sensitization, or somatic dissociation (blunted interoception) | Structural vascular remodeling (arterial stiffening/hypertrophy), epigenetic shifts (e.g., *NR3C1* methylation), metabolic/immune dysregulation, systemic disease risk |
 
 Notice the mechanistic precision here: chronic vascular wall thickening (smooth-muscle hypertrophy and arterial stiffening) is **structural vascular remodeling**, whereas chronic stress-induced changes in glucocorticoid receptor gene (*NR3C1*) expression involve **epigenetic modifications** such as DNA methylation. Both occur under chronic allostatic overload, but keeping structural remodeling distinct from epigenetic regulation preserves causal clarity.
@@ -218,7 +218,7 @@ Report A establishes the **ontological constitution** of the entire 12-report ca
 - Barrett, L. F., & Simmons, W. K. (2015). "Interoceptive Predictions in the Brain." *Nature Reviews Neuroscience*, 16(7), 419–429.
 - Craig, A. D. (2002). "How Do You Feel? Interoception: The Sense of the Physiological Condition of the Body." *Nature Reviews Neuroscience*, 3(8), 655–666.
 - Critchley, H. D., & Harrison, N. A. (2013). "Visceral Influences on Brain and Behavior." *Neuron*, 77(4), 624–638.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Coan, J. A., & Sbarra, D. A. (2015). "Social Baseline Theory: The Social Regulation of Risk and Effort." *Current Opinion in Psychology*, 1, 87–91.
 - Csibra, G., & Gergely, G. (2009). "Natural Pedagogy." *Trends in Cognitive Sciences*, 13(4), 148–153.
 - Dehaene, S., & Cohen, L. (2007). "Cultural Recycling of Cortical Maps." *Neuron*, 56(2), 384–398.

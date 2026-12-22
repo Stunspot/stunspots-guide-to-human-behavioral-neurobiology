@@ -296,7 +296,7 @@ Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG
 - Pearl, J. (2009). *Causality: Models, Reasoning, and Inference* (2nd ed.). Cambridge University Press.
 - Poldrack, R. A. (2006). "Can Cognitive Processes Be Inferred from Neuroimaging Data?" *Trends in Cognitive Sciences*, 10(2), 59–63.
 - Poldrack, R. A. (2011). "Inferring Mental States from Neuroimaging Data: From Reverse Inference to Large-Scale Decoding." *Neuron*, 72(5), 692–697.
-- Bruineberg, J., Dolega, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
+- Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). "The Emperor's New Markov Blankets." *Behavioral and Brain Sciences*, 45, e183.
 - Colombo, M., & Palacios, P. (2021). "Non-Equilibrium Thermodynamics and the Free Energy Principle in Biology." *Biology & Philosophy*, 36(5), Article 41.
 - Ioannidis, J. P. A. (2005). "Why Most Published Research Findings Are False." *PLOS Medicine*, 2(8), e124.
 - Open Science Collaboration (2015). "Estimating the Reproducibility of Psychological Science." *Science*, 349(6251), aac4716.
