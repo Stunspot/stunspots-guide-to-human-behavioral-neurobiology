@@ -7,9 +7,10 @@
 **The Cognitive Ecology of Adaptive Regulation**  
 *A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.*
 
-![Status](https://img.shields.io/badge/status-v1.0_public_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
 ![Reports](https://img.shields.io/badge/source_reports-12-blue)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
+![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039283.svg)](https://doi.org/10.5281/zenodo.21039283)
 
@@ -17,9 +18,9 @@
 
 Its main audience is the model.
 
-When loaded into an AI workspace, retrieval pipeline, long-context session, agent memory layer, or project knowledge base, this canon gives the assisting model a disciplined map of human behavior as a nested regulatory ecology: prediction, allostasis, metabolic constraint, chemical tuning, social baseline, cultural priors, digital attention capture, feedback loops, and diagnostic guardrails.
+When loaded into an AI workspace, retrieval pipeline, long-context session, agent memory layer, or project knowledge base, this canon gives the assisting model a disciplined map of human behavior as a nested regulatory ecology: prediction, allostasis, metabolic constraint, chemical tuning, social baseline, cultural priors, digital attention capture, feedback loops, diagnostic guardrails, and Report L's unified artifact registry (`A-MBM` through `L-UCR`) with selective lens-trigger routing.
 
-Human readers can use it as a systems-literate field reference. Its deeper purpose is practical augmentation: to help AI systems reason about human behavior without collapsing into folk psychology, neurotransmitter mythology, moralized personality labels, or clinical overreach.
+Human readers can use it as a systems-literate field reference. Its deeper purpose is practical augmentation: to help AI systems reason about human behavior without collapsing into folk psychology, neurotransmitter mythology, triune-brain or left/right-brain clichés, moralized personality labels, or clinical overreach.
 
 At its core is a simple interpretive premise:
 
@@ -30,9 +31,9 @@ Use it as RAG substrate.
 Use it as model doctrine for behavioral analysis.  
 Use it as a guardrail against lazy neuro-reductionist nonsense wearing a lab coat.
 
-Part of the Stunspot’s Guide to… Advanced Knowledge Base Library
-Browse the full library: 
-[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](stunspot.com/#guides)
+Part of the Stunspot’s Guide to… Advanced Knowledge Base Library  
+Browse the full library:  
+[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
 
 ---
 
@@ -41,6 +42,8 @@ Browse the full library:
 - [Canon Map](./docs/canon-map.md) — report sequence, conceptual architecture, and volume logic.
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for humans, AI assistants, RAG systems, and long-context workflows.
 - [Knowledge Packs](./docs/knowledge-packs.md) — upload-format recommendations by use case.
+- [Status](./STATUS.md) — release maturity and corpus boundaries.
+- [Manifest](./MANIFEST.md) — complete file inventory and source-to-output mappings.
 
 ## Corpus Shape
 
@@ -60,18 +63,18 @@ The canon is organized across **4 volumes** and **12 reports**, from **A** throu
 
 It covers:
 
-- field ontology, levels of analysis, Markov-blanket framing, causal-boundary discipline, and scale-free regulatory ecology
-- operational epistemology, evidence tiers, causal humility, proxy-measurement limits, and claim-warrant grammar
-- predictive processing, active inference, precision weighting, policy selection, interoception, and allostatic control
-- neuroenergetics, metabolic budgets, cognitive control cost, fatigue signaling, and recovery debt
-- neuromodulators, endocrine signaling, immune cytokines, motivational tuning, effort valuation, and state switching
-- stress, sleep, autonomic dynamics, immune signaling, and organism-level recovery architecture
-- behavioral ecology, affordance landscapes, scarcity, constraint, decision pressure, and action-policy economics
-- social baseline theory, coalition dynamics, status, shame, belonging, social regulation, and relational load sharing
-- culture, narrative, ideology, rituals, symbols, collective prediction systems, and identity scripts
-- digital attention ecologies, algorithmic capture, platform-shaped cognition, and engineered uncertainty loops
-- feedback loops, nonlinear breakdown, phase transitions, attractor states, systemic failure modes, and repair dynamics
-- state-trait differentiation, differential mapping, diagnostic guardrails, measurement artifacts, and category-error prevention
+- field ontology, levels of analysis, Markov-blanket modeling boundaries, causal-boundary discipline, and retirement of triune-brain and hemispheric-personality myths
+- operational epistemology, evidence tiers, causal humility, fMRI reverse-inference calibration, behavioral-genetics guardrails, and claim-warrant grammar
+- predictive processing, active inference, Expected Free Energy decomposition, precision weighting, interoception, and allostatic control
+- neuroenergetics, metabolic budgets, cognitive control cost, Expected Value of Control, degenerate fatigue signaling, and recovery debt
+- neuromodulators, neuropeptides, endocrine signaling, immune cytokines, pathway/receptor specificity, motivational tuning, and pop-neuro myth retirement
+- stress mobilization, HPA/endocannabinoid termination, sleep architecture, circadian gating, immune signaling, autonomic state-lock, and Polyvagal Theory audit
+- behavioral ecology, affordance landscapes, scarcity, optimal/information foraging, avoidance loops, habit automation, and the social price of action
+- social baseline theory, coalition dynamics, dominance versus prestige, status versus power, social-evaluative threat psychoneuroimmunology, natural pedagogy, and norm enforcement
+- culture, narrative compression, identity scripts, ideological attractors, moral emotions, rituals, collective memory, anomie, and institutional scripts
+- digital attention ecologies, platform control loops, interruption costs, metricized belonging, algorithmic capture, regulatory choice, and humane friction design
+- nonlinear feedback loops, fold bifurcations, critical slowing down, hysteresis, allostatic overload typologies, biological degeneracy, and institutional trust cascades
+- state–trait differentiation, differential mapping, diagnostic guardrails, safe non-moralizing lexicon, and unified runtime artifact routing (`A-MBM` through `L-UCR`)
 
 ---
 
@@ -83,15 +86,15 @@ This volume establishes the canon's operating frame: human behavior as embodied 
 
 ### Volume 2 — E-G: Major Operating Domains I
 
-This volume maps the internal and ecological tuning systems that shape policy selection: chemical signaling, sleep-stress-immunity dynamics, and the affordance landscapes that make some actions cheap, costly, available, forbidden, or invisible.
+This volume maps the internal and ecological tuning systems that shape policy selection: pathway-specific chemical signaling, stress–sleep–immunity–autonomic dynamics, and the affordance landscapes that make actions cheap, costly, available, forbidden, or invisible.
 
 ### Volume 3 — H-J: Major Operating Domains II
 
-This volume scales behavior into social and symbolic environments: coalition regulation, status, shame, belonging, culture, narrative, ideology, collective prediction systems, and digital platforms as engineered attention ecologies.
+This volume scales behavior into social, symbolic, and engineered environments: coalition regulation, status, shame, belonging, culture, narrative, ideology, collective prediction systems, and digital platforms as adaptive attention ecologies.
 
 ### Volume 4 — K-L: Constraint, Breakdown, and Diagnostic Layers
 
-This volume provides the failure and interpretation layer: nonlinear feedback loops, phase transitions, systemic breakdown, state-trait confusion, differential mapping, and practical guardrails against unsupported diagnosis or moralized behavioral labeling.
+This volume provides the nonlinear failure, diagnostic guardrail, and runtime unification layer: feedback loops, phase transitions, degeneracy, state–trait differentiation, differential mapping, safe wording, and Report L's unified canon router (`A-MBM` through `L-UCR`).
 
 ---
 
@@ -154,6 +157,9 @@ Start with:
 ├── LICENSE.md
 ├── CITATION.cff
 ├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── SUPPORT.md
 ├── STATUS.md
 ├── MANIFEST.md
 ├── manifest.json
@@ -167,34 +173,28 @@ Start with:
 │   │   └── default.html
 │   └── assets/
 │       ├── brand/
-│       │   ├── coldwire-bg.jpg
-│       │   ├── readme-hero.png        # referenced placeholder; image asset to be added later
-│       │   ├── pages-hero.png         # referenced placeholder; image asset to be added later
-│       │   └── social-preview.png     # referenced placeholder; image asset to be added later
 │       └── css/
 │           └── style.css
 └── knowledge-packs/
-    ├── by-report/
-    │   └── 12 individual source reports
-    ├── compiled-packs/
-    │   └── 4 grouped upload packs
-    └── omnibus/
-        └── 1 whole-corpus bundle
+    ├── README.md
+    ├── by-report/          # 12 canonical source reports
+    ├── compiled-packs/     # 4 grouped upload packs
+    └── omnibus/            # 1 whole-corpus bundle
 ```
 
 ---
 
 ## Citation and License
 
-Version: **1.0**  
-Released: **2026-06-28**  
-License: **Creative Commons Attribution 4.0 International**  
+Version: **1.1**  
+Released: **2026-12-22** *(initial v1.0 public release: 2026-06-28)*  
+License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**  
 Author: **Sam “stunspot” Walker / Collaborative Dynamics**
 
 Citation metadata is available in [`CITATION.cff`](./CITATION.cff). License terms are stated in [`LICENSE.md`](./LICENSE.md).
 
 GitHub: https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology  
-Pages URL, after GitHub Pages is enabled: https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/
+Pages URL: https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/
 
 ---
 

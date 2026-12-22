@@ -43,7 +43,7 @@ Volume 4 provides the failure map and interpretive guardrails. It is the section
 | Code | Report | What It Establishes |
 |---|---|---|
 | K | [Feedback Loops, Phase Transitions, and Systemic Failure Modes](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/by-report/k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) | The nonlinear breakdown layer: attractors, feedback loops, tipping points, phase transitions, lock-in, collapse dynamics, and repair/recovery logic. |
-| L | [State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/by-report/l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) | The category-error prevention layer: state versus trait, adaptation versus pathology-adjacent pattern, constraint versus deficit, digital capture versus disorder, and safe wording. |
+| L | [State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/by-report/l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) | The category-error prevention and runtime unification layer: state versus trait, adaptation versus pathology-adjacent pattern, constraint versus deficit, digital capture versus disorder, safe wording, and the unified Canon Registry and Selective Lens-Trigger Router (`L-UCR`, routing all 49 artifacts `A-MBM` through `L-UCR`). |
 
 ## Compiled Packs
 
@@ -51,10 +51,10 @@ Compiled packs preserve the volume structure while reducing file count. They are
 
 | Pack | Coverage | Path |
 |---|---|---|
-| Volume 1. A-D Foundations of Adaptive Regulation | A-D | [`knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md) |
-| Volume 2. E-G Major Operating Domains I | E-G | [`knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md) |
-| Volume 3. H-J Major Operating Domains II | H-J | [`knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md) |
-| Volume 4. K-L Constraint, Breakdown, and Diagnostic Layers | K-L | [`knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md) |
+| Volume 1. A-D — Foundations of Adaptive Regulation | A-D | [`knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-1-a-d-foundations-of-adaptive-regulation.md) |
+| Volume 2. E-G — Major Operating Domains I | E-G | [`knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-2-e-g-major-operating-domains-i.md) |
+| Volume 3. H-J — Major Operating Domains II | H-J | [`knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-3-h-j-major-operating-domains-ii.md) |
+| Volume 4. K-L — Constraint, Breakdown, and Diagnostic Layers | K-L | [`knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/knowledge-packs/compiled-packs/knowledge-volume-4-k-l-constraint-breakdown-and-diagnostic-layers.md) |
 
 ## Omnibus
 

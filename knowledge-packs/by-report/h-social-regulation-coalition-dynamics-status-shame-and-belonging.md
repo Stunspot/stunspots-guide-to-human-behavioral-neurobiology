@@ -1,291 +1,226 @@
 # H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging
 
-## **1. Organismic Foundations of the Social Operating System**
+## 1. Abstract
 
-The human organism executes adaptive regulation within a fundamentally social landscape. From the perspective of evolutionary biology and computational neuroscience, the social environment does not function as an external, optional arena for independent agents; rather, it constitutes the primary ecological niche to which the human brain is physiologically and structurally adapted.1 The brain operates as an organ of predictive regulation, continuously adjusting internal homeostatic and allostatic variables to match the anticipated demands of its habitat.3
-
-In the hominin lineage, this predictive regulation became systematically intertwined with the presence, actions, and internal states of conspecifics.1 The human social operating system represents the dense regulatory infrastructure through which individuals outsource cognitive computation, distribute physiological risk, and minimize metabolic free energy.1 The neural self-model extends past the boundaries of individual skin, incorporating the social network as an active, structural component of the organism's homeostatic feedback loops.1
-
-## **2. Bioenergetic Economy and Social Baseline Theory**
-
-Social Baseline Theory formalizes this relational architecture by proposing that the default computational baseline of the human brain assumes immediate access to social resources.1 Within this framework, being alone does not constitute a neutral, objective state; instead, the brain treats social isolation as a profound violation of its evolutionary expectations, functioning as a high-risk experimental treatment that demands an immediate, costly upgrade in metabolic expenditure.1
-
-The brain treats social resources and personal metabolic resources interchangeably.1 Proximity to trusted coalition members signals to the central nervous system that environmental demands can be shared, allowing the individual to damp down autonomic vigilance and conserve internal glucose and oxygen reserves.1 Conversely, when an individual is isolated or cast out, the brain perceives an immediate contraction of available energy, forcing it to heavily invest its own limited bioenergetic resources into threat monitoring and self-preservation.1 This exchange explains why socially isolated individuals exhibit a significant increase in caloric and sugar consumption, even after rigorously adjusting for body mass index, weight-related self-image, depression, physical activity, income, and age.6 The systemic craving for glucose reflects the brain's attempt to compensate for the sudden loss of externalized social energy reserves.1
-
-| Somatic Variable | Social Proximity Baseline State | Isolated / Threat Activation State |
-| :---- | :---- | :---- |
-| **Autonomic Nervous System** | Parasympathetic dominance; low systemic friction 2 | Sympathetic overdrive; hyper-vigilant scanning 1 |
-| **Metabolic Consumption** | Cached to the network; high energy conservation 1 | Rapid individual depletion; elevated baseline sugar demands 1 |
-| **HPA-Axis Tone** | Stable diurnal rhythm; low baseline cortisol spikes 7 | Sustained baseline elevation; high reactivity 8 |
-| **Cognitive Load Apportionment** | Distributed across relational load-sharing nodes 1 | Concentrated on localized frontoparietal networks 2 |
-| **Immunological Configuration** | Homeostatic surveillance; balanced baseline expression 9 | Proinflammatory upregulation; cytokine mobilization 7 |
-
-## **3. Perceptual Scaling Dynamics and Resource Interchangeability**
-
-The biological economy of action dictates trays must optimize behavior by calculating estimated metabolic costs against perceived payoffs.1 To achieve this optimization without requiring constant, conscious calculation, the brain alters sensory perception in a top-down fashion, biasing decision-making directly at the level of conscious experience.2 Conscious visual experiences are sensitive to the physical resources immediately available to the body.10 For example, human observers overestimate the steepness of physical hills—perceiving an objective 25-degree incline as a daunting 45-degree slant—and judge distances to be significantly farther when they are fatigued, sleepy, physically unfit, elderly, stressed, or experiencing low blood sugar.1 This perceptual distortion is vividly illustrated by iconic urban landscapes like Lombard Street in San Francisco, which features an actual incline of roughly 18 degrees yet appears visually steep to pedestrian observers.10
-
-Remarkably, these perceptual scaling dynamics are modulated by the social context.10 Standing adjacent to a trusted relational partner, or simply visualizing a supportive individual, reduces the overestimation of hill slants and distances.6 The visual system incorporates the presence of a social resource directly into its metabolic cost calculations, reading the friend as literal bioenergetic capital that renders the environment less demanding.1 Conversely, the presence of an antagonistic, disliked, or unsupportive individual exaggerates the overestimation, inflating the perceived cost of physical movement.5 Measures of individual differences in physical fitness can predict distance and slant estimates before any laboratory intervention, with highly fit individuals perceiving objects as closer.10 Social resources function as the psychological equivalent of physical fitness, expanding the perceived affordance landscape by rendering environmental challenges reachable and manageable.1
-
-| Perceptual Parameter | Baseline / High Social Support Context | Isolated / Low Social Support Context | Antagonistic / Hostile Social Context |
-| :---- | :---- | :---- | :---- |
-| **Perceived Hill Incline (25-degree Actual)** | Attenuated overestimation (closer to 30 degrees) 10 | Standard overestimation (inflated to 45 degrees) 10 | Exaggerated overestimation (inflated above 49 degrees) 5 |
-| **Spatial Distance Estimation** | Compressed; objects appear closer and attainable 10 | Extended; destinations appear remote and costly 10 | Hyper-extended; paths appear blocked or hostile 5 |
-| **Motivation Valence** | Positive approach motivation; high policy flexibility 3 | Conservative avoidance; risk mitigation 1 | Hyper-vigilant defense; defensive policy truncation 9 |
-| **Caloric Cost Prediction** | Low; actions perceived as metabolically cheap 6 | High; actions perceived as metabolically expensive 2 | Extreme; actions perceived as dangerous/prohibitive 10 |
-
-## **4. Relational Extension Geometry and Self-Model Architecture**
-
-The operationalization of social baseline adaptation requires a fundamental reconfiguration of the neural self-model.1 The predictive brain constructs internal probabilistic representations of the causal factors that generate sensory observations.3 Under conditions of sustained relational proximity, the brain incorporates familiar social partners directly into its neural representations of the self.1 This relational extension geometry alters the computational mapping of emotion regulation and threat reactivity.1
-
-Neuroimaging investigations demonstrate that when an individual faces a threat while holding the hand of a healthy, rewarding relational partner, neural activity decreases across circuits dedicated to the self-regulation of emotion, such as the dorsolateral prefrontal cortex (DLPFC) and anterior cingulate cortex (ACC).2 Crucially, this reduction in distress occurs without any corresponding increase in the activation of alternative inhibitory structures.2 This lack of compensatory activation indicates that social support does not operate by triggering intra-individual emotional regulation or self-control; instead, it signals a direct return to a baseline state of relative calm.2 The brain outsources vigilance and regulatory effort entirely, encoding the relational partner as an effortless extension of its own homeostatic infrastructure.1 When a relationship is disrupted or severed, the brain must redefine the self as an independent agent, an architecturally painful process that requires rebuilding predictive models, increases physiological effort, and diminishes systemic well-being.1
-
-| Neural Region / Circuit | High-Trust Relational Proximity Activation | Relational Severance / Ostracism Activation |
-| :---- | :---- | :---- |
-| **Dorsolateral Prefrontal Cortex (DLPFC)** | Marked reduction; regulatory outsourcing 2 | Hyperactive; intensive individual policy computation 11 |
-| **Anterior Cingulate Cortex (ACC)** | Quiescent; low baseline threat and conflict detection 2 | Hyperactive; acute tracking of relational misalignment 12 |
-| **Amygdalar Complex** | Dampened; low threat signaling and vigilance 2 | Elevated; persistent state of survival hyper-vigilance 7 |
-| **Striatal Reward Path** | Sustained baseline tone; reinforces joint proximity 3 | Blunted or dysregulated; high status anxiety and depletion 13 |
-
-## **5. Risk Distribution Mechanics and Environmental Uncertainty Insulation**
-
-Risk distribution within a social ecology functions as a cooperative insurance architecture that insulates the organism from environmental volatility.1 In a solitary state, the individual generative model must compute all threat probabilities across a complex, unpredictable environment.3 This unbuffered calculation forces the organism to maintain high baseline precision on all potential threat channels, a state characterized by constant cortisol release and autonomic friction.8
-
-By embedding itself within a cooperative social network, the organism distributes probabilistic risk across the collective body.1 The network acts as a decentralized sensor array where information foraging is shared among members.3 Signals of safety and danger are distributed via communication systems, allowing individual brains to resolve environmental uncertainty before it demands structural physiological adjustments.3 This collective insulation dampens individual threat vigilance, ensuring that personal allostatic systems are activated only when a threat breaches the protective social buffer.2
-
-| Risk Configuration Variable | Solitary Micro-Ecology | Distributed Network Topology |
-| :---- | :---- | :---- |
-| **Sensor Density** | Single-node observation; restricted field 14 | Multi-node array; high cross-verifying visibility 3 |
-| **Uncertainty Resolution** | High internal computational latency; high stress 1 | Rapid collective resolution; outsourced to common ground 3 |
-| **Threat Buffer Efficiency** | 0% (Individual bears full force of impact) 2 | High (Distributed across coalition assets) 1 |
-| **Vigilance Decay Rate** | Minimal; persistent hyper-vigilant states 7 | Rapid; returns swiftly to quiet baseline equilibrium 2 |
-
-## **6. Metabolic Load Sharing and Collective Policy Spaces**
-
-Load sharing extends beyond the collective distribution of external threats to encompass the cooperative execution of complex, multi-stage behavioral goals.1 Hominin survival requires the deployment of action sequences whose physical and cognitive costs far exceed the capacity of an isolated human body.4 To overcome this boundary, human agents construct a collective policy space where actions are synchronized across multiple somatic units simultaneously.3
-
-This load sharing is driven by specialized neural and cognitive adaptations for joint attention, cooperative intentionality, preference-sharing, and mutual predictability.1 When human agents operate within a trusted coalition, the expected free energy of a collective policy is computed using the pooled bioenergetic reserves of the entire group.3 The predictive brain integrates the physical strength, specialized tools, and domain expertise of coalition partners directly into its internal economy of action.1 This integration expands the boundaries of the policy repertoire, making ambitious, multi-generational cultural projects possible by converting high-cost individual actions into low-cost collective routines.2
-
-## **7. Active Inference and the Mathematics of Social Governance**
-
-Active inference models the adaptive organism as a hierarchical generative model that minimizes expected free energy (G) to ensure survival and avoid homeostatic failure.3 Expected free energy is the mathematical framework that guides policy selection (pi), ensuring that the agent selects action sequences that optimize both pragmatic value (conformance to prior biological preferences) and epistemic value (the resolution of environmental uncertainty).3 This relationship is formalized as:
-
-G(pi) approx sum_tau E_q(o_tau, s_tau | pi) [ln q(s_tau | pi) - ln p(o_tau) + ln q(s_tau | o_tau, pi) - ln q(s_tau | pi)]
-
-Within this formalization, o_tau represents future sensory observations, s_tau denotes future hidden states of the world, and p(o_tau) represents the agent's prior preferences over outcomes.3
-
-The primary computational challenge for a solitary brain is that computing this expectation over a vast, fluid environment requires immense, continuous processing power, which translates to high metabolic strain.1 Social governance solves this problem by using culture to standardize environmental states.3 By aligning individual generative models within a shared framework, human societies establish high-level statistical regularities that render the behavior of conspecifics highly predictable.3 This synchronization reduces sensory surprise, lowers prediction error, and decreases the expected free energy of social interaction, allowing individuals to maintain allostatic equilibrium with minimal computational expenditure.3
-
-| Computational Component | Definition and Social Mapping | Impact on Expected Free Energy (G) |
-| :---- | :---- | :---- |
-| q(o_tau, s_tau | pi) | Predictive distribution over future observations and hidden states 3 | Stabilized by shared Regimes of Expectations 3 |
-| ln p(o_tau) | Prior preferences; socially learned definitions of viable states 3 | Standardized by natural pedagogy and cultural conformity 3 |
-| ln q(s_tau | o_tau, pi) | Ambiguity term; uncertainty regarding environmental states 3 | Compressed via the deployment of shared deontic cues 3 |
-| ln q(s_tau | pi) | Entropy term; the diversity of potential future paths 3 | Constrained by coalitional rules and action permissions 16 |
-
-## **8. Regimes of Expectations and the Generalized Other**
-
-A Regime of Expectations (ROE) is defined as a shared, culturally structured set of probabilistic expectations regarding environmental states and human behavioral patterns, characteristic of a specific group.3 Hominin agents are initialized into an already existing ROE during early development.3 This transmission occurs through the selective patterning of attention, joint focus, and salience attribution, guided by mature members of the community.3
-
-The ROE provides the predictive brain with a standardized baseline, forming the computational infrastructure of the "Generalized Other"—the internalized, aggregated model of the attitudes, norms, and behavioral tendencies of the entire community.3 When selecting a policy, the predictive brain automatically completes the pattern by querying this internalized Generalized Other, evaluating: "What does a person such as I do in a situation such as this?".16 This predictive mechanism replaces expensive, online rational calculations with rapid, neocortical pattern completion, enabling smooth social coordination while conserving precious cognitive and metabolic energy.16
-
-## **9. Computational Deontic Value and Environmental Caching Architectures**
-
-To formalize social conformity and norm enforcement within active inference, the framework introduces the computational construct of deontic value.3 Deontic value is an attribute assigned to choices, behaviors, or action sequences that inherit value directly from institutional markers or deontic cues in the eco-niche (e.g., red traffic lights, religious boundaries, or symbols on a police uniform) which denote an obligatory social rule.3
-
-| Deontic Element | Environmental Manifestation | Epistemic Utility | Pragmatic Benefit |
-| :---- | :---- | :---- | :---- |
-| **Formal Legal Markers** | Signage, boundaries, written codes 16 | Eliminates regulatory ambiguity 18 | Prevents structural institutional sanctions 18 |
-| **Institutional Insignia** | Uniform symbols, tools of office 3 | Signals explicit enforcement authority 3 | Prevents direct physical or resource penalties 19 |
-| **Conventional Layouts** | Public spatial boundaries, architectural design 3 | Standardizes interpersonal behavioral distance 16 | Lowers social friction and prediction error 3 |
-| **Status Indicators** | Badges of prestige, expert markers 20 | Identifies high-fidelity sources for copying 21 | Maximizes cultural learning efficiency 3 |
-
-Through deontic value engineering, human societies cache or outsource complex epistemic and pragmatic values directly into the physical landscape.3 An individual does not need to compute the probabilistic danger of cross-traffic or conflict from scratch; instead, they observe a deontic cue, recognize its absolute authority, and execute the pre-computed, compliant policy.3 Trusted others and the deontic cues they produce serve as reliable sources of information that humans leverage effortlessly, enabling the cognitive processing demands of a complex society to be offloaded into the environment.3
-
-## **10. Cultural Affordances and the Topology of Social Conformity**
-
-The interaction between the human agent and the engineered cultural landscape produces a dense field of cultural affordances—the specific set of action possibilities, social roles, and behavioral routes available to an individual within a given cultural framework.3 Within this framework, perception is an instrument for action selection.3 Human agents utilize culturally marked cues to dynamically navigate their social space, zooming in effortlessly on contextually appropriate affordances while ignoring vast numbers of physically possible but socially forbidden policies.3
-
-Social conformity emerges as an adaptive learning strategy for navigating highly uncertain or volatile environments.3 When an individual is naive or uncertain regarding their own sensory inferences, the active inference model predicts a reliance on conformist priors.3 If the number of environmental demonstrators or coalitional replicators is high, the agent elevates the precision of the social prior, aligning its internal generative model with the trusted majority.3 Conformity is not a passive submission, but a highly efficient mathematical strategy to optimize prediction error minimization by borrowing the proven policies of a stable cultural network.3
-
-## **11. Dual Strategies Theory: Bifurcated Pathways to Social Rank**
-
-Dual Strategies Theory establishes that human social groups rapidly self-organize into hierarchies where members vary in their level of power, influence, and status.13 Social status represents the relative social worth assigned to an individual by a group, serving as a critical pricing signal within the social operating system.19 Human hierarchies form instantaneously, automatically, and without conscious thought, even when individuals explicitly desire egalitarian outcomes.17 To navigate these inevitable asymmetries, human psychology deploys two evolutionarily distinct, independent behavioral pathways to achieve and preserve social rank: Dominance and Prestige.13
-
-| Functional Attribute | Dominance-Based Pathway | Prestige-Based Pathway |
-| :---- | :---- | :---- |
-| **Phylogenetic Origin** | Ancient; shared with non-human primate lineage 13 | Derived; unique human specialization for culture 21 |
-| **Deference Mechanics** | Coerced through threat of harm or resource loss 19 | Freely conferred based on respect and admiration 13 |
-| **Target Emotional State** | Fear, submission, and physiological anxiety 13 | Respect, validation, and a desire for learning 13 |
-| **Leader Emotional Drive** | Hubristic pride; arrogance; self-centered conceit 19 | Authentic pride; pro-sociality; communal focus 19 |
-| **Resource Allocation Mode** | Selfish monopolization; withholding from group 13 | Generous distribution; advancing collective goals 19 |
-| **Structural Stability** | Demands continuous enforcement and vigilance 13 | Stable over time; maintained by group consent 24 |
-
-## **12. Coercive Dominance: Coercion Dynamics, Threat Signaling, and Consumption**
-
-The Dominance pathway relies on the coercive exploitation of control over costs and benefits to extract forced deference from subordinates.23 Dominant individuals establish and maintain rank through aggression, intimidation, manipulation, and the strategic withholding of vital resources.13 This strategy is supported by specific physical, behavioral, and psychological cues that signal the capacity to inflict harm.19 Human observers rapidly detect these markers, adjusting their submissive behavior to minimize the risk of conflict.20
-
-| Dominance Cue Category | Specific Physical or Behavioral Signature | Computational Signal to Subordinates |
-| :---- | :---- | :---- |
-| **Morphological Cues** | Robust facial structure; large physical size and strength 19 | Signals immediate physical combat capacity 19 |
-| **Vocal Kinetics** | Lowered vocal pitch; steady, uninflected delivery 19 | Signals low autonomic arousal and high assertion 19 |
-| **Kinesic Displays** | Spatially expansive nonverbal postures; direct eye contact 19 | Signals territorial claim and absence of fear 19 |
-| **Personality Profile** | High extraversion; high trait dominance; low agreeableness 19 | Signals willingness to tolerate high social friction 19 |
-| **Behavioral Strategy** | Direct coercion; verbal aggression; resource monopolization 19 | Imposes a high bioenergetic penalty for resistance 23 |
-
-At the group level, dominance hierarchies are rigid, authoritarian, despotic, and prone to ingroup violence.23 Dominant leaders exhibit a selfish disregard for group welfare, consistently prioritizing personal gain over collective success.19 This coercive dynamic generates intense social anxiety among group members, altering their consumption patterns.13 Groups dominated by coercive hierarchies exhibit a pronounced preference for conspicuous consumption.13 This drive for status displays functions as a visual defense mechanism, attempting to mitigate status anxiety by signaling resource access within a volatile social environment.13
-
-## **13. Volitional Prestige: Expert Deference, Social Learning, and Domain Specificity**
-
-In contrast to dominance, the Prestige pathway evolved as an adaptation to maximize the efficiency of cultural evolution and social learning.20 Prestige represents influence that is willingly and freely granted to individuals who are respected for their specialized skills, success, or knowledge.13 Rather than evoking fear, prestigious individuals inspire admiration, prompting subordinates to actively seek out their company, track their gaze, and copy their actions.13 This voluntary deference provides a major evolutionary benefit: it allows novices to bypass slow trial-and-error learning by rapidly adopting the proven expertise of prestigious mentors.20
-
-| Personality Dimension | Impact on Dominance Attainment | Impact on Prestige Attainment |
-| :---- | :---- | :---- |
-| **Extraversion** | Highly positive; drives assertive social dominance 19 | Highly positive; facilitates network building 19 |
-| **Agreeableness** | Negatively related; agreeableness impairs coercion 19 | Highly positive; fosters communal trust 19 |
-| **Conscientiousness** | Neutral or context-dependent 19 | Highly positive; predicts team task success 19 |
-| **Neuroticism** | Lowered status; high anxiety undermines command 19 | Lowered status; signals emotional instability 19 |
-| **Openness to Experience** | Minimal impact on coercive capacity 19 | Moderately positive; correlates with expertise 19 |
-
-Prestige hierarchies are flexible, cooperative, and domain-specific.13 An individual may hold high prestige and influence within a technological task group, yet have no transferable influence within a political or social domain.13 Highly prestigious individuals display authentic, competence-based pride and remain communal and pro-social.19 They prioritize collective success over personal gain, stabilizing the group hierarchy by reducing social distance and fostering solidarity rather than fear.17
-
-## **14. Status Asymmetries, Power Metrics, and Action Permissions**
-
-Status hierarchies dictate the asymmetrical allocation of action permissions and social influence within a group.17 High-ranking individuals are granted explicit privileges, including the authority to lead discussions, exemption from undesirable tasks, control over group decisions, and the freedom to satisfy personal desires.17 To maintain clarity within the social operating system, a conceptual distinction must be maintained between Status and Power.17 Status reflects the subjective social worth and respect assigned to an individual by the group, whereas Power represents the objective, asymmetric control over scarce resources and outcomes.17
-
-| Dimension for Contrast | High Status / Low Power Profile | High Power / Low Status Profile |
-| :---- | :---- | :---- |
-| **Social Evaluation** | Rated as fair, communal, and highly respected 19 | Rated as unfair, self-serving, and ruthless 19 |
-| **Empathy Orientation** | Elevated; high empathetic accuracy and alignment 19 | Suppressed; ruthless pursuit of strategic goals 19 |
-| **Influence Mechanics** | Relies on voluntary alignment and persuasion 17 | Relies on direct leverage, command, and control 17 |
-| **Gender Preference Profile** | Strongly preferred by women in status selections 19 | Strongly preferred by men in power selections 19 |
-
-These dynamics display complex gender variations and change over time.24 Gender norms often align dominance with masculine stereotypes and prestige with communal, feminine stereotypes.24 Consequently, women who employ dominance-based strategies frequently face social backlash, as coercion violates prescriptive gender roles.24 Individuals seeking long-term relationships are attracted to prestige, which signals intelligence, cooperation, and competence, whereas dominance is found attractive exclusively in short-term or high-conflict scenarios.24 When unacquainted individuals first form a group, initial status markers can be highly asymmetric, with dominant males rapidly asserting authority; however, time equalizes these effects.24 As group members gain experience with one another, dominance-based influence attenuates, allowing prestige, proven competence, and cooperative track records to dictate long-term social standing.24
-
-## **15. Psychoneuroimmunology of Social-Evaluative Threat**
-
-When an individual's social status, identity, or group belonging is challenged, the brain registers this event as a Social-Evaluative Threat (SET).7 SET is defined as an acute context in which the self could be judged negatively by others.8 The human psychoneuroimmunological system treats negative social evaluation with the identical biological severity as an imminent physical attack or tissue wounding.9
-
-The brain maps threats to the social self directly onto subcortical survival networks, initiating a coordinated neuroendocrine and immunological cascade.9 This integrated response represents an evolutionary adaptation designed to prepare the organism for the physical consequences of social defeat, subordination, or total ostracism—contexts historically associated with high rates of trauma, infection, and severe metabolic deprivation.9
-
-## **16. Endocrine Kinetics: HPA-Axis Dynamics and Glucocorticoid Resistance**
-
-The primary neuroendocrine marker of acute social-evaluative threat is the rapid activation of the Hypothalamic-Pituitary-Adrenal (HPA) axis, resulting in a pronounced surge in salivary cortisol.8 Methodological manipulations, such as the Trier Social Stress Test, demonstrate that social evaluation—rather than mere social presence or cognitive effort—is the active ingredient that triggers this massive cortisol release.8 When participants execute a challenging tone-counting task under high cognitive load without an audience, cardiovascular and endocrine parameters remain stable; however, when they deliver a speech in front of a critical panel of evaluators, cortisol levels spike dramatically.8 Cortisol acts as a vital regulatory hormone that reorganizes metabolic priorities, mobilizing glucose reserves to fuel emergency action selections.7
-
-Under prolonged or severe SET, this endocrine response undergoes a pathological transition.9 Glucocorticoids typically operate through a negative feedback loop to inhibit and shut down inflammatory processes throughout the body.9 However, intense social threats trigger a down-regulation of glucocorticoid receptors on the surface of immune cells.9 This receptor down-regulation causes a profound reduction in glucocorticoid sensitivity, resulting in functional glucocorticoid resistance.9 Consequently, the endocrine system loses its capacity to reign in inflammatory pathways, leading to a simultaneous elevation of both circulating cortisol and systemic inflammation.9
-
-| Physiological Biomarker | Baseline/Secure Belonging State | Acute Social-Evaluative Threat (SET) | Chronic Social Defeat State |
-| :---- | :---- | :---- | :---- |
-| **Salivary Cortisol Kinetics** | Normal diurnal curve; predictable morning peak 7 | Acute, rapid upsurge; prolonged clearance latency 8 | Dysregulated, flattened diurnal curve; blunted reactivity 7 |
-| **Glucocorticoid Receptor Sensitivity** | High; efficient negative feedback loop function 9 | Rapid down-regulation; initiation of resistance 9 | Severe functional resistance; complete feedback failure 9 |
-| **Proinflammatory Cytokine Output** | Low baseline expression; localized tracking 9 | Measurable spike in circulating IL-6 and TNF-alpha 7 | Sustained systemic inflammation; high basal expression 9 |
-| **Cardiovascular Stress Signature** | Stable heart rate; high heart rate variability (HRV) | Elevated blood pressure; sustained tachycardia 8 | Vascular remodeling; chronic hypertensive setting |
-
-## **17. Immunological Cascade Architecture: Proinflammatory Cytokine Dynamics**
-
-The down-regulation of glucocorticoid receptor sensitivity under social threat leads directly to an uninhibited proinflammatory cytokine cascade.9 Immune cells, freed from glucocorticoid inhibition, accelerate the production and release of primary signaling molecules, specifically interleukin-6 (IL-6) and tumor necrosis factor-alpha (TNF-alpha).7 This cascade represents an evolutionary adaptation to prepare the innate immune system for potential wounding or localized infection stemming from an antagonistic social encounter or physical dominance contest.9
-
-This immunological cascade is heavily moderated by an individual's subjective socioeconomic status (SES) and their access to perceived social support.7 Individuals who report lower subjective SES in adulthood exhibit significantly poorer self-rated health, higher depression, greater susceptibility to cold viruses, and elevated cortisol levels during stress recovery.7 However, daily perceived social support acts as a powerful neurobiological buffer.7 When social support is high, individuals with lower subjective SES exhibit attenuated cortisol and lower proinflammatory cytokine reactivity, neutralizing the health risks typically associated with low social standing.7 High-quality relational infrastructure reduces threat sensitivity within the amygdala and anterior insula, preserving receptor sensitivity and protecting the body from inflammatory wear-and-tear.7
-
-## **18. Allostatic Sickness Behavior and Submissive Policy Truncation**
-
-When proinflammatory cytokines cross the blood-brain barrier, they interact with the central nervous system to induce a coordinated behavioral shift known as "sickness behavior" or "submissive disengagement".9 This syndrome represents a highly organized allostatic strategy characterized by anhedonia, lethargy, social withdrawal, hyperalgesia, and a total collapse of exploration or approach-oriented policies.9
-
-Under severe status threat or ostracism, this submissive disengagement is deployed to preserve life.9 By shutting down goal-seeking behavior and entering a state of behavioral submission, the defeated individual signals non-threat to dominant conspecifics, minimizing the likelihood of further aggression or physical expulsion.9 Sickness behavior reallocates metabolic energy away from external policy execution and toward internal immunological defense and tissue repair.9 However, if the threat is unceasing, this submissive policy truncation becomes chronic, locking the organism into an allostatic trap that manifests clinically as severe depression and systemic metabolic exhaustion.7
-
-## **19. Natural Pedagogy and Ostensive Communication Infrastructures**
-
-Human survival depends on our capacity to transmit cognitively, causally, and teleologically opaque cultural knowledge across generations.15 Instrumental actions are often causally opaque because the physical laws connecting the behavior to its ultimate outcome are invisible to a naive observer, or teleologically opaque because the sub-goals are detached from immediate biological needs.15 To overcome this learnability problem, humans evolved Natural Pedagogy—a specialized, human-specific cognitive adaptation that enables the rapid transmission of generic cultural information via communication.4
-
-Natural pedagogy operates through a dedicated system of ostensive communication.14 Human infants possess an innate preparedness to detect ostensive signals, which indicate that an expert user is intentionally addressing them with the purpose of demonstrating generalizable knowledge.4 These primary ostensive cues include:
-
-* Sustained, direct eye contact 4  
-* Infant-directed speech (motherese) featuring exaggerated pitch contours 4  
-* Contingent interactive reactivity 4
-
-Upon receiving an ostensive signal, infants develop strong referential expectations.14 They automatically follow subsequent gaze shifts or pointing gestures to isolate the intended target, establishing a shared deictic space that anchors language acquisition and cultural learning.27
-
-## **20. Generic Interpretation Biases and the Cognitive Opacity Learnability Problem**
-
-The core computational mechanism of natural pedagogy dictates that information extracted from an ostensive demonstration is processed using a unique "generic interpretation bias".14 When an adult interacts with an object non-ostensively, an observing child decodes the event as episodic—restricted to that specific person, object, and immediate time frame.14 However, when the exact same action is prefaced by an ostensive cue, the interpretation bias compels the child to decode the information as a timeless, generalizable, and culturally shared rule regarding object kinds.14 Non-verbal demonstrative gestures like pointing are immediately taken to refer to the object kind rather than the particular item present in the room.15
-
-| Context Type | Signaling Stimuli | Cognitive Target | Scope of Learning |
-| :---- | :---- | :---- | :---- |
-| **Episodic Interaction Context** | Absent eye contact; detached vocalization; solitary task action 14 | Particular object instance; localized event 14 | Restricted to the immediate "here and now" 14 |
-| **Pedagogical Interaction Context** | Direct eye contact; infant-directed speech; contingent reactivity 4 | Abstract object kind; cultural category 14 | Timeless, generalizable conventional knowledge 4 |
-
-This generic interpretation bias explains the classic Piagetian A-not-B object search error.14 When an adult experimenter repeatedly and ostensively hides an object in location A, the 10-month-old infant does not merely encode the episodic fact that the object is under cloth A.14 Instead, due to the natural pedagogy default, they interpret the demonstration as a conventional, categorical rule: "This kind of object belongs under cloth A".14 When the object is subsequently moved to location B without ostensive cues, the infant searches at location A because they are executing the generalized rule rather than tracking the episodic path of the object.14 When the object search task is presented without accompanying ostensive gestures, infants perform significantly better, tracking the object accurately.14 Humans sacrifice absolute episodic precision to achieve an unrivaled capacity for rapid, transgenerational cultural knowledge accumulation.4
-
-## **21. Norm Enforcement Architectures and DLPFC Integration Dynamics**
-
-The preservation of a stable cooperative ecology requires robust norm enforcement architectures to deter exploitation and punish departures from the shared Regime of Expectations.11 Norm enforcement is a multi-component neurocognitive construct that requires the execution and orchestration of distinct subcomputations.11 These include evaluating the moral permissibility of an action relative to codes of conduct, assessing causal responsibility, and analyzing intentionality and mentalistic inferences to establish blameworthiness (culpability).11 Observers use legal cues, such as official signs, and social cues, such as low prevalence of an action, to judge whether an actor broke a norm knowingly or in bad faith.18 Ignorance confers less exculpation if a rule is widely publicized.18
-
-At the linguistic level, expressions of deontic modality communicate meanings of moral acceptability, obligation, and permission, serving as a primary tool for verbal sanctions and the informal expression of disapproval.29
-
-| Modality Classification | Core Semantic Definition | Behavioral and Regulatory Function |
-| :---- | :---- | :---- |
-| **Deontic Modality** | Relating to obligations and permissions deriving from rules or norms 29 | Drives direct social sanctioning and compliance enforcement 29 |
-| **Epistemic Modality** | Relating to the certainty of knowledge and logical inference 29 | Evaluates the validity of evidence and mentalistic states 18 |
-| **Circumstantial Modality** | Relating to external possibilities forced by local conditions 29 | Tracks physical barriers and environmental constraints 29 |
-| **Dynamic Modality** | Relating to abilities and needs internal to the agent 29 | Assesses individual capacity and intentional control 29 |
-
-Neurofunctional mapping demonstrates that the right dorsolateral prefrontal cortex (DLPFC, specifically the anterior aspect of Brodmann Area 46 / rostrolateral PFC) serves as the critical convergence zone for these subcomputations.11 The DLPFC operates according to an integration-and-selection hypothesis.11 It is responsible for integrating output representations from decision-relevant subtasks (such as harm evaluations and culpability ratings) during norm enforcement, using this unified signal to bias response selection toward the most contextually appropriate punishment option.11
-
-Applying repetitive transcranial magnetic stimulation (rTMS) to disrupt the right DLPFC significantly reduces the severity of punishment choices assigned to norm-violators without affecting the subjective ratings of their blameworthiness, demonstrating a causal dissociation between judging moral responsibility and executing norm-enforcing actions.11
-
-[Permissibility Evaluation (ACC/Insula)] --|  
-                                           v  
- ----> ---> [Contextual Punishment Choice]  
-                                           ^  
-[Culpability Inference (mPFC)] ------------|
-
-## **22. Synthesis of the Social Operating System and Allostatic Equilibrium**
-
-Deontic affordances define the action possibilities, permissions, and obligations that populate the human regulatory landscape, framing behavior through the non-epistemic logic of what is mandatory or forbidden.29 Within the brain, these complex normative demands are executed via predictive pattern completion within hierarchical neocortical and hippocampal networks.16 Individual decision-making operates analogously to an autoregressive language model running on a global cortical workspace, continuously answering the implicit structural question: "What does a person such as I do in a situation such as this?".16
-
-| Attribute for Contrast | Explicit Norm Architecture | Implicit Norm Architecture |
-| :---- | :---- | :---- |
-| **Neural Substrate** | Hippocampal memory and deliberate reasoning systems 16 | Neocortical pattern-completion networks 16 |
-| **Processing Velocity** | Slow; requires conscious online calculation 16 | Fast; operates automatically and effortlessly 16 |
-| **Cognitive Resource Cost** | High; demands deliberate attention and focus 16 | Minimal; runs as a background process 16 |
-| **Linguistic Articulation** | Highly articulate; formally codified as explicit laws 16 | Poorly articulate; resists standard verbal formulation 16 |
-| **Acquisition Mode** | Explicit instruction and deliberate study 16 | Lifelong immersion in local Regimes of Expectations 3 |
-
-Explicit norms, such as written laws and formalized institutional codes, are mediated by hippocampal memory structures and slow, deliberate reasoning processes, allowing agents to consciously navigate novel or disputed legal landscapes.16 Conversely, implicit norms—such as interpersonal distance, subtle conversational turn-taking, and implicit gender role behaviors—become slowly consolidated directly into neocortical pattern-completion networks through lifelong immersion in the local Regime of Expectations.3 This implicit consolidation ensures that appropriate social behavior is executed automatically and effortlessly.16 The brain preserves its metabolic budget by substituting expensive rational self-regulation with automatic, neocortical pattern completion, maintaining allostatic equilibrium by ensuring the individual remains perfectly aligned with the distributed social operating system.2
-
-Ultimately, human social life is a regulatory ecology where relationships function as physical extensions of the organismic infrastructure.1 The human brain is evolutionarily optimized to assume continuous social proximity as its computational baseline state.1 When embedded in a high-trust, prestigious, and secure coalition, the individual generative model expands its policy repertoire, scales down the perceived bioenergetic costs of the environment, and minimizes expected free energy through distributed load sharing.1
-
-Conversely, the transition to states of social threat, coercive dominance, or ostracism triggers an immediate, survival-oriented reallocation of bodily resources.8 This social-evaluative threat prompts functional glucocorticoid resistance and proinflammatory cytokine cascades that systematically truncate the affordance landscape, inducing behavioral disengagement to protect the physiological substrate.9 Human enculturation is mediated by natural pedagogy adaptations that prioritize generic, kinds-based knowledge over episodic data, while norm stabilization relies on prefrontal integration architectures that calculate and execute contextual sanctions.11 This regulatory ecology ensures that individual homeostatic preservation is inextricably bound to the predictive coordination of the collective social architecture.3
-
-#### **Works cited**
-
-1. Social Baseline Theory: The Social Regulation of Risk and Effort ..., accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC4375548/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4375548/)  
-2. Social Baseline Theory Overview | PDF - Scribd, accessed May 12, 2026, [https://www.scribd.com/document/825995221/Social-Baseline-Theory-The-Role-of-Socia](https://www.scribd.com/document/825995221/Social-Baseline-Theory-The-Role-of-Socia)  
-3. Regimes of Expectations: An Active Inference Model of ... - Frontiers, accessed May 12, 2026, [https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00679/full](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00679/full)  
-4. Natural pedagogy as evolutionary adaptation, accessed May 12, 2026, [http://ektr.uni-eger.hu/wp-content/uploads/2015/11/gergely-csibra-natural-pedagogy-as-evolutionary-adaptation.pdf](http://ektr.uni-eger.hu/wp-content/uploads/2015/11/gergely-csibra-natural-pedagogy-as-evolutionary-adaptation.pdf)  
-5. Social Baseline Theory and Perception: How our relationships ground us to our neurological starting point - Laura E Fox, accessed May 12, 2026, [https://lauraefox.medium.com/social-baseline-theory-and-perception-how-our-relationships-ground-us-to-our-neurological-starting-5cbb9e1a9068](https://lauraefox.medium.com/social-baseline-theory-and-perception-how-our-relationships-ground-us-to-our-neurological-starting-5cbb9e1a9068)  
-6. Research | Virginia Affective Neuroscience Laboratory, accessed May 12, 2026, [https://affectiveneuroscience.org/research/](https://affectiveneuroscience.org/research/)  
-7. Subjective Socioeconomic Status Matters Less When Perceived Social Support Is High: A Study of Cortisol Responses to Stress - Faculty Websites, accessed May 12, 2026, [https://faculty.sites.uci.edu/crhlab/files/2019/11/2017-Hooker-Campos-Zoccola-Dickerson-2017.pdf](https://faculty.sites.uci.edu/crhlab/files/2019/11/2017-Hooker-Campos-Zoccola-Dickerson-2017.pdf)  
-8. (PDF) Social-Evaluative Threat, Cognitive Load, and the Cortisol and Cardiovascular Stress Response - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/publication/326217122_Social-Evaluative_Threat_Cognitive_Load_and_the_Cortisol_and_Cardiovascular_Stress_Response](https://www.researchgate.net/publication/326217122_Social-Evaluative_Threat_Cognitive_Load_and_the_Cortisol_and_Cardiovascular_Stress_Response)  
-9. Social-Evaluative Threat and Proinflammatory Cytokine Regulation ..., accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2761517/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2761517/)  
-10. Cognitive Processes Unfold in a Social Context: A Review and Extension of Social Baseline Theory - Frontiers, accessed May 12, 2026, [https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00378/full](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00378/full)  
-11. From blame to punishment: Disrupting prefrontal cortex activity reveals norm enforcement mechanisms - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5488876/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5488876/)  
-12. Social evaluative threat across individual, relational, and collective selves, accessed May 12, 2026, [https://ubwp.buffalo.edu/selfandmotivationlab/wp-content/uploads/sites/91/2024/04/Park-et-al.-2023-AESP.pdf](https://ubwp.buffalo.edu/selfandmotivationlab/wp-content/uploads/sites/91/2024/04/Park-et-al.-2023-AESP.pdf)  
-13. Dual strategies theory - Wikipedia, accessed May 12, 2026, [https://en.wikipedia.org/wiki/Dual_strategies_theory](https://en.wikipedia.org/wiki/Dual_strategies_theory)  
-14. Natural pedagogy - International Cognition and Culture Institute, accessed May 12, 2026, [https://cognitionandculture.net/wp-content/uploads/309ff2040b459be5c58da6a6ba49ad19227d.pdf](https://cognitionandculture.net/wp-content/uploads/309ff2040b459be5c58da6a6ba49ad19227d.pdf)  
-15. G. CSIBRA & G. GERGELY (2011) - INSTITUT JEAN NICOD, accessed May 12, 2026, [http://www.institutnicod.org/seminaires-colloques/prix-jean-nicod/recipiendaires-du-prix-jean-nicod-depuis-1993/g-csibra-g-gergely-2011/](http://www.institutnicod.org/seminaires-colloques/prix-jean-nicod/recipiendaires-du-prix-jean-nicod-depuis-1993/g-csibra-g-gergely-2011/)  
-16. A Theory of Appropriateness That Accounts for Norms of Rationality - arXiv, accessed May 12, 2026, [https://arxiv.org/pdf/2603.14050](https://arxiv.org/pdf/2603.14050)  
-17. Social Hierarchy: Power, Status, and Influence - Open Publishing, accessed May 12, 2026, [https://openpublishing.princeton.edu/read/social-hierarchy-power-status-and-influence](https://openpublishing.princeton.edu/read/social-hierarchy-power-status-and-influence)  
-18. (PDF) A cognitive account of how institutional pressures influence rule enforcement decisions - ResearchGate, accessed May 12, 2026, [https://www.researchgate.net/publication/404401562_A_cognitive_account_of_how_institutional_pressures_influence_rule_enforcement_decisions](https://www.researchgate.net/publication/404401562_A_cognitive_account_of_how_institutional_pressures_influence_rule_enforcement_decisions)  
-19. The Psychology of Social Status: Summary & Review | The Power Moves, accessed May 12, 2026, [https://thepowermoves.com/the-psychology-of-social-status-summary-review/](https://thepowermoves.com/the-psychology-of-social-status-summary-review/)  
-20. Understanding Social Hierarchies: The Neural and Psychological Foundations of Status Perception - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5494206/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5494206/)  
-21. Prestige and dominance-based hierarchies exist in naturally occurring human groups, but are unrelated to task-specific knowledge, accessed May 12, 2026, [https://royalsocietypublishing.org/rsos/article/6/5/181621/95061/Prestige-and-dominance-based-hierarchies-exist-in](https://royalsocietypublishing.org/rsos/article/6/5/181621/95061/Prestige-and-dominance-based-hierarchies-exist-in)  
-22. Effects of dominance and prestige based social status on competition for attentional resources - PMC, accessed May 12, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6385251/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6385251/)  
-23. Dominance in humans | Philosophical Transactions of the Royal Society B, accessed May 12, 2026, [https://royalsocietypublishing.org/rstb/article/377/1845/20200451/108787/Dominance-in-humansDominance-in-humans](https://royalsocietypublishing.org/rstb/article/377/1845/20200451/108787/Dominance-in-humansDominance-in-humans)  
-24. Dominance benefits men and prestige benefits women in social influence, but time equalizes these effects, study finds : r/psychology - Reddit, accessed May 12, 2026, [https://www.reddit.com/r/psychology/comments/1iahagk/dominance_benefits_men_and_prestige_benefits/](https://www.reddit.com/r/psychology/comments/1iahagk/dominance_benefits_men_and_prestige_benefits/)  
-25. Hierarchy, Status, & Aggression... - The Mandt System, accessed May 12, 2026, [https://www.mandtsystem.com/2021/03/08/hierarchy-status-aggression/](https://www.mandtsystem.com/2021/03/08/hierarchy-status-aggression/)  
-26. Dept. of Psychology and Social Behavior 4558 Social & Behavioral Sciences Gateway University of California, Irvine Irvine, C - Sally Dickerson, accessed May 12, 2026, [https://dickerson.socialpsychology.org/cv/dickerson2011.pdf](https://dickerson.socialpsychology.org/cv/dickerson2011.pdf)  
-27. Natural pedagogy - INSTITUT JEAN NICOD, accessed May 12, 2026, [http://www.institutnicod.org/IMG/files/csibra_gergely1.pdf](http://www.institutnicod.org/IMG/files/csibra_gergely1.pdf)  
-28. The linguistic roots of natural pedagogy - Frontiers, accessed May 12, 2026, [https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01424/full](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01424/full)  
-29. Beyond Deontic Modality: Possibilities, Necessities, and Social Norms in - Brill, accessed May 12, 2026, [https://brill.com/view/journals/jocp/aop/article-10.1163-26660393-bja10166/article-10.1163-26660393-bja10166.xml](https://brill.com/view/journals/jocp/aop/article-10.1163-26660393-bja10166/article-10.1163-26660393-bja10166.xml)
+This report opens **Volume 3 (Major Operating Domains II)** by formalizing the **human social operating system** inside *Stunspot's Guide to Human Behavioral Neurobiology*. Rather than treating social relationships as optional emotional scenery added atop an already-complete individual brain, Report H shows that reliable conspecifics are part of the human organism's primary bioenergetic and predictive baseline. Integrating Social Baseline Theory, active-inference Regimes of Expectations, Dual Strategies Theory (Dominance vs. Prestige), the psychoneuroimmunology of Social-Evaluative Threat (SET), Natural Pedagogy, and prefrontal norm-enforcement architectures, Report H delivers four reusable operational artifacts (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`).
 
 ---
+
+## 2. Executive Orientation
+
+Human nervous systems did not evolve for solitary survival. From infancy through adulthood, social connection directly regulates cardiovascular reactivity, HPA-axis output, immune gene expression, metabolic expenditure, and perceived affordance geometry. Belonging is not merely a pleasant feeling—it is **physiological risk-sharing and load-sharing infrastructure**. Conversely, ostracism, public humiliation, and status defeat register across neuroendocrine and immune pathways with biological urgency comparable to physical wounding.
+
+For an AI assistant interpreting conflict, conformity, status anxiety, people-pleasing, shame withdrawal, or institutional deference, Report H supplies concrete relational mechanics without reducing complex hierarchies to pop-evolutionary clichés ("alpha males") or moralizing social vulnerability as weakness.
+
+---
+
+## 3. Inherited Canon, Scope, and Foundational Thesis
+
+Report H inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`), Report B's epistemic and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`), Report C's Expected Free Energy and precision-weighting engine (`C-PCL`, `C-PWM`), Report D's metabolic ledger (`D-NEL`, `D-RST`), Report E's oxytocin/vasopressin/opioid/cortisol tuning (`E-RCM`, `E-CIW`), Report F's stress–immune state-locks (`F-SDM`, `F-SLF`), and Report G's **social price of action** (`G-SPA`).
+
+**Foundational Thesis:** Human adaptive regulation is constitutively social. Reliable coalitions act as externalized bioenergetic and predictive infrastructure—lowering individual vigilance costs and expanding action repertoires through risk distribution, load sharing, and shared Regimes of Expectations—whereas social-evaluative threat, coercive dominance, and exclusion trigger HPA-axis mobilization, glucocorticoid resistance, proinflammatory signaling, and submissive policy truncation.
+
+**Scope Boundary:** Report H owns dyadic and coalitional regulation, status vs. power, social-evaluative threat, shame/belonging psychoneuroimmunology, natural pedagogy, and norm enforcement. Macro-scale narratives, ideologies, rituals, and institutional scripts follow in **Report I**; metricized digital social scoreboards and parasocial capture follow in **Report J**.
+
+---
+
+## 4. Social Baseline Theory, Risk Distribution, and Relational Extension
+
+Under **Social Baseline Theory (SBT)** (Beckes & Coan, 2011; Coan & Sbarra, 2015), proximity to familiar, predictable social allies is the human brain's default ecological expectation. Isolation is **not** a neutral control state; it is an ecologically anomalous, high-tax condition forcing the brain to repatriate outsourced vigilance and bear full metabolic defense costs alone—driving sustained sympathetic tone, HPA reactivity, and compensatory high-energy foraging.
+
+- **Risk Distribution:** Multi-agent vigilance operates as a distributed sensor network, lowering individual prefrontal threat-scanning costs.
+- **Load Sharing:** Cooperative coalitions pool physical labor, cognitive expertise, and emotion regulation, converting unaffordable individual actions into affordable collective routines.
+- **Relational Extension of the Self-Model:** Neuroimaging threat-anticipation studies demonstrate that holding the hand of a trusted partner attenuates threat-related activation across dorsolateral prefrontal cortex (dlPFC), anterior cingulate cortex (ACC), and hypothalamic/limbic circuits—*without* recruiting extra compensatory self-control circuitry (Coan, Schaefer, & Davidson, 2006). Trusted proximity does not merely assist self-regulation; it signals a direct return to baseline safety. When an important bond ruptures, the brain must rebuild its self-model as a solitary regulator at steep physiological cost.
+
+*Perceptual Calibration Note (`B-CWG`):* Behavioral experiments also report that standing beside a trusted friend can attenuate perceived hill steepness and distance compared with standing alone or with an antagonistic partner (Schnall et al., 2008)—a finding held at **Moderate Confidence** given experimental demand-characteristic debates (Report D), whereas SBT's neural and autonomic threat-buffering effects stand at **High Confidence**.
+
+---
+
+## 5. Active Inference, Regimes of Expectations, and Deontic Caching
+
+Within active inference (Constant et al., 2019; Veissière et al., 2020), agents minimize **Expected Free Energy (`G`)** over prospective action policies (`π`):
+
+```text
+G(π) ≈ Σ_τ E_{q(o_τ, s_τ | π)} [ ln q(s_τ | π) - ln q(s_τ | o_τ, π) - ln p(o_τ) ]
+```
+
+where `s_τ` represents future hidden states, `o_τ` future sensory observations, `q` predictive beliefs under policy `π`, and `p(o_τ)` prior viable preferences. Computing this optimization from scratch across fluid interpersonal interactions would rapidly bankrupt individual metabolic budgets.
+
+Human societies compress that computational burden through **Regimes of Expectations (ROEs)**—shared, culturally structured prior distributions internalized during development as George Herbert Mead's **Generalized Other** (*"What does a person such as I do in a situation such as this?"*)—and through **deontic cues** (traffic signals, signage, institutional insignia, architectural boundaries). Deontic cues cache pre-computed normative and epistemic values directly into the material environment, making compliant coordination low-friction and turning social conformity into an energy-saving Bayesian learning strategy under uncertainty.
+
+---
+
+## 6. Dual Strategies Theory: Dominance, Prestige, Status, and Power
+
+Human groups rapidly self-organize into asymmetric hierarchies, creating unequal **action permissions** (speaking time, agenda control, error forgiveness, task exemption). Crucially, **Status** (freely conferred respect and social worth) is distinct from **Power** (asymmetric control over scarce resources and sanctions; Magee & Galinsky, 2008).
+
+Under **Dual Strategies Theory** (Henrich & Gil-White, 2001; Cheng et al., 2013), rank is pursued through two evolutionarily and behaviorally distinct routes:
+
+- **Dominance:** Ancient primate-shared pathway extracting coerced deference through intimidation, resource monopolization, and threat of cost imposition. Demands continuous enforcement, triggers subordinate vigilance and anxiety, and degrades collective trust.
+- **Prestige:** Derived human specialization for cultural learning, wherein deference is *voluntarily conferred* upon individuals respected for domain-specific competence, generosity, and teachability. Prestige hierarchies remain domain-specific and cooperative, allowing novices to copy proven expertise without costly trial-and-error.
+
+*Empirical Nuance on Gender & Group Tenure (`B-CWG`):* Dominance and prestige are deployed across genders, though prescriptive gender norms can generate social backlash when coercive strategies violate local role expectations. In newly formed unacquainted groups, overt dominance cues can capture early attention, whereas across extended interaction, proven competence and prosocial prestige increasingly anchor durable influence (Cheng et al., 2013; Maner & Case, 2016).
+
+---
+
+## 7. Psychoneuroimmunology of Social-Evaluative Threat and Shame
+
+When social standing, belonging, or dignity faces potential negative judgment—a **Social-Evaluative Threat (SET)**—human psychoneuroimmunology responds with biological seriousness comparable to physical danger. Meta-analyses of acute laboratory stressors (including the **Trier Social Stress Test**) show that **uncontrollable social evaluation**—not mere cognitive difficulty—is the decisive trigger of large HPA-axis cortisol surges (Dickerson & Kemeny, 2004).
+
+Under severe or chronic social defeat, humiliation, or ostracism:
+1. **Glucocorticoid Resistance:** Sustained social stress downregulates glucocorticoid receptor sensitivity on immune cells, weakening cortisol's normal anti-inflammatory brake (Miller et al., 2008; Dickerson et al., 2009).
+2. **Proinflammatory Cascade:** Circulating `IL-6` and `TNF-α` rise, preparing innate immunity for the ancestral wounding/infection risks of social conflict and expulsion (Slavich & Irwin, 2014).
+3. **Submissive Policy Truncation:** Cytokines and shame-linked withdrawal suppress approach motivation and exploratory vigor, signaling non-threat to dominant actors while conserving metabolic energy. If unrelieved, chronic social defeat locks organisms into persistent depressive-like withdrawal and elevated cardiometabolic risk.
+4. **Buffering Moderation:** Daily perceived social support measurably buffers the cortisol and inflammatory reactivity otherwise associated with lower subjective socioeconomic status (Hooker et al., 2018).
+
+---
+
+## 8. Natural Pedagogy and Prefrontal Norm Enforcement
+
+Human groups transmit causally opaque skills and norms across generations through **Natural Pedagogy** (Csibra & Gergely, 2009): **ostensive cues** (direct eye contact, infant-directed prosody, contingent reactivity) activate a **generic interpretation bias**, prompting infants and learners to decode demonstrations as timeless, generalizable cultural rules about object kinds rather than isolated one-off episodes—even explaining classic errors such as Piaget's A-not-B persistence when hiding is performed ostensively (Topál et al., 2008).
+
+Maintaining cooperative coalitions also requires **norm enforcement**—integrating evaluations of rule violation/harm (ACC/insula) with mental-state culpability (mPFC/TPJ) to select proportional sanctions. Causal neurostimulation studies show that the **right dorsolateral prefrontal cortex (right dlPFC, anterior BA 46)** acts as an integration-and-selection hub: disrupting right dlPFC via repetitive TMS selectively alters punishment severity without erasing subjective blameworthiness ratings (Buckholtz et al., 2015):
+
+```text
+[Harm / Permissibility Evaluation (ACC / Insula)] ──┐
+                                                    ├──► [Right dlPFC (BA 46: Integration & Selection)] ──► [Contextual Sanction Choice]
+[Intent / Culpability Inference (mPFC / TPJ)] ──────┘
+```
+
+Over development, **explicit norms** (formal laws, written codes) remain reliant on slow hippocampal/prefrontal deliberation, whereas **implicit norms** (turn-taking, interpersonal distance, status scripts) consolidate into fast, low-cost neocortical pattern completion aligned with the Generalized Other.
+
+---
+
+## 9. Reusable Core Operational Artifacts (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`)
+
+### Artifact `H-SBM`: Social Baseline, Risk Distribution & Relational Extension Matrix
+
+| Physiological / Cognitive Variable | High-Trust Coalition Proximity (Baseline) | Social Isolation / Unreliable Scaffolding | Hostile / Antagonistic Social Context |
+|---|---|---|---|
+| **Autonomic Tone** | Parasympathetic accessibility; low scanning friction | Elevated sympathetic drive; continuous vigilance | Acute threat mobilization or shutdown |
+| **Metabolic / Effort Profile** | Shared vigilance & load sharing; lower perceived cost | Full individual vigilance tax; compensatory sugar/comfort seeking | Prohibitive defensive metabolic spend |
+| **dlPFC / ACC Threat Load** | Attenuated during threat (regulatory outsourcing) | Elevated online self-regulation & threat tracking | Chronic hyper-monitoring of social betrayal |
+| **HPA & Immune Profile** | Stable diurnal cortisol; homeostatic immune surveillance | Elevated cortisol reactivity; proinflammatory priming | GR resistance; sustained IL-6 / TNF-α elevation |
+| **Sensor & Uncertainty Network** | Multi-node distributed array; rapid uncertainty decay | Single-node bottleneck; persistent ambiguity | Active signal distortion & deception vigilance |
+| **Policy Repertoire** | Cooperative exploration, play, long-horizon goals | Conservative avoidance, short-horizon self-protection | Submissive hiding, pre-emptive defense, or escape |
+
+---
+
+### Artifact `H-DPM`: Dual Strategies Status Matrix (Dominance vs. Prestige & Status vs. Power)
+
+| Functional Dimension | Coercive Dominance | Volitional Prestige |
+|---|---|---|
+| **Deference Mechanism** | Coerced via intimidation, fear, or resource withholding | Freely conferred via respect for skill, wisdom, or generosity |
+| **Subordinate State** | Vigilance, anxiety, defensive appeasement | Admiration, gaze-tracking, voluntary social learning |
+| **Resource Allocation** | Monopolization and selfish extraction | Collective advancement and generous sharing |
+| **Typical Big-Five Correlates** | High assertiveness, low agreeableness, hubristic pride | High competence/conscientiousness, agreeableness, authentic pride |
+| **Domain Scope & Stability** | Fragile; requires continuous surveillance/enforcement | Domain-specific; stabilized by voluntary group consent |
+| **Group Side Effects** | Authoritarian rigidity, status anxiety, conspicuous consumption | Cooperative solidarity, high cultural transmission fidelity |
+
+*(Status vs. Power check: **High Status / Low Power** relies on persuasion, fairness, and voluntary alignment; **High Power / Low Status** relies on structural leverage and sanctions and is frequently perceived as coercive or illegitimate.)*
+
+---
+
+### Artifact `H-SET`: Social-Evaluative Threat & Psychoneuroimmunology Map
+
+| Biomarker / Policy Variable | Secure Belonging Baseline | Acute Social-Evaluative Threat (e.g., TSST) | Chronic Social Defeat / Ostracism |
+|---|---|---|---|
+| **Salivary Cortisol** | Intact diurnal slope & morning CAR | Sharp acute upsurge with slow recovery latency | Flattened diurnal slope or blunted reactivity |
+| **Immune GR Sensitivity** | Intact negative feedback braking inflammation | Early receptor desensitization | Functional glucocorticoid resistance |
+| **Proinflammatory Cytokines** | Low basal expression | Acute elevation of IL-6 & TNF-α | Sustained low-grade systemic inflammation |
+| **Cardiovascular Signature** | Stable RHR; flexible HRV | Elevated BP & heart rate reactivity | Vascular remodeling & chronic strain |
+| **Behavioral Policy** | Open approach & affiliation | Heightened self-monitoring; shame-avoidance scripts | Submissive disengagement, withdrawal, sickness-like blunting |
+
+---
+
+### Artifact `H-NPA`: Natural Pedagogy, Deontic Value & Norm Enforcement Architecture
+
+| Component | Operational Mechanism | Computational / Regulatory Payoff | Failure Mode |
+|---|---|---|---|
+| **Ostensive Pedagogy** | Eye contact, infant-directed speech, pointing → generic interpretation bias | Rapid acquisition of opaque cultural rules | Overgeneralized rule rigidity when context shifts |
+| **Deontic Cues** | Signage, uniforms, spatial layouts, badges encoding obligatory rules | Caches epistemic/normative computation in environment | Blind compliance to predatory or illegitimate cues |
+| **Normative Modality** | Deontic (*must/may*), epistemic (*certain*), circumstantial (*possible*), dynamic (*able*) | Informal verbal sanctioning & expectation calibration | Moralizing circumstantial barriers as deontic failings |
+| **Right dlPFC Integration** | Integrates harm (ACC/insula) + culpability (mPFC/TPJ) → sanction choice | Proportional, context-sensitive norm enforcement | Retributive escalation or arbitrary punishment under stress |
+| **Implicit vs. Explicit Norms** | Fast neocortical pattern completion vs. slow hippocampal/PFC rule lookup | Low metabolic cost for routine social alignment | Cultural mismatch shock when implicit codes collide |
+
+---
+
+## 10. Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`H-SBM` / `H-DPM` / `H-SET` / `H-NPA`) |
+|---|---|---|---|
+| **Solitary-Brain Individualism** | Treating loneliness or social loss as purely psychological "feelings" | "Just stay resilient and eat healthier even though you're completely isolated." | Apply `H-SBM`: account for repatriated vigilance costs and real bioenergetic load of social baseline loss. |
+| **Pop-Alpha Dominance Essentialism** | Collapsing all human leadership into coercive primate dominance | "Strong leaders naturally dominate the room through fear and loud assertion." | Apply `H-DPM`: separate coercive dominance from voluntary prestige and distinguish Status from Power. |
+| **Dismissing Shame as Vanity** | Underestimating the somatic severity of public humiliation | "Don't take public criticism so hard—it's just words, not real danger." | Apply `H-SET`: recognize social-evaluative threat as an acute HPA/neuroimmune threat trigger with real exclusion stakes. |
+| **Conformity-as-Stupidity** | Reading social conformity as weak critical thinking | "People only follow group norms because they're sheep." | Apply `H-NPA` + Active Inference: frame conformity as metabolically rational uncertainty reduction when demonstration density is high. |
+| **Confusing Blame with Sanction** | Treating moral disapproval and punitive execution as identical | "If someone judges a mistake, punishing harshly is automatic." | Apply `H-NPA`: separate culpability evaluation from right-dlPFC sanction selection and institutional incentives. |
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Pattern 1: Interpreting Shame-Driven Withdrawal After Public Failure
+
+- **Naive:** *"Withdrawing from your team after making a mistake in the all-hands meeting shows low confidence and an avoidant personality."*
+- **Canon-Disciplined (`H-SET`, `H-SBM`):** *"Public error in a high-evaluation setting triggers Social-Evaluative Threat—mobilizing HPA and threat circuits as though coalition standing were actively at risk. Pulling back temporarily lowers exposure to further status loss. Repair works best when paired with low-threat relational safety and a clear, face-saving procedural path to correct the error rather than public shaming."*
+
+### Pattern 2: Distinguishing Dominance vs. Prestige in Organizational Dysfunction
+
+- **Naive:** *"The director gets fast compliance by intimidating the team, which proves they have high status and strong leadership."*
+- **Canon-Disciplined (`H-DPM`, `H-SBM`):** *"Intimidation exercises coercive power and dominance, not durable prestige or genuine status. While dominance can extract short-term compliance, it raises chronic vigilance, suppresses error reporting, drives defensive hiding, and requires constant surveillance to maintain—taxing the team's metabolic and cognitive bandwidth compared with competence-based prestige leadership."*
+
+---
+
+## 12. Boundary Discipline: What Report H Owns vs. Later Reports
+
+Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige hierarchies, Social-Evaluative Threat psychoneuroimmunology, Natural Pedagogy, and norm enforcement** (`H-SBM`..`H-NPA`). It hands off directly to **Report I**, which scales these local Regimes of Expectations into transgenerational **culture, master narratives, ideology, moral emotions, rituals, collective memory, and institutional scripts**.
+
+---
+
+## 13. Source Conflict and Debate Map
+
+- **Evolutionary Rank Universality vs. Cultural Egalitarianism:** Dual Strategies Theory documents recurring dominance and prestige dynamics across societies (Henrich & Gil-White, 2001), whereas cultural anthropologists emphasize counter-dominance leveling mechanisms in egalitarian foraging bands (Boehm, 1999). **Canon Integration:** Hierarchies emerge rapidly by default, *and* human coalitions actively evolve counter-dominance norms and leveling institutions to restrain coercive monopolization.
+- **Social Baseline Neural Outsourcing vs. Individual Self-Regulation Training:** SBT emphasizes that social proximity lowers threat load effortlessly without extra PFC control (Coan et al., 2006), whereas individual cognitive-regulation paradigms focus on internal reappraisal skills. **Canon Integration:** Treat social scaffolding and internal regulation as complementary—individual skills matter most when scaffolding is unavailable, yet cannot cheaply replace missing relational safety over decades.
+
+---
+
+## 14. Doctrine Capsule
+
+1. **Social proximity is the human brain's bioenergetic default** (`H-SBM`); isolation is an unbuffered high-cost physiological stressor.
+2. **Risk distribution and load sharing** let coalitions convert unaffordable individual tasks into viable collective policies.
+3. **Regimes of Expectations and deontic cues** (`H-NPA`) cache social computation into the environment, lowering Expected Free Energy (`G`).
+4. Separate **Coercive Dominance** from **Volitional Prestige**, and **Status** (conferred respect) from **Power** (resource leverage) (`H-DPM`).
+5. **Social-Evaluative Threat** (`H-SET`) drives real HPA-axis surges, glucocorticoid resistance, and proinflammatory cascades—shame is biological, not superficial vanity.
+6. **Natural Pedagogy** uses ostensive cues to transmit generalizable cultural norms rapidly via a generic interpretation bias.
+7. **Right dlPFC** integrates harm and culpability into contextual norm-enforcement choices, while lifelong immersion automates implicit norms in neocortical pattern completion.
+8. Perceived high-trust social support measurably buffers neuroendocrine and inflammatory strain even under adverse socioeconomic conditions.
+
+---
+
+## 15. What Report H Gives the Canon
+
+Report H installs the **social operating system** (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`) scaling individual neurobiology into relational coalitions, hierarchies, and norm enforcement. It hands off directly to **Report I**, which maps how communities scale local expectations into shared culture, master narratives, ideological attractors, and institutional scripts.
+
+---
+
+## Primary Anchor Bibliography
+
+- Coan, J. A., Schaefer, H. S., & Davidson, R. J. (2006). "Lending a Hand: Social Regulation of the Neural Response to Threat." *Psychological Science*, 17(12), 1032–1039.
+- Beckes, L., & Coan, J. A. (2011). "Social Baseline Theory: The Role of Social Proximity in Emotion and Economy of Action." *Social and Personality Psychology Compass*, 5(12), 976–988.
+- Coan, J. A., & Sbarra, D. A. (2015). "Social Baseline Theory: The Social Regulation of Risk and Effort." *Current Opinion in Psychology*, 1, 87–91.
+- Schnall, S., Harber, K. D., Stefanucci, J. K., & Proffitt, D. R. (2008). "Social Support and the Perception of Geographical Slant." *Journal of Experimental Social Psychology*, 44(5), 1246–1255.
+- Constant, A., Ramstead, M. J. D., Veissière, S. P. L., & Friston, K. (2019). "Regimes of Expectations: An Active Inference Model of Social Conformity and Human Decision Making." *Frontiers in Psychology*, 10, 679.
+- Veissière, S. P. L., Constant, A., Ramstead, M. J. D., Friston, K. J., & Kirmayer, L. J. (2020). "Thinking Through Other Minds: A Variational Approach to Cognition and Culture." *Behavioral and Brain Sciences*, 43, e90.
+- Henrich, J., & Gil-White, F. J. (2001). "The Evolution of Prestige: Freely Conferred Deference as a Mechanism for Enhancing the Benefits of Cultural Transmission." *Evolution and Human Behavior*, 22(3), 165–196.
+- Cheng, J. T., Tracy, J. L., Foulsham, T., Kingstone, A., & Henrich, J. (2013). "Two Ways to the Top: Evidence That Dominance and Prestige Are Distinct Yet Viable Avenues to Social Rank and Influence." *Journal of Personality and Social Psychology*, 104(1), 103–125.
+- Maner, J. K., & Case, C. R. (2016). "Dominance and Prestige: Dual Strategies for Navigating Social Hierarchies." *Advances in Experimental Social Psychology*, 54, 129–180.
+- Magee, J. C., & Galinsky, A. D. (2008). "Social Hierarchy: The Self-Reinforcing Nature of Power and Status." *Academy of Management Annals*, 2(1), 351–398.
+- Dickerson, S. S., & Kemeny, M. E. (2004). "Acute Stressors and Cortisol Responses: A Theoretical Integration and Synthesis of Laboratory Research." *Psychological Bulletin*, 130(3), 355–391.
+- Dickerson, S. S., Gable, S. L., Irwin, M. R., Aziz, N., & Kemeny, M. E. (2009). "Social-Evaluative Threat and Proinflammatory Cytokine Regulation: An Experimental Laboratory Investigation." *Psychological Science*, 20(10), 1237–1244.
+- Miller, G. E., Chen, E., Sze, J., Marin, T., Arevalo, J. M., Doll, R., Ma, R., & Cole, S. W. (2008). "A Functional Genomic Fingerprint of Chronic Stress in Humans: Blunted Glucocorticoid and Increased NF-κB Signaling." *Biological Psychiatry*, 64(4), 266–272.
+- Slavich, G. M., & Irwin, M. R. (2014). "From Stress to Inflammation and Major Depressive Disorder: A Social Signal Transduction Theory of Depression." *Psychological Bulletin*, 140(3), 774–815.
+- Hooker, E. D., Campos, B., Zoccola, P. M., & Dickerson, S. S. (2018). "Subjective Socioeconomic Status Matters Less When Perceived Social Support Is High: A Study of Cortisol Responses to Stress." *Social Psychological and Personality Science*, 9(8), 981–989.
+- Csibra, G., & Gergely, G. (2009). "Natural Pedagogy." *Trends in Cognitive Sciences*, 13(4), 148–153.
+- Topál, J., Gergely, G., Miklósi, Á., Erdőhegyi, Á., & Csibra, G. (2008). "Infants' Perseverative Search Errors Are Induced by Pragmatic Misinterpretation." *Science*, 321(5897), 1831–1834.
+- Buckholtz, J. W., Martin, J. W., Treadway, M. T., Jan, K., Zald, D. H., Jones, O., & Marois, R. (2015). "From Blame to Punishment: Disrupting Prefrontal Cortex Activity Reveals Norm Enforcement Mechanisms." *Neuron*, 87(6), 1369–1380.
+- Boehm, C. (1999). *Hierarchy in the Forest: The Evolution of Egalitarian Behavior*. Harvard University Press.
