@@ -1,5 +1,7 @@
 title: Stunspot's Guide to Human Behavioral Neurobiology
 description: A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.
+url: "https://stunspot.github.io"
+baseurl: "/stunspots-guide-to-human-behavioral-neurobiology"
 show_downloads: false
 defaults:
   - scope:

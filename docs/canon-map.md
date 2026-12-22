@@ -1,3 +1,8 @@
+---
+title: Canon Map
+description: Report sequence (A-L), volume structure, and interpretive through-line for Stunspot's Guide to Human Behavioral Neurobiology.
+---
+
 # Canon Map — Stunspot's Guide to Human Behavioral Neurobiology
 
 **The Cognitive Ecology of Adaptive Regulation**  
