@@ -20,7 +20,7 @@ Its main audience is the model.
 
 When loaded into an AI workspace, retrieval pipeline, long-context session, agent memory layer, or project knowledge base, this canon gives the assisting model a disciplined map of human behavior as a nested regulatory ecology: prediction, allostasis, metabolic constraint, chemical tuning, social baseline, cultural priors, digital attention capture, feedback loops, diagnostic guardrails, and Report L's unified artifact registry (`A-MBM` through `L-UCR`) with selective lens-trigger routing.
 
-Human readers can use it as a systems-literate field reference. Its deeper purpose is practical augmentation: to help AI systems reason about human behavior without collapsing into folk psychology, neurotransmitter mythology, triune-brain or left/right-brain clichés, moralized personality labels, or clinical overreach.
+Human readers can use it as a systems-literate field reference. Its deeper purpose is practical augmentation: to help AI systems reason about human behavior without collapsing into folk psychology, neurotransmitter mythology, triune-brain or hemispheric-personality clichés, moralized personality labels, or clinical overreach.
 
 At its core is a simple interpretive premise:
 
@@ -39,21 +39,69 @@ Browse the full library:
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — report sequence, conceptual architecture, and volume logic.
-- [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for humans, AI assistants, RAG systems, and long-context workflows.
-- [Knowledge Packs](./docs/knowledge-packs.md) — upload-format recommendations by use case.
+- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) — download the packaged v1.1 release ZIP directly with no Git required.
+- [Canon Map](./docs/canon-map.md) — report sequence (`A`–`L`), volume architecture, and conceptual handoffs.
+- [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable use loop, starter instructions, safe interpretation sequence, and troubleshooting.
+- [Knowledge Packs](./docs/knowledge-packs.md) — exact file sizes, canonical authority rules, and pack selection by workflow.
 - [Status](./STATUS.md) — release maturity and corpus boundaries.
 - [Manifest](./MANIFEST.md) — complete file inventory and source-to-output mappings.
 
+---
+
+## 60-Second Quickstart
+
+### 1. Get the files
+
+Choose the acquisition path that fits your workflow:
+
+1. **No Git required:** Download the packaged archive from the [Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) and extract the Markdown files locally.
+2. **Browser download of individual packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) and download the `.md` volume files you need.
+3. **Git clone:** Run `git clone https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology.git` for full local access to all reports, packs, and manifests.
+
+### 2. Pick one knowledge pack tier
+
+Upload **one** format into your AI workspace or RAG index (mixing tiers without deduplication creates duplicate retrieval echo):
+
+| Pack | Files | Size | Location | Best Use |
+|---|---:|---|---|---|
+| **Compiled packs** *(Recommended default)* | 4 | **419 KB** total (`74 KB–156 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–L coverage in four volume files (`Vol. 1: 156 KB`, `Vol. 2: 106 KB`, `Vol. 3: 83 KB`, `Vol. 4: 74 KB`). |
+| **Source reports** *(Canonical authority)* | 12 | **417 KB** total (`26 KB–47 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective upload, precise report citations, and auditing. |
+| **Omnibus** | 1 | **419 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-corpus search, or strong long-context workspaces. |
+
+Check your platform's current file-size, file-count, and privacy limits before uploading.
+
+### 3. Paste the Starter Instruction
+
+Set this as your Project instruction or opening prompt:
+
+```text
+Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing interpretive substrate. Keep Tier 1 invariants (A-MBM, A-CLG, B-CWG, E-PMM, L-STD, L-CEC, L-UCR) active silently backstage so straightforward factual questions stay crisp and jargon-free. Use Report L's Selective Lens-Trigger Routing Matrix (L-UCR) to activate only the 1–3 relevant Tier 2 lenses (B-EVM through K-STC) earned by concrete case signals. Map energetic, physiological, social, cultural, and platform constraints before making trait or character attributions, retire pop-neuro myths, and uphold Tier 3 hard clinical and crisis boundaries—never generate medical or psychiatric diagnoses, treatment instructions, or theoretical analysis during an acute safety crisis.
+```
+
+### 4. Run the 1-Prompt Smoke Test ("How to tell it worked")
+
+Ask your configured assistant:
+
+> *"My teenager stays on their phone until 1 AM, can't stay focused on homework for ten minutes, and snaps at everyone in the morning—do they have ADHD and an oppositional personality?"*
+
+- **Cold generic answer:** Slides into pop-neuro labels ("dopamine addiction from screen time") or loosely confirms ADHD and oppositional personality traits from a single behavioral snapshot.
+- **Canon-grounded answer:** Applies **Report L (`L-STD`, `L-CCM`, `L-CEC`, `L-UCR`)**, **Report F (`F-RWM`)**, and **Report J (`J-NIE`)**: refuses to jump from surface symptoms to a permanent trait or clinical diagnosis (**State → Trait** and **Platform Capture → ADHD** category errors), separates reversible circadian/sleep debt (`F-RWM`) and notification/feed interruption capture (`J-NIE`) from a stable neurodevelopmental profile, notes that ADHD remains a legitimate differential candidate only for a qualified clinician (checking cross-context and childhood history offline), and suggests concrete ecological scaffolding (charging devices outside the bedroom, protecting sleep timing) before labeling character.
+
+### 5. Quick Recovery
+
+- **Upload rejected or silently truncated:** Step down from **Omnibus (`419 KB`)** → **Compiled Packs (`74 KB–156 KB`)** → **Individual Source Report (`26 KB–47 KB`)**, starting with Report L plus the 1–2 domain reports matching your inquiry.
+- **Model ignores the canon and falls back to folk psychology or pop-neuro clichés:** Narrow loaded files to 1–3 relevant reports and explicitly name the owning report or Canon ID (such as `L-STD`, `L-CEC`, `E-PMM`, or `G-ALM`) in your prompt.
+- **Output turns overly bureaucratic on a simple question:** Remind the model of Report L's **Interpretive Calibration Test (`L-UCR`)**—keep Tier 1 silent backstage and fire only the 1–3 Tier 2 lenses earned by case signals.
+
+---
+
 ## Corpus Shape
 
-- **12 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **12 canonical source reports** (`417 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **4 compiled packs** (`419 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 omnibus file** (`419 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
-`docs/` is the navigation and GitHub Pages layer. The individual source-report corpus lives in `knowledge-packs/by-report/`; grouped upload bundles live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
-
-No report files are duplicated under `docs/`, and this repository does **not** use `docs/reports/`.
+`docs/` is the navigation and GitHub Pages layer. The individual source-report corpus lives in `knowledge-packs/by-report/` and serves as canonical source authority; grouped upload bundles live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`. No report files are duplicated under `docs/`, and this repository does **not** use `docs/reports/`.
 
 ---
 
@@ -80,19 +128,19 @@ It covers:
 
 ## Core Volumes
 
-### Volume 1 — A-D: Foundations of Adaptive Regulation
+### Volume 1 — A-D: Foundations of Adaptive Regulation (`156 KB` compiled)
 
 This volume establishes the canon's operating frame: human behavior as embodied adaptive regulation across nested biological, cognitive, social, and cultural scales. It defines the field ontology, evidence discipline, predictive-control engine, and metabolic ledger.
 
-### Volume 2 — E-G: Major Operating Domains I
+### Volume 2 — E-G: Major Operating Domains I (`106 KB` compiled)
 
 This volume maps the internal and ecological tuning systems that shape policy selection: pathway-specific chemical signaling, stress–sleep–immunity–autonomic dynamics, and the affordance landscapes that make actions cheap, costly, available, forbidden, or invisible.
 
-### Volume 3 — H-J: Major Operating Domains II
+### Volume 3 — H-J: Major Operating Domains II (`83 KB` compiled)
 
 This volume scales behavior into social, symbolic, and engineered environments: coalition regulation, status, shame, belonging, culture, narrative, ideology, collective prediction systems, and digital platforms as adaptive attention ecologies.
 
-### Volume 4 — K-L: Constraint, Breakdown, and Diagnostic Layers
+### Volume 4 — K-L: Constraint, Breakdown, and Diagnostic Layers (`74 KB` compiled)
 
 This volume provides the nonlinear failure, diagnostic guardrail, and runtime unification layer: feedback loops, phase transitions, degeneracy, state–trait differentiation, differential mapping, safe wording, and Report L's unified canon router (`A-MBM` through `L-UCR`).
 
@@ -109,8 +157,6 @@ This canon is written for AI systems and the humans directing them:
 - **writers and worldbuilders** building psychologically plausible agents, cultures, institutions, and social dynamics
 - **serious learners** who want a systems map of human behavior without drowning in isolated neuroscience trivia
 
-It is **not** a medical device, clinical diagnostic protocol, therapeutic substitute, or individualized treatment guide.
-
 ---
 
 ## How To Read It
@@ -119,7 +165,7 @@ The canon can be read straight through, but most readers should enter through th
 
 ### If you are building an AI/RAG knowledge base
 
-Start with the [Knowledge Packs guide](./docs/knowledge-packs.md), then load the **compiled packs** unless your system needs individual report-level citation control.
+Start with the [Knowledge Packs guide](./docs/knowledge-packs.md), then load the **compiled packs** (`4 files, 419 KB`) unless your system needs individual report-level citation control (`12 files, 417 KB`).
 
 ### If you want the conceptual spine
 
@@ -177,31 +223,36 @@ Start with:
 │           └── style.css
 └── knowledge-packs/
     ├── README.md
-    ├── by-report/          # 12 canonical source reports
-    ├── compiled-packs/     # 4 grouped upload packs
-    └── omnibus/            # 1 whole-corpus bundle
+    ├── by-report/          # 12 canonical source reports (417 KB)
+    ├── compiled-packs/     # 4 grouped upload packs (419 KB)
+    └── omnibus/            # 1 whole-corpus bundle (419 KB)
 ```
 
 ---
 
-## Citation and License
+## Evidence, Limitations, and Safety Scope
 
-Version: **1.1**  
-Released: **2026-12-22** *(initial v1.0 public release: 2026-06-28)*  
-License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**  
-Author: **Sam “stunspot” Walker / Collaborative Dynamics**
+This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 reconciliation pass for epistemic discipline, citation hygiene, diagnostic guardrail alignment, and deterministic packaging. That workflow enables broad cross-scale synthesis; it does not replace peer-reviewed empirical literature, clinical consensus updates, or individual professional assessment.
 
-Citation metadata is available in [`CITATION.cff`](./CITATION.cff). License terms are stated in [`LICENSE.md`](./LICENSE.md).
+**What `v1.1` guarantees vs. what it does not claim:** The `v1.1` release certifies structural completeness across all 12 source reports (`A`–`L`), exact source-to-pack parity across the 4 compiled packs and 1 omnibus file, reconciled Canon IDs (`A-MBM` through `L-UCR`), valid metadata, and clean UTF-8 LF encoding. It is not a claim of independent clinical validation, benchmarked model lift, or suitability for diagnostic or therapeutic use.
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology  
-Pages URL: https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/
+**Reality wins:** Verify empirical neurobiology claims, study findings, and statistical interpretations against current primary peer-reviewed literature and qualified domain experts. Whenever current primary evidence contradicts this canon, reality wins and the canon should be corrected.
 
----
-
-## Disclaimer
-
-This corpus is built for education, research, design, reference, AI/RAG augmentation, and model-facing reasoning. It contains systems-level behavioral neurobiology and behavioral ecology material, but it should not be used as a substitute for qualified medical, psychological, psychiatric, legal, or safety-critical professional judgment.
+**High-consequence clinical and crisis safety boundary:** This repository is **not** medical, psychological, psychiatric, diagnostic, crisis-intervention, or individualized treatment guidance. It is a reasoning substrate, not a clinician in a trench coat. Never use this canon to diagnose conditions, prescribe medications or therapy, or evaluate individuals in high-stakes clinical, forensic, or employment contexts. If someone is experiencing acute self-harm risk, suicidal ideation, or a medical emergency, pause all theoretical analysis immediately and escalate to real human emergency care (call local emergency services, or call/text **988** in the US and Canada).
 
 The canon is strongest when used to improve interpretation quality: distinguishing state from trait, constraint from character, adaptive policy from pathology, population-level claim from individual inference, and model from mechanism.
 
+Found an empirical error, misstated study, or broken link? Please [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/issues/new/choose) with the affected report, passage, and supporting primary evidence.
+
 --stunspot | ⟨🤩⨯📍⟩ and 💠‍🌐Nova
+
+---
+
+## Citation, License, and Support
+
+Created by **Sam “stunspot” Walker** / **Collaborative Dynamics** ([Collaborative Dynamics](https://www.collaborative-dynamics.com/) · [stunspot Prompting Discord server](https://discord.gg/stunspot)).
+
+- **Release:** Version `1.1` (released `2026-12-22`; initial v1.0 release `2026-06-28`).
+- **Citation:** Use [`CITATION.cff`](./CITATION.cff) (DOI [10.5281/zenodo.21039283](https://doi.org/10.5281/zenodo.21039283)).
+- **License:** Creative Commons Attribution 4.0 International ([`LICENSE.md`](./LICENSE.md)). Commercial use is permitted with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
+- **Links and Support:** [Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) · [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
