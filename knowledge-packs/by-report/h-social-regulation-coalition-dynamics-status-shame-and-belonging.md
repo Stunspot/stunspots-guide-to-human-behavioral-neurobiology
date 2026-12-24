@@ -1,3 +1,57 @@
+---
+type: Reference
+title: "H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging"
+description: "The social operating system: social baseline, relational load sharing, coalition dynamics, dominance, prestige, shame, status threat, and belonging as physiological regulation."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - social
+  - regulation
+  - coalition
+  - dynamics
+  - h-sbm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: canon-g-alm
+    resource: "/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md"
+    title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (19 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-SBM"
+x-cd-volume: "Volume 3. H-J — Major Operating Domains II"
+---
 # H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging
 
 ## 1. Abstract
@@ -16,11 +70,11 @@ For an AI assistant interpreting conflict, conformity, status anxiety, people-pl
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report H inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`), Report B's epistemic and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`), Report C's Expected Free Energy and precision-weighting engine (`C-PCL`, `C-PWM`), Report D's metabolic ledger (`D-NEL`, `D-RST`), Report E's oxytocin/vasopressin/opioid/cortisol tuning (`E-RCM`, `E-CIW`), Report F's stress–immune state-locks (`F-SDM`, `F-SLF`), and Report G's **social price of action** (`G-SPA`).
+Report H inherits [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s epistemic and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s Expected Free Energy and precision-weighting engine (`C-PCL`, `C-PWM`), [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic ledger (`D-NEL`, `D-RST`), [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)'s oxytocin/vasopressin/opioid/cortisol tuning (`E-RCM`, `E-CIW`), [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)'s stress–immune state-locks (`F-SDM`, `F-SLF`), and [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)'s **social price of action** (`G-SPA`).
 
 **Foundational Thesis:** Human adaptive regulation is constitutively social. Reliable coalitions act as externalized bioenergetic and predictive infrastructure—lowering individual vigilance costs and expanding action repertoires through risk distribution, load sharing, and shared Regimes of Expectations—whereas social-evaluative threat, coercive dominance, and exclusion trigger HPA-axis mobilization, glucocorticoid resistance, proinflammatory signaling, and submissive policy truncation.
 
-**Scope Boundary:** Report H owns dyadic and coalitional regulation, status vs. power, social-evaluative threat, shame/belonging psychoneuroimmunology, natural pedagogy, and norm enforcement. Macro-scale narratives, ideologies, rituals, and institutional scripts follow in **Report I**; metricized digital social scoreboards and parasocial capture follow in **Report J**.
+**Scope Boundary:** Report H owns dyadic and coalitional regulation, status vs. power, social-evaluative threat, shame/belonging psychoneuroimmunology, natural pedagogy, and norm enforcement. Macro-scale narratives, ideologies, rituals, and institutional scripts follow in **[Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)**; metricized digital social scoreboards and parasocial capture follow in **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**.
 
 ---
 
@@ -32,7 +86,7 @@ Under **Social Baseline Theory (SBT)** (Beckes & Coan, 2011; Coan & Sbarra, 2015
 - **Load Sharing:** Cooperative coalitions pool physical labor, cognitive expertise, and emotion regulation, converting unaffordable individual actions into affordable collective routines.
 - **Relational Extension of the Self-Model:** Neuroimaging threat-anticipation studies demonstrate that holding the hand of a trusted partner attenuates threat-related activation across dorsolateral prefrontal cortex (dlPFC), anterior cingulate cortex (ACC), and hypothalamic/limbic circuits—*without* recruiting extra compensatory self-control circuitry (Coan, Schaefer, & Davidson, 2006). Trusted proximity does not merely assist self-regulation; it signals a direct return to baseline safety. When an important bond ruptures, the brain must rebuild its self-model as a solitary regulator at steep physiological cost.
 
-*Perceptual Calibration Note (`B-CWG`):* Behavioral experiments also report that standing beside a trusted friend can attenuate perceived hill steepness and distance compared with standing alone or with an antagonistic partner (Schnall et al., 2008)—a finding held at **Moderate Confidence** given experimental demand-characteristic debates (Report D), whereas SBT's neural and autonomic threat-buffering effects stand at **High Confidence**.
+*Perceptual Calibration Note (`B-CWG`):* Behavioral experiments also report that standing beside a trusted friend can attenuate perceived hill steepness and distance compared with standing alone or with an antagonistic partner (Schnall et al., 2008)—a finding held at **Moderate Confidence** given experimental demand-characteristic debates ([Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)), whereas SBT's neural and autonomic threat-buffering effects stand at **High Confidence**.
 
 ---
 
@@ -173,7 +227,7 @@ Over development, **explicit norms** (formal laws, written codes) remain reliant
 
 ## 12. Boundary Discipline: What Report H Owns vs. Later Reports
 
-Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige hierarchies, Social-Evaluative Threat psychoneuroimmunology, Natural Pedagogy, and norm enforcement** (`H-SBM`..`H-NPA`). It hands off directly to **Report I**, which scales these local Regimes of Expectations into transgenerational **culture, master narratives, ideology, moral emotions, rituals, collective memory, and institutional scripts**.
+Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige hierarchies, Social-Evaluative Threat psychoneuroimmunology, Natural Pedagogy, and norm enforcement** (`H-SBM`..`H-NPA`). It hands off directly to **[Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)**, which scales these local Regimes of Expectations into transgenerational **culture, master narratives, ideology, moral emotions, rituals, collective memory, and institutional scripts**.
 
 ---
 
@@ -199,7 +253,7 @@ Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige
 
 ## 15. What Report H Gives the Canon
 
-Report H installs the **social operating system** (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`) scaling individual neurobiology into relational coalitions, hierarchies, and norm enforcement. It hands off directly to **Report I**, which maps how communities scale local expectations into shared culture, master narratives, ideological attractors, and institutional scripts.
+Report H installs the **social operating system** (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`) scaling individual neurobiology into relational coalitions, hierarchies, and norm enforcement. It hands off directly to **[Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)**, which maps how communities scale local expectations into shared culture, master narratives, ideological attractors, and institutional scripts.
 
 ---
 

@@ -1,8 +1,47 @@
+---
+type: Reference
+title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+description: "The regulatory engine: prediction, precision weighting, active inference, interoception, policy selection, and allostasis as integrated viability control."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - predictive
+  - processing
+  - active
+  - inference
+  - c-pcl
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (25 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-PCL"
+x-cd-volume: "Volume 1. A-D — Foundations of Adaptive Regulation"
+---
 # C. Predictive Processing, Active Inference, and Allostatic Control
 
 ## 1. Abstract
 
-This report delivers the **core regulatory engine** for *Stunspot's Guide to Human Behavioral Neurobiology*. Rather than carving perception, attention, affect, physiology, and action into separate mental faculties, it integrates them into one cybernetic control architecture: the central nervous system acts primarily as a **predictive body-regulation organ** that forecasts internal and environmental trajectories, allocates precision weighting across error channels, selects action policies balancing information gain against survival utility, and pre-adjusts bodily systems via allostatic control. Applying the strict epistemic discipline of Report B, Report C keeps formal computational tools distinct from verified biological mechanisms while providing four reusable analytical lenses (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`).
+This report delivers the **core regulatory engine** for *Stunspot's Guide to Human Behavioral Neurobiology*. Rather than carving perception, attention, affect, physiology, and action into separate mental faculties, it integrates them into one cybernetic control architecture: the central nervous system acts primarily as a **predictive body-regulation organ** that forecasts internal and environmental trajectories, allocates precision weighting across error channels, selects action policies balancing information gain against survival utility, and pre-adjusts bodily systems via allostatic control. Applying the strict epistemic discipline of [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md), Report C keeps formal computational tools distinct from verified biological mechanisms while providing four reusable analytical lenses (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`).
 
 ---
 
@@ -16,11 +55,11 @@ For an AI assistant interpreting human behavior, this shift dissolves false dich
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-From **Report A**, this report inherits the multi-scale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): cognition operates across coupled brain–body–niche interfaces rather than inside an isolated skull. From **Report B**, it inherits strict mechanism/model/metaphor calibration (`B-EVM`, `B-CWG`, `B-PRX`): variational free energy and Markov blankets are treated explicitly as **formal computational instruments**, whereas descending visceromotor control, cortical laminar projections, and neuromodulatory gain modulation represent **empirically testable biological mechanisms**.
+From **[Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)**, this report inherits the multi-scale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): cognition operates across coupled brain–body–niche interfaces rather than inside an isolated skull. From **[Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)**, it inherits strict mechanism/model/metaphor calibration (`B-EVM`, `B-CWG`, `B-PRX`): variational free energy and Markov blankets are treated explicitly as **formal computational instruments**, whereas descending visceromotor control, cortical laminar projections, and neuromodulatory gain modulation represent **empirically testable biological mechanisms**.
 
 **Foundational Thesis:** Adaptive cognition is a predictive control process in which organisms minimize regulatory mismatch by generating hierarchical expectations, sampling the world through action, weighting prediction errors by estimated reliability (precision), and pre-adjusting bodily systems through allostatic control.
 
-**Scope Boundary:** Report C maps the computational, cybernetic, and systems-neurobiological control architecture (`Prediction → Precision Weighting → Policy Selection → Allostatic Control → Baseline Adaptation`). Detailed ATP budgets, astrocyte–neuron logistics, mitochondrial limits, and fatigue signaling are priced in **Report D**; chemical tuning parameters follow in **Report E**.
+**Scope Boundary:** Report C maps the computational, cybernetic, and systems-neurobiological control architecture (`Prediction → Precision Weighting → Policy Selection → Allostatic Control → Baseline Adaptation`). Detailed ATP budgets, astrocyte–neuron logistics, mitochondrial limits, and fatigue signaling are priced in **[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)**; chemical tuning parameters follow in **[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)**.
 
 ---
 
@@ -48,9 +87,9 @@ A disciplined distinction separates **predictive processing** (the broader funct
 | Well-Explained Domains | Poorly Explained Alone (Requires Later Canon Layers) |
 |---|---|
 | Perception as active, expectation-guided inference | Rich intersubjective meaning and institutional history (**Reports H–I**) |
-| Attention as dynamic precision (gain) allocation | Idiographic clinical diagnosis and treatment selection (**Report L** boundary) |
-| Fast perceptual learning and error correction under noise | Metabolic budgets and glial/mitochondrial ceilings (**Report D**) |
-| Tight perception–action microcoupling | Commercial platform incentives and dark-pattern capture (**Report J**) |
+| Attention as dynamic precision (gain) allocation | Idiographic clinical diagnosis and treatment selection (**[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)** boundary) |
+| Fast perceptual learning and error correction under noise | Metabolic budgets and glial/mitochondrial ceilings (**[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)**) |
+| Tight perception–action microcoupling | Commercial platform incentives and dark-pattern capture (**[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**) |
 | Context-sensitive cue weighting and habituation | Structural poverty, power asymmetries, and material barriers (**Reports G, I, L**) |
 
 ---
@@ -78,7 +117,7 @@ This decomposition unifies the classic **exploration–exploitation trade-off**:
 - **Epistemic Value** drives exploratory active sampling (turning the head toward an ambiguous sound, asking a clarifying question, inspecting an unfamiliar room) to resolve uncertainty about hidden states.
 - **Pragmatic Value** drives exploitative, goal-fulfilling policies (eating before hypoglycemia, escaping threat, seeking warmth) that bring observations into alignment with preferred survival bounds.
 
-Because identical outward actions can serve either epistemic uncertainty resolution or pragmatic defense, behavior must be interpreted through its underlying regulatory mismatch rather than surface appearance alone (a principle formalized in Report L).
+Because identical outward actions can serve either epistemic uncertainty resolution or pragmatic defense, behavior must be interpreted through its underlying regulatory mismatch rather than surface appearance alone (a principle formalized in [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)).
 
 ---
 
@@ -181,7 +220,7 @@ Precision (`γ = 1 / σ²`, inverse variance) acts as an attentional amplifier i
 | **Nociceptive / Pain** | Protect injured or threatened tissue | Aδ/C-fiber nociceptive transmission | Acute, throbbing, or persistent pain | Immediate withdrawal, splinting, guarding | Chronic pain involves central precision amplification beyond local injury |
 | **Fatigue** | Prevent over-expenditure & opportunity loss | Adenosine, cytokines, EVC cost signals | Heavy limbs, cognitive resistance | Rest, task abandonment, habit fallback | Frequently predictive before peripheral fuel depletion |
 | **Arousal** | Match global readiness to volatility | LC-NE discharge and autonomic tone | Alertness, jitteriness, racing mind | Rapid scanning, fast policy execution | Peripheral HR/EDA lags behind central arousal shifts |
-| **Disgust / Boundary** | Prevent pathogen or toxin ingestion | Area postrema, insular visceral pathways | Revulsion, throat recoil | Rejection, spatial avoidance | Easily conditioned onto symbolic/moral cues (Report I) |
+| **Disgust / Boundary** | Prevent pathogen or toxin ingestion | Area postrema, insular visceral pathways | Revulsion, throat recoil | Rejection, spatial avoidance | Easily conditioned onto symbolic/moral cues ([Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)) |
 | **Osmotic / Thirst** | Protect fluid & electrolyte balance | OVLT / SFO osmoreceptor firing | Dry mouth, thirst urgency | Fluid search and ingestion | Mild thirst is routinely misclassified as fatigue or hunger |
 
 #### Policy Selection Matrix (Surface Behaviors as Regulatory Policies)
@@ -222,7 +261,7 @@ Biological baselines are not immutable factory settings; they are **learned regu
 
 | Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`C-PCL` / `C-PWM` / `C-IPM` / `C-ABM`) |
 |---|---|---|---|
-| **Literal Equation Realism** | Treating `G(π)` or variational free energy as literal cellular calculation | "Prefrontal neurons literally solve Bayesian integrals before choosing breakfast." | Invoke Report B's model/mechanism boundary: frame active inference as an optimization model, not manual cellular calculus. |
+| **Literal Equation Realism** | Treating `G(π)` or variational free energy as literal cellular calculation | "Prefrontal neurons literally solve Bayesian integrals before choosing breakfast." | Invoke [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s model/mechanism boundary: frame active inference as an optimization model, not manual cellular calculus. |
 | **Emotion-as-Error Flattening** | Reducing rich lived emotion to "just a prediction error" | "Grief is merely an unresolved interoceptive prediction error." | Preserve constructed emotion nuance: interoceptive prediction interacts with culture, attachment history, language, and meaning (Reports H–I). |
 | **Pathologizing Learned Settlements** | Calling a historical threat calibration a permanent defect | "Hypervigilance in a new safe job proves a broken permanent personality trait." | Apply `C-ABM`: frame as a learned regulatory settlement experiencing niche mismatch, amenable to safety-backed recalibration. |
 | **Conflating Checking Functions** | Assuming all repetitive checking shares one clinical cause | "Checking notifications or locks repeatedly always indicates clinical OCD." | Apply `C-IPM`: separate epistemic uncertainty reduction under unreliable environments, platform capture, and autonomous compulsive loops. |
@@ -247,9 +286,9 @@ Biological baselines are not immutable factory settings; they are **learned regu
 ## 11. Boundary Discipline: What Report C Owns vs. Later Reports
 
 Report C owns the **predictive-processing, active-inference, precision-weighting, interoceptive, and allostatic control architecture** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`). It explicitly leaves:
-- **Exact metabolic pricing** (ATP, postsynaptic ion pumping, astrocytic glycogen, mitochondria, sleep clearance) to **Report D**.
-- **Specific neuromodulator, hormone, and cytokine parameters** to **Report E**.
-- **Coupled stress–sleep–immunity–autonomic state-locks** to **Report F**.
+- **Exact metabolic pricing** (ATP, postsynaptic ion pumping, astrocytic glycogen, mitochondria, sleep clearance) to **[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)**.
+- **Specific neuromodulator, hormone, and cytokine parameters** to **[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)**.
+- **Coupled stress–sleep–immunity–autonomic state-locks** to **[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)**.
 - **Affordance landscapes, foraging, scarcity, social, cultural, and digital ecologies** to **Reports G–J**.
 - **Nonlinear tipping points and individualized diagnostic guardrails** to **Reports K–L**.
 
@@ -257,7 +296,7 @@ Report C owns the **predictive-processing, active-inference, precision-weighting
 
 ## 12. Source Conflict and Debate Map
 
-- **Falsifiability & "Dark Room" Critiques of Predictive Processing:** Critics argue that unconstrained Bayesian priors and free precision parameters can post-hoc fit almost any behavioral dataset (Bowers & Davis, 2012; Colombo & Wright, 2021) and question why free-energy minimizers do not simply seek sensory deprivation ("dark room problem"). **Canon Integration:** Active inference resolves the dark room via survival preferences (`p(o_τ)`) and epistemic value, while Report B prevents unfalsifiable storytelling by requiring concrete physiological/behavioral predictions and falsification conditions.
+- **Falsifiability & "Dark Room" Critiques of Predictive Processing:** Critics argue that unconstrained Bayesian priors and free precision parameters can post-hoc fit almost any behavioral dataset (Bowers & Davis, 2012; Colombo & Wright, 2021) and question why free-energy minimizers do not simply seek sensory deprivation ("dark room problem"). **Canon Integration:** Active inference resolves the dark room via survival preferences (`p(o_τ)`) and epistemic value, while [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) prevents unfalsifiable storytelling by requiring concrete physiological/behavioral predictions and falsification conditions.
 - **Constructed Emotion vs. Basic Survival Circuits:** Barrett's constructed-emotion account emphasizes domain-general allostatic interoception + cultural concepts, while LeDoux (2012) distinguishes conserved subcortical *survival circuits* (defensive mobilization) from cortically constructed conscious *feelings* of fear. **Canon Integration:** Both converge against naive single-region "fear/anger modules"—preserving conserved subcortical survival circuits alongside constructed, context-dependent conscious affect.
 
 ---
@@ -277,7 +316,7 @@ Report C owns the **predictive-processing, active-inference, precision-weighting
 
 ## 14. What Report C Gives the Canon
 
-Report C installs the **core predictive and allostatic engine** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`) powering Volumes 2–4. It hands off directly to **Report D**, which prices every operation of this predictive engine against real cellular ATP budgets, glial buffering, mitochondrial ceilings, and recovery debt.
+Report C installs the **core predictive and allostatic engine** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`) powering Volumes 2–4. It hands off directly to **[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)**, which prices every operation of this predictive engine against real cellular ATP budgets, glial buffering, mitochondrial ceilings, and recovery debt.
 
 ---
 

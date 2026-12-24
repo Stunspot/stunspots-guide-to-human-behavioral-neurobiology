@@ -20,7 +20,7 @@ The canon is built to help AI systems interpret human behavior as embodied adapt
 
 ## Start Here
 
-- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) — download the complete v1.1 release ZIP without using Git.
+- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) — download the complete v1.2 release ZIP without using Git.
 - [Canon Map](./canon-map.md) — the report sequence (`A`–`L`), volume architecture, and conceptual handoffs.
 - [How to Use This Canon](./how-to-use-this-canon.md) — reliable use loop, starter instructions, safe interpretation sequence, and troubleshooting.
 - [Knowledge Packs](./knowledge-packs.md) — verified pack sizes, canonical authority rules, and pack selection by workflow.
@@ -29,12 +29,12 @@ The canon is built to help AI systems interpret human behavior as embodied adapt
 
 ## 60-Second Quickstart
 
-1. **Get the corpus:** [Download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) (no Git required), browse [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/compiled-packs) to download the 4 volume files (`419 KB` total, `74 KB–156 KB` each), or clone the [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology).
-2. **Upload one tier:** Load **either** the 4 compiled packs (`419 KB`), targeted individual source reports (`26 KB–47 KB` each), or the 1 omnibus file (`419 KB`) — avoid indexing overlapping tiers without deduplication.
+1. **Get the corpus:** [Download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) (no Git required), browse [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/compiled-packs) to download the 4 volume files (`438 KB` total, `79 KB–161 KB` each), or clone the [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology).
+2. **Upload one tier:** Load **either** the 4 compiled packs (`438 KB`), targeted individual source reports (`29 KB–54 KB` each), or the 1 omnibus file (`438 KB`) — avoid indexing overlapping tiers without deduplication.
 3. **Paste the starter instruction:**
 
 ```text
-Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing interpretive substrate. Keep Tier 1 invariants (A-MBM, A-CLG, B-CWG, E-PMM, L-STD, L-CEC, L-UCR) active silently backstage so straightforward factual questions stay concise. Use Report L's Selective Lens-Trigger Routing Matrix (L-UCR) to activate only the 1–3 relevant Tier 2 lenses (B-EVM through K-STC) earned by case signals. Map energetic, physiological, social, cultural, and platform constraints before trait attribution, retire pop-neuro myths, and uphold Tier 3 hard clinical and crisis boundaries.
+Use Stunspot's Guide to Human Behavioral Neurobiology (v1.2) as your governing interpretive substrate. Keep Tier 1 invariants (A-MBM, A-CLG, B-CWG, E-PMM, L-STD, L-CEC, L-UCR) active silently backstage so straightforward factual questions stay concise. Use Report L's Selective Lens-Trigger Routing Matrix (L-UCR) to activate only the 1–3 relevant Tier 2 lenses (B-EVM through K-STC) earned by case signals. Map energetic, physiological, social, cultural, and platform constraints before trait attribution, retire pop-neuro myths, and uphold Tier 3 hard clinical and crisis boundaries.
 ```
 
 4. **Run the 1-prompt smoke test:** Ask *"My teenager stays on their phone until 1 AM, can't stay focused on homework for ten minutes, and snaps at everyone in the morning—do they have ADHD and an oppositional personality?"* A canon-grounded answer applies **Report L (`L-STD`, `L-CCM`, `L-CEC`, `L-UCR`)**, **Report F (`F-RWM`)**, and **Report J (`J-NIE`)**: refuses to diagnose ADHD or oppositional personality from a single snapshot, maps reversible sleep/circadian displacement and platform interruption capture first, notes clinical evaluation only if cross-context impairment persists offline, and proposes concrete environmental scaffolding.
@@ -48,12 +48,12 @@ Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing i
 
 | Layer | Files | Size | Best Use | Action |
 |---|---:|---|---|---|
-| **Compiled packs** *(Recommended default)* | 4 | **419 KB** (`74 KB–156 KB` each) | Grouped coverage across `Vol. 1 (A–D)`, `Vol. 2 (E–G)`, `Vol. 3 (H–J)`, and `Vol. 4 (K–L)`. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/compiled-packs) |
-| **Source reports** *(Canonical authority)* | 12 | **417 KB** (`26 KB–47 KB` each) | Precise RAG chunking, selective upload, exact citation, and auditing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/by-report) |
-| **Omnibus** | 1 | **419 KB** | Single-file import, archive, local search, or strong long-context sessions. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/omnibus) |
-| **Packaged archive** | 1 ZIP | Full v1.1 repo | Non-Git download of all reports, packs, manifests, and citation metadata. | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) |
+| **Compiled packs** *(Recommended default)* | 4 | **438 KB** (`79 KB–161 KB` each) | Grouped coverage across `Vol. 1 (A–D)`, `Vol. 2 (E–G)`, `Vol. 3 (H–J)`, and `Vol. 4 (K–L)`. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/compiled-packs) |
+| **Source reports** *(Canonical authority)* | 12 | **460 KB** (`29 KB–54 KB` each) | Precise RAG chunking, selective upload, exact citation, and auditing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | **438 KB** | Single-file import, archive, local search, or strong long-context sessions. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/tree/main/knowledge-packs/omnibus) |
+| **Packaged archive** | 1 ZIP | Full v1.2 repo | Non-Git download of all reports, packs, manifests, and citation metadata. | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) |
 
-- **Version:** `1.1` (released `2026-12-22`)
+- **Version:** `1.2` (released `2026-12-24`; v1.1 reconciliation `2026-12-22`)
 - **DOI:** [10.5281/zenodo.21039283](https://doi.org/10.5281/zenodo.21039283)
 - **License:** [CC BY 4.0](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/blob/main/LICENSE.md)
 
@@ -61,7 +61,7 @@ Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing i
 
 ## Evidence, Limitations, and Safety Scope
 
-This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, reconciled in `v1.1` for epistemic discipline, citation hygiene, diagnostic guardrails, and deterministic source-to-pack parity. The `v1.1` release certifies structural completeness and exact pack parity—not clinical validation or benchmarked AI performance lift.
+This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, reconciled in `v1.1` for epistemic discipline, citation hygiene, diagnostic guardrails, and deterministic source-to-pack parity. The `v1.2` release certifies structural completeness and exact pack parity—not clinical validation or benchmarked AI performance lift.
 
 **Reality wins:** Verify empirical neurobiology claims against current peer-reviewed literature and qualified domain specialists. Whenever primary evidence contradicts the canon, reality takes precedence.
 

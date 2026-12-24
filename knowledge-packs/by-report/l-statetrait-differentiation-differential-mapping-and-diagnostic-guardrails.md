@@ -1,3 +1,69 @@
+---
+type: Playbook
+title: "L. State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails"
+description: "The category-error prevention and runtime unification layer: state versus trait, adaptation versus pathology-adjacent pattern, constraint versus deficit, digital capture versus disorder, safe wording, and the unified Canon Registry and Selective Lens-Trigger Router (L-UCR, routing all 49 artifacts A-MBM through L-UCR)."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - state
+  - trait
+  - differentiation
+  - differential
+  - l-ucr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: canon-g-alm
+    resource: "/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md"
+    title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+  - id: canon-h-sbm
+    resource: "/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md"
+    title: "H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging"
+  - id: canon-i-cpm
+    resource: "/i-culture-narrative-ideology-and-collective-prediction-systems.md"
+    title: "I. Culture, Narrative, Ideology, and Collective Prediction Systems"
+  - id: canon-j-pcl
+    resource: "/j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md"
+    title: "J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition"
+  - id: canon-k-csd
+    resource: "/k-feedback-loops-phase-transitions-and-systemic-failure-modes.md"
+    title: "K. Feedback Loops, Phase Transitions, and Systemic Failure Modes"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-UCR"
+x-cd-volume: "Volume 4. K-L — Constraint, Breakdown, and Diagnostic Layers"
+---
 # L. State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails
 
 ## 1. Abstract
@@ -224,50 +290,50 @@ To prevent the 12-report canon from either sitting unused in context or firing b
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | Primary Error Prevented |
 |---|---|---|---|---|
-| `A-MBM` | Multiscale Level-of-Analysis & Interface Matrix | Report A | Tier 1 (Invariant) | Single-level reductionism & causal teleportation |
-| `A-CLG` | Cross-Level Causal Grammar & Anti-Myth Guardrails | Report A | Tier 1 (Invariant) | Triune-brain / left-right-brain myths & moralization |
-| `B-EVM` | Multi-Scale Evidence Tier Matrix | Report B | Tier 2 (Audit Lens) | Equating weak proxies/anecdotes with causal trials |
-| `B-CWG` | Claim-Warrant Grammar & Confidence Language Library | Report B | Tier 1–2 (Wording) | Overclaiming, heritability determinism & false proof |
-| `B-PRX` | Measurement Proxy-Risk & Reverse-Inference Calibrator | Report B | Tier 2 (Proxy Lens) | fMRI reverse-inference mind reading & proxy collapse |
-| `B-EVL` | Canonical Evidence Ledger & Disagreement Dissection Protocol | Report B | Tier 2–3 (Audit Gate) | Cherry-picking or mushy averaging of conflicting studies |
-| `C-PCL` | Predictive Control Loop & Framework Comparison Matrix | Report C | Tier 2 (Engine Lens) | Conflating homeostasis, allostasis, PP & literal math |
-| `C-PWM` | Precision Weighting Matrix | Report C | Tier 2 (Engine Lens) | Missing gain/salience shifts in hypervigilance/dissociation |
-| `C-IPM` | Interoceptive Prediction & Policy Selection Maps | Report C | Tier 2 (Engine Lens) | Flattening feelings or misreading identical action forms |
-| `C-ABM` | Adaptive Baseline Shift Model | Report C | Tier 2 (Engine Lens) | Treating learned historical settlements as permanent traits |
-| `D-NEL` | Neuroenergetic Ledger & Astrocyte–Neuron Energy Map | Report D | Tier 2 (Energy Lens) | Treating cognition as cost-free or misstating ANLS/ATP |
-| `D-CCS` | Cognitive Cost Stack & Control Cost Matrix | Report D | Tier 2 (Energy Lens) | Moralizing late-day control/inhibition narrowing |
-| `D-FAT` | Fatigue Differentiation Table | Report D | Tier 2 (Triage Lens) | Treating all exhaustion as one single cause |
-| `D-RST` | Restoration Architecture, Ecological Scaffolds & Proxy Map | Report D | Tier 2 (Design Lens) | Ignoring environmental cognitive taxes & subsidies |
-| `E-SCT` | Chemical Signal Class Taxonomy & Timescale Continuum | Report E | Tier 2 (Chem Lens) | Timescale collapse (ms spike vs. chronic remodeling) |
-| `E-RCM` | Receptor / Region Pathway Caution Map & Tonic–Phasic–Chronic Table | Report E | Tier 2 (Chem Lens) | Single-molecule reductionism ignoring receptor routing |
-| `E-MTM` | Motivational State Typology & Policy-Tuning Matrix | Report E | Tier 2 (Chem Lens) | Misreading sickness, apathy, or curiosity dynamics |
-| `E-CIW` | Chemical Interaction Web & Endocrine–Brain Loop Map | Report E | Tier 2 (Chem Lens) | Analyzing isolated molecules outside cross-system coupling |
-| `E-PMM` | Pop-Neuro Myth Correction & Chemical Proxy-Risk Tables | Report E | Tier 1–2 (Myth Gate) | "Dopamine pleasure," "serotonin happy," "adrenal fatigue" |
-| `F-SDM` | Organism State Dynamics & State-Dependent Policy Maps | Report F | Tier 2 (State Lens) | Evaluating cognition divorced from visceral operating state |
-| `F-SSL` | Stress–Sleep–Immune Coupling Loops & Autonomic Flexibility Model | Report F | Tier 2 (State Lens) | Missing bidirectional stress–sleep–inflammation loops |
-| `F-SLF` | State-Lock Failure Modes, Acute-vs-Chronic & Sickness Differentials | Report F | Tier 2 (State Lens) | Confusing acute mobilization, burnout, illness & PEM |
-| `F-RWM` | Recovery Window Map & Circadian Timing Table | Report F | Tier 2 (State Lens) | Circadian-blind biomarkers & individualizing blocked rest |
-| `F-PVA` | Autonomic Proxy-Risk Table & Polyvagal Theory Audit | Report F | Tier 2 (Audit Lens) | Polyvagal reptilian/DMNX pseudoneuroanatomy & tracker worship |
-| `G-ALM` | Affordance Landscape & Constraint-to-Policy Maps | Report G | Tier 2 (Ecology Lens) | Ignoring how state & scarcity deform perceived options |
-| `G-FMT` | Foraging Model, Exploration–Exploitation & Cue Salience Tables | Report G | Tier 2 (Ecology Lens) | Calling scarcity/foraging heuristics "irrational" |
-| `G-AVT` | Avoidance Typology, Habit Formation & Feedback Loop Maps | Report G | Tier 2 (Ecology Lens) | Fighting striatal habits with willpower pep talks |
-| `G-SPA` | Social Price of Action, Niche Mismatch & Behavioral Proxies | Report G | Tier 2 (Ecology Lens) | Missing reputational costs & historical niche mismatch |
-| `H-SBM` | Social Baseline, Risk Distribution & Relational Extension Matrix | Report H | Tier 2 (Social Lens) | Treating loneliness as zero-cost private feelings |
-| `H-DPM` | Dual Strategies Status Matrix (Dominance vs. Prestige & Status vs. Power) | Report H | Tier 2 (Social Lens) | Pop-alpha essentialism & confusing coercion with prestige |
-| `H-SET` | Social-Evaluative Threat & Psychoneuroimmunology Map | Report H | Tier 2 (Social Lens) | Minimizing biological severity of shame & ostracism |
-| `H-NPA` | Natural Pedagogy, Deontic Value & Norm Enforcement Architecture | Report H | Tier 2 (Social Lens) | Dismissing conformity or confusing blame with sanction |
-| `I-CPM` | Collective Prediction System, Narrative & Transmission Maps | Report I | Tier 2 (Culture Lens) | Group-mind mysticism & lazy "tribalism/brainwashing" slurs |
-| `I-IAT` | Ideological Attractor Table & Polarization Dynamics Map | Report I | Tier 2 (Culture Lens) | Pathologizing epistemic closure without exit-cost analysis |
-| `I-MEE` | Moral Emotion Engine & Identity / Institutional Script Tables | Report I | Tier 2 (Culture Lens) | Missing somatic norm urgency & dehumanizing role scripts |
-| `I-ANM` | Anomie, Scaffold-vs-Cage, Authority Trust & Cultural Proxies | Report I | Tier 2 (Culture Lens) | Romanticizing/demonizing culture or misreading polls/posts |
-| `J-PCL` | Platform Control Loop & Digital Affordance Matrix | Report J | Tier 2 (Digital Lens) | Treating adaptive feeds as neutral passive tools |
-| `J-NIE` | Notification Interruption Ecology & Recovery Intrusion Maps | Report J | Tier 2 (Digital Lens) | Ignoring alert fragmentation & bedtime displacement |
-| `J-DGO` | Digital Generalized Other & Algorithmic Capture Typology | Report J | Tier 2 (Digital Lens) | Algorithmic determinism or blaming capture on character |
-| `J-DPR` | Digital Proxy-Risk Table | Report J | Tier 2 (Proxy Lens) | Aggregate "screen time" panic & CTR-as-preference errors |
-| `K-CSD` | Bifurcation, Critical Slowing Down & Hysteresis Map | Report K | Tier 2 (Dynamics Lens) | Linear reversibility illusion & overclaiming mood forecasts |
-| `K-AOL` | Allostatic Overload Typology & Compensatory Effector Failure | Report K | Tier 2 (Dynamics Lens) | Missing failed habituation/shut-off or vagal anatomy errors |
-| `K-DGR` | Degeneracy vs. Redundancy Resilience Architecture | Report K | Tier 2 (Dynamics Lens) | Designing brittle zero-slack monocultures |
-| `K-STC` | Socio-Technical Cascade & Epistemic Regeneration Spiral | Report K | Tier 2 (Dynamics Lens) | "Shifting the Burden" PR patches over structural trust repair |
+| `A-MBM` | Multiscale Level-of-Analysis & Interface Matrix | [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md) | Tier 1 (Invariant) | Single-level reductionism & causal teleportation |
+| `A-CLG` | Cross-Level Causal Grammar & Anti-Myth Guardrails | [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md) | Tier 1 (Invariant) | Triune-brain / left-right-brain myths & moralization |
+| `B-EVM` | Multi-Scale Evidence Tier Matrix | [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) | Tier 2 (Audit Lens) | Equating weak proxies/anecdotes with causal trials |
+| `B-CWG` | Claim-Warrant Grammar & Confidence Language Library | [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) | Tier 1–2 (Wording) | Overclaiming, heritability determinism & false proof |
+| `B-PRX` | Measurement Proxy-Risk & Reverse-Inference Calibrator | [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) | Tier 2 (Proxy Lens) | fMRI reverse-inference mind reading & proxy collapse |
+| `B-EVL` | Canonical Evidence Ledger & Disagreement Dissection Protocol | [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) | Tier 2–3 (Audit Gate) | Cherry-picking or mushy averaging of conflicting studies |
+| `C-PCL` | Predictive Control Loop & Framework Comparison Matrix | [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md) | Tier 2 (Engine Lens) | Conflating homeostasis, allostasis, PP & literal math |
+| `C-PWM` | Precision Weighting Matrix | [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md) | Tier 2 (Engine Lens) | Missing gain/salience shifts in hypervigilance/dissociation |
+| `C-IPM` | Interoceptive Prediction & Policy Selection Maps | [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md) | Tier 2 (Engine Lens) | Flattening feelings or misreading identical action forms |
+| `C-ABM` | Adaptive Baseline Shift Model | [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md) | Tier 2 (Engine Lens) | Treating learned historical settlements as permanent traits |
+| `D-NEL` | Neuroenergetic Ledger & Astrocyte–Neuron Energy Map | [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) | Tier 2 (Energy Lens) | Treating cognition as cost-free or misstating ANLS/ATP |
+| `D-CCS` | Cognitive Cost Stack & Control Cost Matrix | [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) | Tier 2 (Energy Lens) | Moralizing late-day control/inhibition narrowing |
+| `D-FAT` | Fatigue Differentiation Table | [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) | Tier 2 (Triage Lens) | Treating all exhaustion as one single cause |
+| `D-RST` | Restoration Architecture, Ecological Scaffolds & Proxy Map | [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) | Tier 2 (Design Lens) | Ignoring environmental cognitive taxes & subsidies |
+| `E-SCT` | Chemical Signal Class Taxonomy & Timescale Continuum | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) | Tier 2 (Chem Lens) | Timescale collapse (ms spike vs. chronic remodeling) |
+| `E-RCM` | Receptor / Region Pathway Caution Map & Tonic–Phasic–Chronic Table | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) | Tier 2 (Chem Lens) | Single-molecule reductionism ignoring receptor routing |
+| `E-MTM` | Motivational State Typology & Policy-Tuning Matrix | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) | Tier 2 (Chem Lens) | Misreading sickness, apathy, or curiosity dynamics |
+| `E-CIW` | Chemical Interaction Web & Endocrine–Brain Loop Map | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) | Tier 2 (Chem Lens) | Analyzing isolated molecules outside cross-system coupling |
+| `E-PMM` | Pop-Neuro Myth Correction & Chemical Proxy-Risk Tables | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) | Tier 1–2 (Myth Gate) | "Dopamine pleasure," "serotonin happy," "adrenal fatigue" |
+| `F-SDM` | Organism State Dynamics & State-Dependent Policy Maps | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) | Tier 2 (State Lens) | Evaluating cognition divorced from visceral operating state |
+| `F-SSL` | Stress–Sleep–Immune Coupling Loops & Autonomic Flexibility Model | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) | Tier 2 (State Lens) | Missing bidirectional stress–sleep–inflammation loops |
+| `F-SLF` | State-Lock Failure Modes, Acute-vs-Chronic & Sickness Differentials | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) | Tier 2 (State Lens) | Confusing acute mobilization, burnout, illness & PEM |
+| `F-RWM` | Recovery Window Map & Circadian Timing Table | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) | Tier 2 (State Lens) | Circadian-blind biomarkers & individualizing blocked rest |
+| `F-PVA` | Autonomic Proxy-Risk Table & Polyvagal Theory Audit | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) | Tier 2 (Audit Lens) | Polyvagal reptilian/DMNX pseudoneuroanatomy & tracker worship |
+| `G-ALM` | Affordance Landscape & Constraint-to-Policy Maps | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) | Tier 2 (Ecology Lens) | Ignoring how state & scarcity deform perceived options |
+| `G-FMT` | Foraging Model, Exploration–Exploitation & Cue Salience Tables | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) | Tier 2 (Ecology Lens) | Calling scarcity/foraging heuristics "irrational" |
+| `G-AVT` | Avoidance Typology, Habit Formation & Feedback Loop Maps | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) | Tier 2 (Ecology Lens) | Fighting striatal habits with willpower pep talks |
+| `G-SPA` | Social Price of Action, Niche Mismatch & Behavioral Proxies | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) | Tier 2 (Ecology Lens) | Missing reputational costs & historical niche mismatch |
+| `H-SBM` | Social Baseline, Risk Distribution & Relational Extension Matrix | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) | Tier 2 (Social Lens) | Treating loneliness as zero-cost private feelings |
+| `H-DPM` | Dual Strategies Status Matrix (Dominance vs. Prestige & Status vs. Power) | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) | Tier 2 (Social Lens) | Pop-alpha essentialism & confusing coercion with prestige |
+| `H-SET` | Social-Evaluative Threat & Psychoneuroimmunology Map | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) | Tier 2 (Social Lens) | Minimizing biological severity of shame & ostracism |
+| `H-NPA` | Natural Pedagogy, Deontic Value & Norm Enforcement Architecture | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) | Tier 2 (Social Lens) | Dismissing conformity or confusing blame with sanction |
+| `I-CPM` | Collective Prediction System, Narrative & Transmission Maps | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) | Tier 2 (Culture Lens) | Group-mind mysticism & lazy "tribalism/brainwashing" slurs |
+| `I-IAT` | Ideological Attractor Table & Polarization Dynamics Map | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) | Tier 2 (Culture Lens) | Pathologizing epistemic closure without exit-cost analysis |
+| `I-MEE` | Moral Emotion Engine & Identity / Institutional Script Tables | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) | Tier 2 (Culture Lens) | Missing somatic norm urgency & dehumanizing role scripts |
+| `I-ANM` | Anomie, Scaffold-vs-Cage, Authority Trust & Cultural Proxies | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) | Tier 2 (Culture Lens) | Romanticizing/demonizing culture or misreading polls/posts |
+| `J-PCL` | Platform Control Loop & Digital Affordance Matrix | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) | Tier 2 (Digital Lens) | Treating adaptive feeds as neutral passive tools |
+| `J-NIE` | Notification Interruption Ecology & Recovery Intrusion Maps | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) | Tier 2 (Digital Lens) | Ignoring alert fragmentation & bedtime displacement |
+| `J-DGO` | Digital Generalized Other & Algorithmic Capture Typology | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) | Tier 2 (Digital Lens) | Algorithmic determinism or blaming capture on character |
+| `J-DPR` | Digital Proxy-Risk Table | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) | Tier 2 (Proxy Lens) | Aggregate "screen time" panic & CTR-as-preference errors |
+| `K-CSD` | Bifurcation, Critical Slowing Down & Hysteresis Map | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) | Tier 2 (Dynamics Lens) | Linear reversibility illusion & overclaiming mood forecasts |
+| `K-AOL` | Allostatic Overload Typology & Compensatory Effector Failure | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) | Tier 2 (Dynamics Lens) | Missing failed habituation/shut-off or vagal anatomy errors |
+| `K-DGR` | Degeneracy vs. Redundancy Resilience Architecture | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) | Tier 2 (Dynamics Lens) | Designing brittle zero-slack monocultures |
+| `K-STC` | Socio-Technical Cascade & Epistemic Regeneration Spiral | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) | Tier 2 (Dynamics Lens) | "Shifting the Burden" PR patches over structural trust repair |
 | `L-STD` | State–Trait Differentiation, Adaptation & Behavioral-Genetics Maps | Report L | Tier 1–3 (Guardrail) | State→trait collapse & genetic determinism |
 | `L-CCM` | Constraint–Capacity–Motivation & Surface Differential Maps | Report L | Tier 2–3 (Guardrail) | Constraint→deficit blame & ignoring degeneracy/multifinality |
 | `L-DMW` | 10-Step Differential Mapping Workflow & Evidence Ladder | Report L | Tier 3 (Pipeline Gate) | Premature single-cause verdicts & missed crisis escalation |

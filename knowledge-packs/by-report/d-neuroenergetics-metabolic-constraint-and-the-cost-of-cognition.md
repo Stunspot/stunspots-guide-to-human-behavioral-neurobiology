@@ -1,8 +1,50 @@
+---
+type: Reference
+title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+description: "The metabolic ledger: cognitive control, fatigue, neural energy demand, local resource limits, and recovery debt as hard constraints on behavior."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - neuroenergetics
+  - metabolic
+  - constraint
+  - cost
+  - d-nel
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (28 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-NEL"
+x-cd-volume: "Volume 1. A-D — Foundations of Adaptive Regulation"
+---
 # D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition
 
 ## 1. Abstract
 
-This report establishes the **metabolic ledger** completing Volume 1 of *Stunspot's Guide to Human Behavioral Neurobiology*. Every stage of the predictive and allostatic engine introduced in Report C—sensory coding, precision weighting, active inhibition, working memory, planning, social monitoring, and model updating—must be financed out of finite neural and systemic bioenergetic infrastructure. Report D maps biophysical cortical energy budgets, neuron–glia–vasculature fuel logistics, mitochondrial quality limits, the Expected Value of Control (EVC), sleep-linked restoration, and social/environmental cognitive subsidies, delivering four reusable operational artifacts (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`).
+This report establishes the **metabolic ledger** completing Volume 1 of *Stunspot's Guide to Human Behavioral Neurobiology*. Every stage of the predictive and allostatic engine introduced in [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)—sensory coding, precision weighting, active inhibition, working memory, planning, social monitoring, and model updating—must be financed out of finite neural and systemic bioenergetic infrastructure. Report D maps biophysical cortical energy budgets, neuron–glia–vasculature fuel logistics, mitochondrial quality limits, the Expected Value of Control (EVC), sleep-linked restoration, and social/environmental cognitive subsidies, delivering four reusable operational artifacts (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`).
 
 ---
 
@@ -16,7 +58,7 @@ Systems neurobiology dismantles both caricatures. **Cognition is energy-constrai
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-This report inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`) and Report B's evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly prices the predictive control engine of Report C (`C-PCL`) through a six-stage bioenergetic dependency chain:
+This report inherits [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`) and [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly prices the predictive control engine of [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md) (`C-PCL`) through a six-stage bioenergetic dependency chain:
 
 ```text
 Energy Supply ──► Local Allocation ──► Control Cost ──► Fatigue Signaling ──► Policy Economy ──► Recovery / Debt
@@ -95,7 +137,7 @@ Sleep timing follows the **Two-Process Model** (Borbély, 1982; Borbély et al.,
 
 ### Peripheral Metabolism & Social Energy Scaffolding
 
-Central energetics remain tightly coupled to peripheral physiology: while glucose enters the brain mainly via insulin-independent `GLUT1/GLUT3`, central insulin receptors in hypothalamus, hippocampus, and cortex regulate synaptic plasticity, and systemic **insulin resistance**, microvascular small-vessel disease, anemia, or hypoxia lower the effective bioenergetic ceiling. Gut and adipose hormones—leptin, ghrelin, and GLP-1—directly recalibrate central effort-discounting circuits (deepened in Report E).
+Central energetics remain tightly coupled to peripheral physiology: while glucose enters the brain mainly via insulin-independent `GLUT1/GLUT3`, central insulin receptors in hypothalamus, hippocampus, and cortex regulate synaptic plasticity, and systemic **insulin resistance**, microvascular small-vessel disease, anemia, or hypoxia lower the effective bioenergetic ceiling. Gut and adipose hormones—leptin, ghrelin, and GLP-1—directly recalibrate central effort-discounting circuits (deepened in [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)).
 
 Outside the skin, **Social Baseline Theory** (Coan & Sbarra, 2015) and the **economy of action** demonstrate that trusted social partners and well-designed environments act as real **bioenergetic subsidies**: reliable companionship lowers prefrontal threat vigilance and reduces perceived effort cost (with experimental caveats regarding demand characteristics in visual slant studies; Durgin et al., 2009), so social resources operate functionally alongside internal metabolic reserves.
 
@@ -138,27 +180,27 @@ Outside the skin, **Social Baseline Theory** (Coan & Sbarra, 2015) and the **eco
 
 | Cognitive / Control Operation | Energetic Cost Profile | Primary Support Infrastructure | Common Proxies | Primary Failure Mode | Confidence | Later-Report Link |
 |---|---|---|---|---|---|---|
-| **Sensory Processing** | Low–Moderate; sparse distributed coding | Neurovascular coupling, GLUT1/3, Na+/K+-ATPase | Regional BOLD, oxygen extraction | Sensory lag, overload | **High** | Report J (Digital Attention) |
-| **High-Precision Attention** | Moderate–Heavy; sustained neuromodulatory gain | LC-NE, basal forebrain ACh, GABAergic noise suppression | Alpha suppression, pupillometry | Salience capture, fragmentation | **High** | Report E & Report J |
-| **Working Memory** | Heavy; continuous recurrent excitation | Frontostriatal loops, astrocytic glycogen, monoamines | N-back accuracy, PFC BOLD | Task-set dropout, omissions | **High** | Report G & Report L |
-| **Response Inhibition** | Heavy; active hyperpolarization & ion pumping | PFC–subthalamic circuits, GABA-A, KCC2 pumps | Stop-signal RT, EEG ERN attenuation | Prepotent impulse release | **High** | Report E & Report G |
-| **Task Switching** | Moderate–Heavy; repeated prior reconfiguration | Frontoparietal control network, monoamines | Switch-cost latency, post-switch errors | Cognitive perseveration | **High** | Report G & Report J |
-| **Model-Based Planning** | Severe; multi-step branching simulation | Prefrontal–hippocampal circuits, episodic retrieval | Two-step RL tasks, horizon tasks | Collapse into model-free habit | **High** | Report G (Decision Ecology) |
-| **Emotion Regulation** | Heavy; sustained subcortical modulation | vmPFC/dlPFC–amygdala circuits, vagal gating | HRV, corrugator EMG, reappraisal tasks | Irritability, affective lability | **High** | Report F & Report H |
-| **Social Monitoring** | Heavy; mentalizing and hierarchy tracking | DMN, TPJ/mPFC networks, social neuropeptides | Mentalizing tasks, social tracking latency | Stereotyping, social withdrawal | **Moderate** | Report H (Social Regulation) |
-| **Threat Vigilance** | Severe multi-system burden; chronic HPA/SAM drive | Amygdala–hypothalamic–brainstem loops | EDA, flattened diurnal cortisol | Hypervigilance lock, exhaustion | **High** | Report F & Report K |
-| **Digital Alert Recovery** | Low single cost; severe compounding switch tax | Frontoparietal re-orienting + salience networks | Check frequency, resumption lag | Chronic attention fragmentation | **Moderate** | Report J (Digital Ecologies) |
-| **Model Updating** | Moderate–Heavy; error integration & plasticity | NMDA signaling, cortical remodeling | MMN, post-error updating rates | Prior rigidity, confirmation lock | **Moderate** | Report I & Report K |
-| **Sleep Restoration** | Coordinated daily reset policy | N3 slow oscillations, NE withdrawal, glycogen rebuild | PSG delta power, actigraphy | Recovery debt, executive collapse | **High** | Report F (Sleep & Immunity) |
+| **Sensory Processing** | Low–Moderate; sparse distributed coding | Neurovascular coupling, GLUT1/3, Na+/K+-ATPase | Regional BOLD, oxygen extraction | Sensory lag, overload | **High** | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) (Digital Attention) |
+| **High-Precision Attention** | Moderate–Heavy; sustained neuromodulatory gain | LC-NE, basal forebrain ACh, GABAergic noise suppression | Alpha suppression, pupillometry | Salience capture, fragmentation | **High** | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) & [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) |
+| **Working Memory** | Heavy; continuous recurrent excitation | Frontostriatal loops, astrocytic glycogen, monoamines | N-back accuracy, PFC BOLD | Task-set dropout, omissions | **High** | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) & [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Response Inhibition** | Heavy; active hyperpolarization & ion pumping | PFC–subthalamic circuits, GABA-A, KCC2 pumps | Stop-signal RT, EEG ERN attenuation | Prepotent impulse release | **High** | [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) & [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) |
+| **Task Switching** | Moderate–Heavy; repeated prior reconfiguration | Frontoparietal control network, monoamines | Switch-cost latency, post-switch errors | Cognitive perseveration | **High** | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) & [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) |
+| **Model-Based Planning** | Severe; multi-step branching simulation | Prefrontal–hippocampal circuits, episodic retrieval | Two-step RL tasks, horizon tasks | Collapse into model-free habit | **High** | [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) (Decision Ecology) |
+| **Emotion Regulation** | Heavy; sustained subcortical modulation | vmPFC/dlPFC–amygdala circuits, vagal gating | HRV, corrugator EMG, reappraisal tasks | Irritability, affective lability | **High** | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) & [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) |
+| **Social Monitoring** | Heavy; mentalizing and hierarchy tracking | DMN, TPJ/mPFC networks, social neuropeptides | Mentalizing tasks, social tracking latency | Stereotyping, social withdrawal | **Moderate** | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) (Social Regulation) |
+| **Threat Vigilance** | Severe multi-system burden; chronic HPA/SAM drive | Amygdala–hypothalamic–brainstem loops | EDA, flattened diurnal cortisol | Hypervigilance lock, exhaustion | **High** | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) & [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Digital Alert Recovery** | Low single cost; severe compounding switch tax | Frontoparietal re-orienting + salience networks | Check frequency, resumption lag | Chronic attention fragmentation | **Moderate** | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) (Digital Ecologies) |
+| **Model Updating** | Moderate–Heavy; error integration & plasticity | NMDA signaling, cortical remodeling | MMN, post-error updating rates | Prior rigidity, confirmation lock | **Moderate** | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) & [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Sleep Restoration** | Coordinated daily reset policy | N3 slow oscillations, NE withdrawal, glycogen rebuild | PSG delta power, actigraphy | Recovery debt, executive collapse | **High** | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) (Sleep & Immunity) |
 
 #### Metabolic Constraint Cascade
 
 1. **Energy Supply Disruption** (sleep debt, insulin resistance, inflammation, hypoxia) → brain-fog phenotype, reduced vigor.
-2. **Precision Degradation** → vulnerability to bottom-up salience capture and distraction (**Report J**).
-3. **Inhibition Failure** → attenuated conflict monitoring (ERN), impulse breakthrough (**Report G**).
-4. **Policy Narrowing** → protective shift from model-based planning to model-free habits and short horizons (**Report G**, **Report K**).
-5. **Allostatic Cost & Baseline Shift** → sustained HPA/SAM mobilization, flattened diurnal cortisol, mitochondrial strain (**Report F**, **Report K**).
-6. **Recovery or Structural Debt** → ecological subsidies permit recovery; unbuffered continuation consolidates burnout/allostatic overload (**Report L**).
+2. **Precision Degradation** → vulnerability to bottom-up salience capture and distraction (**[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**).
+3. **Inhibition Failure** → attenuated conflict monitoring (ERN), impulse breakthrough (**[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**).
+4. **Policy Narrowing** → protective shift from model-based planning to model-free habits and short horizons (**[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**, **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**).
+5. **Allostatic Cost & Baseline Shift** → sustained HPA/SAM mobilization, flattened diurnal cortisol, mitochondrial strain (**[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)**, **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**).
+6. **Recovery or Structural Debt** → ecological subsidies permit recovery; unbuffered continuation consolidates burnout/allostatic overload (**[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**).
 
 ---
 
@@ -257,7 +299,7 @@ Fatigue is a **degenerate phenotype**: identical exhaustion feelings and reduced
 | **Willpower Moralization** | Treating energy-constrained policy narrowing as weak character | "People who scroll instead of planning at 9 PM just lack self-discipline." | Apply `D-CCS` and `D-RST`: audit preceding control load, sleep debt, social taxes, and scaffold friction before judging motivation. |
 | **Glucose-Tank Mythology** | Repeating debunked ego-depletion physiology | "Have a candy bar to refill your prefrontal willpower glucose." | Apply EVC / opportunity-cost models: distinguish motivational/valuation shifts from literal blood-sugar collapse. |
 | **Monolithic Fatigue Collapse** | Treating all exhaustion as one single cause | "Tired all week? You just need more sleep (or more motivation)." | Run `D-FAT`: differentiate sleepiness, sickness behavior, inflammatory malaise, burnout overload, motivational fatigue, and PEM. |
-| **Mitochondrial / Glymphatic Hype** | Translating cellular/rodent findings into consumer lifestyle absolutes | "Six hours of sleep leaves toxic amyloid buildup that ruins your mitochondria." | Apply Report B proxy discipline: note rodent-to-human translation boundaries and reserve mitochondrial pathology for real clinical/overload regimes. |
+| **Mitochondrial / Glymphatic Hype** | Translating cellular/rodent findings into consumer lifestyle absolutes | "Six hours of sleep leaves toxic amyloid buildup that ruins your mitochondria." | Apply [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) proxy discipline: note rodent-to-human translation boundaries and reserve mitochondrial pathology for real clinical/overload regimes. |
 | **Ignoring Social & Structural Scaffolds** | Analyzing cognition inside a bare skull | "Just try harder to maintain working memory in a noisy, surveilled open office." | Apply `D-RST` Ecological Energy Scaffold Map: price environmental cognitive taxes and propose structural subsidies first. |
 
 ---
@@ -278,7 +320,7 @@ Fatigue is a **degenerate phenotype**: identical exhaustion feelings and reduced
 
 ## 12. Boundary Discipline: What Report D Owns vs. Later Reports
 
-Report D owns the **metabolic ledger, cognitive control pricing, fatigue differentiation, and environmental energy scaffolding** (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`). It closes **Volume 1 (Foundations of Adaptive Regulation)** and hands five core questions directly to **Report E** (Volume 2): how noradrenergic transients mobilize astrocytic glycogen; how tonic dopamine balances reward rate against PFC control costs; how chronic glucocorticoids drive mitochondrial allostatic load; how social scaffolding enters central valuation; and how peripheral metabolic/immune hormones (GLP-1, leptin, ghrelin, insulin, cytokines) retune EVC and effort discounting.
+Report D owns the **metabolic ledger, cognitive control pricing, fatigue differentiation, and environmental energy scaffolding** (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`). It closes **Volume 1 (Foundations of Adaptive Regulation)** and hands five core questions directly to **[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)** (Volume 2): how noradrenergic transients mobilize astrocytic glycogen; how tonic dopamine balances reward rate against PFC control costs; how chronic glucocorticoids drive mitochondrial allostatic load; how social scaffolding enters central valuation; and how peripheral metabolic/immune hormones (GLP-1, leptin, ghrelin, insulin, cytokines) retune EVC and effort discounting.
 
 ---
 
@@ -305,7 +347,7 @@ Report D owns the **metabolic ledger, cognitive control pricing, fatigue differe
 
 ## 15. What Report D Gives the Canon
 
-Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`) to every operation of Report C's predictive control engine. Volume 2 now opens with **Report E**, mapping the chemical tuning-board—neuromodulators, neuropeptides, endocrine hormones, and cytokines—that dynamically shifts those energetic and predictive parameters in real time.
+Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`) to every operation of [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive control engine. Volume 2 now opens with **[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)**, mapping the chemical tuning-board—neuromodulators, neuropeptides, endocrine hormones, and cytokines—that dynamically shifts those energetic and predictive parameters in real time.
 
 ---
 

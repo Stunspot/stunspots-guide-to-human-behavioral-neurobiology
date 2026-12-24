@@ -3,8 +3,8 @@
     "title": "Stunspot's Guide to Human Behavioral Neurobiology",
     "short_title": "The Cognitive Ecology of Adaptive Regulation",
     "slug": "human-behavioral-neurobiology",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "initial_release_date": "2026-06-28",
     "author": "Sam \"stunspot\" Walker",
     "organization": "Collaborative Dynamics",
@@ -12,7 +12,8 @@
     "license_spdx": "CC-BY-4.0",
     "doi": "10.5281/zenodo.21039283",
     "description": "A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.",
-    "primary_audience": "AI/RAG systems, long-context workspaces, project knowledge bases, and model-facing behavioral interpretation workflows"
+    "primary_audience": "OKF v0.3 agents, AI/RAG systems, long-context workspaces, project knowledge bases, and model-facing behavioral interpretation workflows",
+    "spdx_license": "CC-BY-4.0"
   },
   "repository": {
     "full_name": "Stunspot/stunspots-guide-to-human-behavioral-neurobiology",
@@ -20,10 +21,12 @@
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/",
     "directory_policy": {
       "docs": "Navigation, GitHub Pages support, and usage guidance only; individual source reports do not live under docs/.",
-      "knowledge-packs/by-report": "Canonical individual source reports.",
+      "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports).",
       "knowledge-packs/compiled-packs": "Grouped upload packs for AI/RAG systems.",
-      "knowledge-packs/omnibus": "Whole-corpus bundle."
-    }
+      "knowledge-packs/omnibus": "Whole-corpus bundle.",
+      "scripts": "Deterministic pack compilation and parity/OKF verification tooling."
+    },
+    "build_and_verify_script": "scripts/build_and_verify.py"
   },
   "counts": {
     "source_reports": 12,
@@ -34,5 +37,22 @@
     "Source reports are the canonical individual units.",
     "Compiled packs and omnibus files are deterministically assembled from the canonical source reports.",
     "MANIFEST.md preserves full source-to-output mappings and repository file inventory."
-  ]
+  ],
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 12,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 10,
+    "playbook_count": 2,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
+  }
 }

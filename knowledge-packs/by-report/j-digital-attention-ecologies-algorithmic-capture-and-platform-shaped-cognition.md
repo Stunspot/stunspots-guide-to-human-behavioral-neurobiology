@@ -1,3 +1,63 @@
+---
+type: Reference
+title: "J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition"
+description: "The platform layer: algorithmic capture, engineered uncertainty, metricized feedback, attention fragmentation, and digital affordance structures."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - digital
+  - attention
+  - ecologies
+  - algorithmic
+  - j-pcl
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: canon-g-alm
+    resource: "/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md"
+    title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+  - id: canon-h-sbm
+    resource: "/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md"
+    title: "H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging"
+  - id: canon-i-cpm
+    resource: "/i-culture-narrative-ideology-and-collective-prediction-systems.md"
+    title: "I. Culture, Narrative, Ideology, and Collective Prediction Systems"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-PCL"
+x-cd-volume: "Volume 3. H-J — Major Operating Domains II"
+---
 # J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition
 
 ## 1. Abstract
@@ -16,17 +76,17 @@ Yet digital platforms do not "magically rewire" human biology into passive zombi
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report J synthesizes Reports A–I into contemporary socio-technical niches: Report A's interface routing (`A-MBM`), Report B's proxy discipline (`B-PRX`), Report C's precision weighting (`C-PWM`), Report D's switching/attention control costs (`D-CCS`, `D-RST`), Report E's intermittent reinforcement & cue salience (`E-RCM`, `E-PMM`), Report F's sleep/recovery-window intrusion (`F-RWM`), Report G's information foraging and habit automation (`G-FMT`, `G-AVT`), Report H's status/belonging mechanics (`H-SET`), and Report I's collective narratives and moral outrage (`I-IAT`, `I-MEE`).
+Report J synthesizes Reports A–I into contemporary socio-technical niches: [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s interface routing (`A-MBM`), [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s proxy discipline (`B-PRX`), [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s precision weighting (`C-PWM`), [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s switching/attention control costs (`D-CCS`, `D-RST`), [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)'s intermittent reinforcement & cue salience (`E-RCM`, `E-PMM`), [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)'s sleep/recovery-window intrusion (`F-RWM`), [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)'s information foraging and habit automation (`G-FMT`, `G-AVT`), [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)'s status/belonging mechanics (`H-SET`), and [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)'s collective narratives and moral outrage (`I-IAT`, `I-MEE`).
 
 **Foundational Thesis:** Digital platforms operate as adaptive attention ecologies that reshape human cognition primarily by restructuring friction, interruption schedules, social scoreboards, and informational foraging landscapes—capable of expanding human agency through epistemic scaffolding and accessibility, yet commercially incentivized to narrow user agency via **algorithmic capture**.
 
-**Scope Boundary:** Report J owns digital affordances, notification interruptions, frictionless foraging, metricized belonging, parasocial/AI companion loops, outrage reinforcement, platform governance, and humane friction design. Macro nonlinear tipping points and institutional trust collapse cascades follow in **Report K**; separating digital capture from neurodevelopmental or psychiatric traits follows in **Report L**.
+**Scope Boundary:** Report J owns digital affordances, notification interruptions, frictionless foraging, metricized belonging, parasocial/AI companion loops, outrage reinforcement, platform governance, and humane friction design. Macro nonlinear tipping points and institutional trust collapse cascades follow in **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**; separating digital capture from neurodevelopmental or psychiatric traits follows in **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**.
 
 ---
 
 ## 4. Retiring "Screen Time": Empirical Calibration and Mechanisms
 
-Empirical digital-media research demands strict **Report B measurement discipline**:
+Empirical digital-media research demands strict **[Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md) measurement discipline**:
 
 1. **Retire Unidimensional "Screen Time":** Large-scale meta-analyses show that retrospective global self-reports of screen time correlate only modestly with objective logged use (Parry et al., 2021)—whereas momentary experience sampling improves alignment—and raw total screen duration exhibits small, heterogeneous average associations with general well-being once confounds are controlled (Orben & Przybylski, 2019). Replace total hours with a six-dimensional vector: **User State × Content Modality × Interface Affordance × Feedback Schedule × Circadian Timing × Recovery Cost**.
 2. **Interruptions & Cognitive Presence Costs:** Alert notifications impose measurable attentional disruptions even when ignored—experimental and field studies document acute task-switching and resumption penalties (e.g., Stothart, Mitchum, & Yehnert, 2015; Mark, 2023; with individual alert disruptions estimated around several seconds of immediate focal break plus longer full-task resumption lags depending on complexity), and mere smartphone visibility can tax available working-memory capacity under high cognitive load (Ward et al., 2017). Interruption density and checking frequency predict attentional fragmentation far more reliably than gross daily hours.
@@ -34,7 +94,7 @@ Empirical digital-media research demands strict **Report B measurement disciplin
 4. **Platformed Moral Precision Weighting:** Large-scale empirical analyses of online social networks demonstrate that expressions of **moral outrage** receive higher social feedback (likes/shares), increasing subsequent outrage expression via **reinforcement learning**—while in ideologically extreme networks, **norm learning** overrides individual reward fluctuations (Brady et al., 2021). Notably, users in politically moderate networks often show heightened sensitivity to unexpected outrage validation, and algorithmic amplification fuels **overperception of collective intergroup hostility** (Brady et al., 2023).
 5. **The Digital Generalized Other & Social Comparison:** Synthesizing Mead's **Generalized Other** with Festinger's **Social Comparison Theory** (1954), quantified follower counts, view tallies, read receipts, and **context collapse** (Marwick & boyd, 2011) replace stable local communities with a volatile, metricized audience scoreboard—driving self-surveillance, upward comparison against curated highlights, and ambiguous negative prediction errors when posts receive silent non-reinforcement.
 6. **Parasocial & Conversational AI Companion Loops:** Asymmetric parasocial media and persistent conversational AI companions offer immediate warmth, availability, and affirmation—which can temporarily buffer acute loneliness—while risking **synthetic belonging**: commercialized intimacy loops lacking mutual human accountability, real-world friction tolerance, and shared reciprocal care.
-7. **Epistemic Drift Without Algorithmic Determinism:** Recommendation engines accelerate narrative velocity, meme diffusion, and niche convergence, yet radicalization is **not** monolithic algorithmic mind control. Rather, recommender exposure probabilities, repetition density, and social-proof cues interact with pre-existing user vulnerability (isolation, status threat, institutional distrust) and homophilic community reinforcement to stabilize ideological attractors (Report I).
+7. **Epistemic Drift Without Algorithmic Determinism:** Recommendation engines accelerate narrative velocity, meme diffusion, and niche convergence, yet radicalization is **not** monolithic algorithmic mind control. Rather, recommender exposure probabilities, repetition density, and social-proof cues interact with pre-existing user vulnerability (isolation, status threat, institutional distrust) and homophilic community reinforcement to stabilize ideological attractors ([Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)).
 
 ---
 
@@ -151,7 +211,7 @@ Where `I_cue` = interface cue, `S_spike` = orienting salience shift, `U_sample` 
 |---|---|---|---|
 | **Screen-Time Moral Panic** | Compressing all digital activity into raw hours | "Four hours of screen time a day causes clinical depression and brain rot." | Apply `J-DPR`: unpack State × Content × Affordance × Schedule × Timing × Recovery Cost before judging harm. |
 | **Algorithmic Mind-Control Fatalism** | Treating recommendation engines as total hypnosis | "The algorithm forces users to become extremists with zero agency." | Apply `J-DGO`: map interaction between exposure probability, repetition density, user vulnerability, and homophilic social proof. |
-| **Pathologizing Platform Capture as ADHD** | Mistaking notification fragmentation for neurodevelopmental traits | "Can't read without checking your phone? You probably have ADHD." | Apply `J-NIE` + Report L (`L-CEC`): test attentional stability after removing alerts and digital cues before trait inference. |
+| **Pathologizing Platform Capture as ADHD** | Mistaking notification fragmentation for neurodevelopmental traits | "Can't read without checking your phone? You probably have ADHD." | Apply `J-NIE` + [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) (`L-CEC`): test attentional stability after removing alerts and digital cues before trait inference. |
 | **Treating Online Outrage as Public Consensus** | Reading engagement-ranked rage as representative opinion | "Everyone on social media is furious, so the whole country agrees." | Apply `J-DGO` + `J-DPR`: account for outrage reinforcement, vocal-minority skew, and overperception bias (Brady et al., 2023). |
 | **Blindly Dismissing Parasocial Support** | Calling all digital/parasocial ties purely toxic | "Online communities and streamers are completely fake and harmful." | Apply humane-ecology balance: recognize accessibility and temporary belonging buffers while flagging commercial/asymmetry risks. |
 
@@ -173,7 +233,7 @@ Where `I_cue` = interface cue, `S_spike` = orienting salience shift, `U_sample` 
 
 ## 9. Boundary Discipline: What Report J Owns vs. Later Reports
 
-Report J closes **Volume 3** by detailing **digital attention ecologies, platform control loops, interruption costs, metricized status, parasocial/AI capture, and humane friction design** (`J-PCL`..`J-DPR`). It hands off cleanly to **Volume 4**: **Report K** formalizes how individual, physiological, and socio-technical feedback loops cross nonlinear tipping points into systemic failure and institutional trust collapse; **Report L** closes and unifies the entire canon with state–trait differentiation, diagnostic guardrails, and the runtime artifact routing architecture.
+Report J closes **Volume 3** by detailing **digital attention ecologies, platform control loops, interruption costs, metricized status, parasocial/AI capture, and humane friction design** (`J-PCL`..`J-DPR`). It hands off cleanly to **Volume 4**: **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)** formalizes how individual, physiological, and socio-technical feedback loops cross nonlinear tipping points into systemic failure and institutional trust collapse; **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)** closes and unifies the entire canon with state–trait differentiation, diagnostic guardrails, and the runtime artifact routing architecture.
 
 ---
 
@@ -199,7 +259,7 @@ Report J closes **Volume 3** by detailing **digital attention ecologies, platfor
 
 ## 12. What Report J Gives the Canon
 
-Report J completes **Volume 3** by placing the human nervous system inside contemporary machine-curated attention environments (`J-PCL`, `J-NIE`, `J-DGO`, `J-DPR`). Volume 4 now opens with **Report K**, formalizing how coupled biological, predictive, social, and socio-technical feedback loops tip across phase transitions into hysteresis, allostatic collapse, and institutional trust decay—and how biological degeneracy and epistemic regeneration restore resilience.
+Report J completes **Volume 3** by placing the human nervous system inside contemporary machine-curated attention environments (`J-PCL`, `J-NIE`, `J-DGO`, `J-DPR`). Volume 4 now opens with **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**, formalizing how coupled biological, predictive, social, and socio-technical feedback loops tip across phase transitions into hysteresis, allostatic collapse, and institutional trust decay—and how biological degeneracy and epistemic regeneration restore resilience.
 
 ---
 

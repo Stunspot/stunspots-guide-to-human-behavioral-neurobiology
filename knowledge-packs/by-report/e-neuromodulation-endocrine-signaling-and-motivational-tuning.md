@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+description: "The chemical tuning-board: dopamine, norepinephrine, serotonin, acetylcholine, oxytocin, opioids, endocrine hormones, metabolic signals, and cytokines as control parameters rather than simplistic \"mood chemicals.\"."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - neuromodulation
+  - endocrine
+  - signaling
+  - motivational
+  - e-sct
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (26 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-SCT"
+x-cd-volume: "Volume 2. E-G — Major Operating Domains I"
+---
 # E. Neuromodulation, Endocrine Signaling, and Motivational Tuning
 
 ## 1. Abstract
@@ -16,11 +61,11 @@ For an AI assistant interpreting human motivation, apathy, craving, patience, vi
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report E inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`) and Report B's evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly modulates Report C's predictive/allostatic engine (`C-PCL`) and resolves the five bioenergetic boundary questions handed off by Report D (`D-NEL`): (1) noradrenergic mobilization of astrocytic glycogen; (2) tonic dopaminergic reward-rate pricing against prefrontal control cost; (3) chronic glucocorticoid shifts into mitochondrial allostatic load; (4) neuropeptide/opioid valuation of social baseline scaffolding; and (5) peripheral metabolic and cytokine retuning of effort valuation.
+Report E inherits [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`) and [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly modulates [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive/allostatic engine (`C-PCL`) and resolves the five bioenergetic boundary questions handed off by [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) (`D-NEL`): (1) noradrenergic mobilization of astrocytic glycogen; (2) tonic dopaminergic reward-rate pricing against prefrontal control cost; (3) chronic glucocorticoid shifts into mitochondrial allostatic load; (4) neuropeptide/opioid valuation of social baseline scaffolding; and (5) peripheral metabolic and cytokine retuning of effort valuation.
 
 **Foundational Thesis:** Neuromodulators, neuropeptides, endocrine hormones, and immune cytokines do not directly manufacture discrete emotions or character traits; they operate as an integrated **chemical mixing board** whose pathway- and timescale-specific parameters tune policy precision, vigor, learning rates, effort discounting, temporal horizons, social salience, and recovery priorities inside the organism's active inference and metabolic architecture.
 
-**Scope Boundary:** Report E covers chemical signaling parameters and motivational tuning (`Somatic/Ecological Signal → Receptor/Pathway Routing → Computational Parameter Shift → Policy Bias → Long-Term Allostatic Consequence`). Coupled whole-organism state-locks, circadian/sleep architecture, and autonomic dynamics follow in **Report F**; affordance landscapes and foraging ecology follow in **Report G**.
+**Scope Boundary:** Report E covers chemical signaling parameters and motivational tuning (`Somatic/Ecological Signal → Receptor/Pathway Routing → Computational Parameter Shift → Policy Bias → Long-Term Allostatic Consequence`). Coupled whole-organism state-locks, circadian/sleep architecture, and autonomic dynamics follow in **[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)**; affordance landscapes and foraging ecology follow in **[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**.
 
 ---
 
@@ -70,7 +115,7 @@ Originating in the brainstem **dorsal and median raphe nuclei (DRN/MRN)**, serot
 ### Endogenous Opioids and Endocannabinoids: Hedonic Liking, Relief, and Extinction
 
 - **Opioid System:** Separates **liking** from dopaminergic wanting via localized **mu-opioid receptor (MOR)** hedonic hotspots (rostrodorsal nucleus accumbens shell, caudal ventral pallidum, parabrachial nucleus; Berridge & Kringelbach, 2015), where enkephalins and β-endorphins amplify consummatory pleasure and pain relief. Conversely, **kappa-opioid receptors (KOR)** activated by stress-induced dynorphins suppress accumbal dopamine and induce dysphoria—acting as an aversive circuit breaker halting unsustainably costly policies. **Delta-opioid receptors (DOR)** modulate baseline anxiety and affective buffering.
-- **Endocannabinoid System (ECS):** Retrograde lipid messengers—**anandamide (AEA)** and **2-arachidonoylglycerol (2-AG)**—act on presynaptic **CB1 receptors** to dampen excess glutamate/GABA release, terminate HPA-axis stress responses, and gate **fear extinction learning** in the basolateral amygdala (Hill et al., 2010), enabling the nervous system to register returned safety (deepened in Report F).
+- **Endocannabinoid System (ECS):** Retrograde lipid messengers—**anandamide (AEA)** and **2-arachidonoylglycerol (2-AG)**—act on presynaptic **CB1 receptors** to dampen excess glutamate/GABA release, terminate HPA-axis stress responses, and gate **fear extinction learning** in the basolateral amygdala (Hill et al., 2010), enabling the nervous system to register returned safety (deepened in [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)).
 
 ### Oxytocin and Vasopressin: Context-Sensitive Social Salience
 
@@ -226,7 +271,7 @@ Synthesized in hypothalamic paraventricular (PVN) and supraoptic (SON) nuclei, *
 
 ## 8. Boundary Discipline: What Report E Owns vs. Later Reports
 
-Report E owns the **chemical tuning-board architecture**: signal classes, receptor/pathway specificity, tonic–phasic–chronic timescales, motivational state typologies, endocrine–brain loops, and pop-neuro myth guardrails (`E-SCT`..`E-PMM`). It hands off directly to **Report F** to assemble these chemical parameters into whole-organism coupled state-dynamics across stress, sleep architecture, circadian gating, immunity, and autonomic flexibility vs. state-lock.
+Report E owns the **chemical tuning-board architecture**: signal classes, receptor/pathway specificity, tonic–phasic–chronic timescales, motivational state typologies, endocrine–brain loops, and pop-neuro myth guardrails (`E-SCT`..`E-PMM`). It hands off directly to **[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)** to assemble these chemical parameters into whole-organism coupled state-dynamics across stress, sleep architecture, circadian gating, immunity, and autonomic flexibility vs. state-lock.
 
 ---
 
@@ -252,7 +297,7 @@ Report E owns the **chemical tuning-board architecture**: signal classes, recept
 
 ## 11. What Report E Gives the Canon
 
-Report E installs the **chemical tuning-board** (`E-SCT`, `E-RCM`, `E-MTM`, `E-CIW`, `E-PMM`) connecting Report C's predictive engine and Report D's metabolic ledger to real receptor- and hormone-level control parameters. It hands off directly to **Report F**, which tracks how stress, sleep, circadian timing, immunity, and autonomic balance couple into whole-organism operating states and recovery windows.
+Report E installs the **chemical tuning-board** (`E-SCT`, `E-RCM`, `E-MTM`, `E-CIW`, `E-PMM`) connecting [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive engine and [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic ledger to real receptor- and hormone-level control parameters. It hands off directly to **[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)**, which tracks how stress, sleep, circadian timing, immunity, and autonomic balance couple into whole-organism operating states and recovery windows.
 
 ---
 

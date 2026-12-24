@@ -1,11 +1,11 @@
 # Status
 
-*Stunspot's Guide to Human Behavioral Neurobiology* is at **v1.1**: a reconciled, citation-audited, and operationally unified public release of the Cognitive Ecology of Adaptive Regulation canon as a model-facing Markdown knowledge corpus.
+*Stunspot's Guide to Human Behavioral Neurobiology* is at **v1.2**: a reconciled, citation-audited, and operationally unified public release of the Cognitive Ecology of Adaptive Regulation canon as a model-facing Markdown knowledge corpus.
 
 ## Release Facts
 
-- Version: 1.1
-- Release date: 2026-12-22 (initial v1.0 release: 2026-06-28)
+- Version: 1.2
+- Release date: 2026-12-24 (v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-28)
 - Source reports: 12
 - Compiled packs: 4
 - Omnibus files: 1

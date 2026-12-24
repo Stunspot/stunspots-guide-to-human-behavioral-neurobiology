@@ -1,3 +1,66 @@
+---
+type: Playbook
+title: "K. Feedback Loops, Phase Transitions, and Systemic Failure Modes"
+description: "The nonlinear breakdown layer: attractors, feedback loops, tipping points, phase transitions, lock-in, collapse dynamics, and repair/recovery logic."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - feedback
+  - loops
+  - phase
+  - transitions
+  - k-csd
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: canon-g-alm
+    resource: "/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md"
+    title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+  - id: canon-h-sbm
+    resource: "/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md"
+    title: "H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging"
+  - id: canon-i-cpm
+    resource: "/i-culture-narrative-ideology-and-collective-prediction-systems.md"
+    title: "I. Culture, Narrative, Ideology, and Collective Prediction Systems"
+  - id: canon-j-pcl
+    resource: "/j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md"
+    title: "J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-CSD"
+x-cd-volume: "Volume 4. K-L — Constraint, Breakdown, and Diagnostic Layers"
+---
 # K. Feedback Loops, Phase Transitions, and Systemic Failure Modes
 
 ## 1. Abstract
@@ -16,11 +79,11 @@ For an AI assistant, understanding nonlinear dynamics prevents two opposite blun
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report K builds directly upon Reports A–J: Report A's multi-scale ontology (`A-MBM`, `A-CLG`), Report B's falsifiability and proxy guardrails (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive control loops (`C-PCL`, `C-PWM`, `C-ABM`), Report D's metabolic constraint cascade (`D-NEL`), Report E's chronic receptor/mitochondrial remodeling (`E-SCT`, `E-CIW`), Report F's maladaptive stress–sleep–immune loop (`F-SSL`, `F-SLF`), Report G's recursive avoidance/debt/habit loops (`G-AVT`), Report H's social defeat cascades (`H-SET`), Report I's ideological attractors and anomie (`I-IAT`, `I-ANM`), and Report J's algorithmic capture loops (`J-PCL`, `J-DGO`).
+Report K builds directly upon Reports A–J: [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s falsifiability and proxy guardrails (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive control loops (`C-PCL`, `C-PWM`, `C-ABM`), [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic constraint cascade (`D-NEL`), [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)'s chronic receptor/mitochondrial remodeling (`E-SCT`, `E-CIW`), [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)'s maladaptive stress–sleep–immune loop (`F-SSL`, `F-SLF`), [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)'s recursive avoidance/debt/habit loops (`G-AVT`), [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)'s social defeat cascades (`H-SET`), [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)'s ideological attractors and anomie (`I-IAT`, `I-ANM`), and [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)'s algorithmic capture loops (`J-PCL`, `J-DGO`).
 
 **Foundational Thesis:** Complex biological, psychological, and socio-technical systems fail nonlinearly when stabilizing negative feedback loops weaken and reinforcing positive feedback loops dominate—driving precision collapse, critical slowing down, fold bifurcations, hysteresis, allostatic overload, and institutional trust cascades. Durable resilience depends not on brittle perfection, but on **biological and institutional degeneracy** plus structural feedback redesign.
 
-**Scope Boundary:** Report K owns nonlinear failure dynamics, tipping points, allostatic overload typologies, degeneracy, and socio-technical cascades. Individualized state–trait differentiation, diagnostic guardrails, clinical escalation boundaries, and full runtime canon unification close Volume 4 in **Report L**.
+**Scope Boundary:** Report K owns nonlinear failure dynamics, tipping points, allostatic overload typologies, degeneracy, and socio-technical cascades. Individualized state–trait differentiation, diagnostic guardrails, clinical escalation boundaries, and full runtime canon unification close Volume 4 in **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**.
 
 ---
 
@@ -31,7 +94,7 @@ Adaptive predictive hierarchies maintain stability by dynamically balancing top-
 Electrophysiological studies of perceptual decision-making (e.g., centroparietal positivity dynamics under low sensory precision) show that expectations can bias late-stage evidence accumulation even when early sensory encoding remains intact. When precision tuning becomes durably uncoupled from environmental statistics, computational psychiatry models distinct breakdown axes (Adams et al., 2013; Sterzer et al., 2018):
 
 - **Acute Psychosis / Aberrant Salience:** Reduced precision on lower-level sensory priors (or excessive gain on noisy prediction errors) makes random fluctuations feel intensely meaningful, forcing premature high-level belief updating; secondary **compensatory hyper-precision** on higher-level beliefs or perceptual priors can then stabilize fixed delusions or hallucinations resistant to counter-evidence.
-- **Trauma & Depressive Attractors:** Under sustained hostile or uncontrollable environments, hyper-precise threat priors or collapsed policy-efficacy priors represent calibrated survival settlements that resist updating even after conditions improve (Report C, `C-ABM`).
+- **Trauma & Depressive Attractors:** Under sustained hostile or uncontrollable environments, hyper-precise threat priors or collapsed policy-efficacy priors represent calibrated survival settlements that resist updating even after conditions improve ([Report C](./c-predictive-processing-active-inference-and-allostatic-control.md), `C-ABM`).
 
 **Falsifiability Guardrail (`B-CWG`):** Critics rightly warn that unconstrained Bayesian models contain enough free parameters (priors, likelihoods, precision weights) to post-hoc fit nearly any dataset (Bowers & Davis, 2012), and organisms actively generate error-creating motivational drives (hunger, exploration) rather than passively minimizing raw sensory surprise. Treat predictive breakdown accounts as **formal modeling tools** requiring concrete, falsifiable predictions.
 
@@ -71,7 +134,7 @@ Once the system crosses `μ_c` into an alternative stable state, reversing the c
 
 ## 6. Allostatic Overload and Compensatory Effector Failure (`K-AOL`)
 
-Building on McEwen (1998) and Report F, physiological breakdown unfolds across **four canonical allostatic load patterns** and **four cumulative stages** (Stage 1: acute mobilization + full recovery → Stage 2: shortened recovery + subclinical drift in BP/sleep → Stage 3: impaired regulation, chronic inflammation, dysglycemia, autonomic rigidity → Stage 4: tertiary clinical pathology including cardiovascular disease, metabolic syndrome/type 2 diabetes, accelerated immunosenescence, and structural hippocampal/prefrontal remodeling).
+Building on McEwen (1998) and [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md), physiological breakdown unfolds across **four canonical allostatic load patterns** and **four cumulative stages** (Stage 1: acute mobilization + full recovery → Stage 2: shortened recovery + subclinical drift in BP/sleep → Stage 3: impaired regulation, chronic inflammation, dysglycemia, autonomic rigidity → Stage 4: tertiary clinical pathology including cardiovascular disease, metabolic syndrome/type 2 diabetes, accelerated immunosenescence, and structural hippocampal/prefrontal remodeling).
 
 ### Artifact `K-AOL`: Four Canonical Allostatic Overload Typologies
 
@@ -189,7 +252,7 @@ Reversing trust collapse across a hysteresis gap requires coordinated reinforcin
 
 ## 11. Boundary Discipline: What Report K Owns vs. Report L
 
-Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis, allostatic overload typologies, biological degeneracy, and socio-technical trust cascades** (`K-CSD`..`K-STC`). It hands off directly to **Report L**, which closes Volume 4 and unifies the entire 12-report canon—translating every biological, ecological, social, cultural, digital, and dynamical insight from Reports A–K into **state–trait differentiation, differential mapping, diagnostic guardrails, and the runtime artifact routing architecture**.
+Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis, allostatic overload typologies, biological degeneracy, and socio-technical trust cascades** (`K-CSD`..`K-STC`). It hands off directly to **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**, which closes Volume 4 and unifies the entire 12-report canon—translating every biological, ecological, social, cultural, digital, and dynamical insight from Reports A–K into **state–trait differentiation, differential mapping, diagnostic guardrails, and the runtime artifact routing architecture**.
 
 ---
 
@@ -215,7 +278,7 @@ Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis
 
 ## 14. What Report K Gives the Canon
 
-Report K gives the canon its **nonlinear failure and resilience engine** (`K-CSD`, `K-AOL`, `K-DGR`, `K-STC`), explaining why chronic strain tips suddenly, why recovery lags behind stressor removal, why structural degeneracy buffers shocks, and how institutional trust collapses or regenerates. It hands straight into **Report L**, which closes Volume 4 and binds Reports A through L into one actionable diagnostic and runtime governance architecture.
+Report K gives the canon its **nonlinear failure and resilience engine** (`K-CSD`, `K-AOL`, `K-DGR`, `K-STC`), explaining why chronic strain tips suddenly, why recovery lags behind stressor removal, why structural degeneracy buffers shocks, and how institutional trust collapses or regenerates. It hands straight into **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**, which closes Volume 4 and binds Reports A through L into one actionable diagnostic and runtime governance architecture.
 
 ---
 

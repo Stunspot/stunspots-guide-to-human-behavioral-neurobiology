@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+description: "The canon's field ontology: cognition as a scale-free regulatory ecology distributed across biological, organismic, social, and cultural levels. Establishes level-of-analysis discipline and causal-boundary hygiene."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - field
+  - ontology
+  - levels
+  - analysis
+  - a-mbm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (21 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-MBM"
+x-cd-volume: "Volume 1. A-D — Foundations of Adaptive Regulation"
+---
 # A. Field Ontology, Levels of Analysis, and Causal Boundaries
 
 ## 1. Abstract
@@ -26,7 +59,7 @@ No single level of analysis—gene, receptor, circuit, hormone, trait, or social
 
 Living organisms persist against thermodynamic decay by actively regulating internal physiological states across changing environments. Rather than passively awaiting stimuli and issuing reflexive outputs, complex nervous systems operate as **recursive prediction-and-control loops** that anticipate upcoming demands and coordinate perception with action.
 
-Two complementary formalisms anchor this interpretive spine (whose exact epistemic boundaries—formal model vs. literal mechanism—are calibrated in Report B):
+Two complementary formalisms anchor this interpretive spine (whose exact epistemic boundaries—formal model vs. literal mechanism—are calibrated in [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)):
 
 - **Variational Free Energy & Active Inference (Friston, Parr, Pezzulo):** Models self-organizing adaptive agents as maintaining phenotypic coherence by minimizing variational free energy (`F = E_q[ln q(s) - ln p(o, s)]`), an information-theoretic upper bound on sensory surprise under an internal generative model. Agents reduce prediction error through two coupled routes: *perceptual inference* (updating internal beliefs to fit sensory data) and *active inference* (acting on the world or adjusting bodily effectors so incoming sensory streams match viable expectations). Action and perception are thus coupled loops rather than isolated stages.
 - **Hierarchical Predictive Coding & Signal Compression (Rao & Ballard; Clark):** Models sensory cortices as suppressing predictable features of incoming signals via top-down feedback so that ascending pathways preferentially transmit unexplained discrepancies (**prediction errors**). This compression conserves signaling bandwidth and metabolic energy across hierarchical cortical levels.
@@ -39,7 +72,7 @@ Across evolutionary and developmental scales, regulatory control runs from simpl
 
 To locate causal boundaries cleanly without confusing physical skin with the functional boundary of cognition, the canon uses the formal construct of the **Markov blanket** (originally introduced by Judea Pearl in graphical probability models and extended to biological self-organization by Karl Friston). A Markov blanket partitions a modeled system into **internal states (`μ`)** and **external states (`η`)**, separated by **sensory states (`s`)** and **active states (`a`)**. Internal states influence external states only through active states, and external states influence internal states only through sensory states.
 
-Used with strict epistemic discipline (Report B), Markov blankets serve as an **analytical modeling tool** for identifying interfaces across scales: at the cellular level they correspond closely to physical plasma membranes; at organismic and socio-technical levels they represent researcher-defined modeling partitions rather than literal physical walls. When individual agents couple repeatedly through shared artifacts, language, and institutions, distributed cognition emerges across those interfaces without invoking any disembodied "group mind."
+Used with strict epistemic discipline ([Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)), Markov blankets serve as an **analytical modeling tool** for identifying interfaces across scales: at the cellular level they correspond closely to physical plasma membranes; at organismic and socio-technical levels they represent researcher-defined modeling partitions rather than literal physical walls. When individual agents couple repeatedly through shared artifacts, language, and institutions, distributed cognition emerges across those interfaces without invoking any disembodied "group mind."
 
 ### Artifact `A-MBM`: Multiscale Level-of-Analysis & Interface Matrix
 
@@ -148,7 +181,7 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 | **Single-Level Reductionism** | Explaining multi-scale behavior solely via one neurotransmitter, gene, or brain region | "Procrastination is just low dopamine in the prefrontal cortex." | Map micro, meso, and macro layers via `A-MBM`; specify mediating interfaces before attributing causality. |
 | **Causal Teleportation** | Jumping from macro culture/tech directly to cellular biology without intermediate pathways | "Social media directly rewires teenage synapses into depression." | Trace exact interface routing: platform affordance → attention/sleep/social-comparison shifts → allostatic & neural adaptation. |
 | **Pop-Neuro Anatomy Mythology** | Deploying triune-brain or left/right-brain tropes as literal neuroscience | "Stress triggers your primitive reptilian brain to override your logical left hemisphere." | Replace with verified circuit physiology (e.g., catecholaminergic PFC impairment and subcortical threat mobilization). |
-| **Model-as-Anatomy Reification** | Treating Markov blankets or Free Energy equations as physical brain organs | "Your phone literally creates a physical Markov blanket inside your cortex." | Label formal tools explicitly as mathematical/conceptual models unless verified at a concrete physical boundary (Report B). |
+| **Model-as-Anatomy Reification** | Treating Markov blankets or Free Energy equations as physical brain organs | "Your phone literally creates a physical Markov blanket inside your cortex." | Label formal tools explicitly as mathematical/conceptual models unless verified at a concrete physical boundary ([Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)). |
 | **Moralizing State Constraints** | Reading energy-conserving or threat-calibrated policies as character defects | "Isolated people lack discipline because they eat too much sugar." | Run the Metabolic Ledger check: account for social baseline loss, sleep debt, and resource constraints before judging willpower. |
 
 ---
@@ -171,18 +204,18 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Evidence hierarchy, proxy limits & formal-model boundaries | Ontological separation of scales | **Report B** (Operational Epistemology, Evidence Tiers, and Causal Humility) |
-| Predictive processing, Expected Free Energy & precision weighting | High-level regulatory spine | **Report C** (Predictive Processing, Active Inference, and Allostatic Control) |
-| ATP budgets, astrocytes, mitochondria & fatigue signaling | Brain's ~20% metabolic constraint | **Report D** (Neuroenergetics, Metabolic Constraint, and the Cost of Cognition) |
-| Specific neuromodulators, hormones & immune cytokines | General biomediator role | **Report E** (Neuromodulation) & **Report F** (Stress, Sleep, Immunity & Autonomic State) |
+| Evidence hierarchy, proxy limits & formal-model boundaries | Ontological separation of scales | **[Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)** (Operational Epistemology, Evidence Tiers, and Causal Humility) |
+| Predictive processing, Expected Free Energy & precision weighting | High-level regulatory spine | **[Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)** (Predictive Processing, Active Inference, and Allostatic Control) |
+| ATP budgets, astrocytes, mitochondria & fatigue signaling | Brain's ~20% metabolic constraint | **[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)** (Neuroenergetics, Metabolic Constraint, and the Cost of Cognition) |
+| Specific neuromodulators, hormones & immune cytokines | General biomediator role | **[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)** (Neuromodulation) & **[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)** (Stress, Sleep, Immunity & Autonomic State) |
 | Affordances, coalitions, culture & digital interfaces | Niche construction preview | **Reports G–J** (Behavioral Ecology, Social, Culture, Digital Ecologies) |
-| Nonlinear tipping points, state–trait guardrails & runtime routing | Multiscale pathology contrast | **Report K** (Feedback Loops) & **Report L** (Diagnostic Guardrails & Canon Unification) |
+| Nonlinear tipping points, state–trait guardrails & runtime routing | Multiscale pathology contrast | **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)** (Feedback Loops) & **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)** (Diagnostic Guardrails & Canon Unification) |
 
 ---
 
 ## 12. Source Conflict and Debate Map
 
-- **FEP / Active Inference Realism vs. Instrumentalism:** Some theorists treat the Free Energy Principle and Markov blankets as literal physical descriptions of living systems across all scales; critics (Bruineberg et al., 2022) show that macro-scale blankets depend heavily on researcher modeling choices. **Canon Position:** Adopt active inference as a productive formal organizing model while reserving literal mechanism claims for empirically verified neurobiological pathways (audited rigorously in Report B).
+- **FEP / Active Inference Realism vs. Instrumentalism:** Some theorists treat the Free Energy Principle and Markov blankets as literal physical descriptions of living systems across all scales; critics (Bruineberg et al., 2022) show that macro-scale blankets depend heavily on researcher modeling choices. **Canon Position:** Adopt active inference as a productive formal organizing model while reserving literal mechanism claims for empirically verified neurobiological pathways (audited rigorously in [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)).
 - **Evolutionary Localization vs. Network Constructionism:** Classical evolutionary psychology emphasizes domain-specific modular adaptations, whereas constructionist and neuroecological frameworks (Barrett, 2017; Pessoa, 2022) emphasize degenerate, dynamically reconfigured brain-wide networks shaped by culture and development. **Canon Position:** Preserve evolutionary conservation of survival and metabolic circuitry while rejecting naive one-region-one-emotion localization and triune-brain layering.
 
 ---
@@ -202,7 +235,7 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 
 ## 14. What Report A Gives the Canon
 
-Report A establishes the **ontological constitution** of the entire 12-report canon. Through `A-MBM` and `A-CLG`, it fixes the levels of analysis, rules out causal teleportation and pop-neuroscience anatomy myths, and hands off a clean multi-scale map to **Report B**, which builds the canon's operational epistemology, evidence tiers, and claim-warrant grammar.
+Report A establishes the **ontological constitution** of the entire 12-report canon. Through `A-MBM` and `A-CLG`, it fixes the levels of analysis, rules out causal teleportation and pop-neuroscience anatomy myths, and hands off a clean multi-scale map to **[Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)**, which builds the canon's operational epistemology, evidence tiers, and claim-warrant grammar.
 
 ---
 

@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+description: "The action ecology: behavior as policy selection under scarcity, affordance structure, cost gradients, risk, uncertainty, and environmental constraint."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - behavioral
+  - ecology
+  - affordance
+  - landscapes
+  - g-alm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (19 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-ALM"
+x-cd-volume: "Volume 2. E-G — Major Operating Domains I"
+---
 # G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint
 
 ## 1. Abstract
@@ -16,7 +67,7 @@ For an AI assistant, this lens turns baffling behavioral patterns—procrastinat
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report G inherits Report A's embodied ontology (`A-MBM`, `A-CLG`), Report B's epistemic discipline (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive/allostatic control loop (`C-PCL`, `C-IPM`), Report D's metabolic ledger (`D-NEL`, `D-CCS`, `D-FAT`), Report E's chemical tuning-board (`E-MTM`), and Report F's whole-organism state-dynamics (`F-SDM`, `F-SSL`). It translates internal operating state into situated behavior along one core chain:
+Report G inherits [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s embodied ontology (`A-MBM`, `A-CLG`), [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s epistemic discipline (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive/allostatic control loop (`C-PCL`, `C-IPM`), [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic ledger (`D-NEL`, `D-CCS`, `D-FAT`), [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)'s chemical tuning-board (`E-MTM`), and [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)'s whole-organism state-dynamics (`F-SDM`, `F-SSL`). It translates internal operating state into situated behavior along one core chain:
 
 ```text
 Somatic State × Environment Geometry ─► Perceived Affordances ─► Constraint Pricing ─► Policy Selection ─► Feedback ─► Niche / Habit Update
@@ -24,7 +75,7 @@ Somatic State × Environment Geometry ─► Perceived Affordances ─► Constr
 
 **Foundational Thesis:** Decision-making under constraint is not abstract utility maximization; it is **state-dependent affordance navigation**. Organisms select policies by estimating what appears available, affordable, safe, timely, socially permissible, metabolically sustainable, and likely to reduce uncertainty or secure value inside their local niche. **State shapes affordance; affordance shapes policy; policy reshapes niche.**
 
-**Scope Boundary:** Report G owns general behavioral ecology, affordance landscapes, foraging, avoidance, habits, scarcity, and social pricing. Dedicated treatment of coalition dynamics, status, and shame follows in **Report H**; cultural narratives and institutions in **Report I**; engineered digital attention ecologies in **Report J**; nonlinear cascades in **Report K**; and diagnostic guardrails plus runtime unification in **Report L**.
+**Scope Boundary:** Report G owns general behavioral ecology, affordance landscapes, foraging, avoidance, habits, scarcity, and social pricing. Dedicated treatment of coalition dynamics, status, and shame follows in **[Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)**; cultural narratives and institutions in **[Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)**; engineered digital attention ecologies in **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**; nonlinear cascades in **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**; and diagnostic guardrails plus runtime unification in **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**.
 
 ---
 
@@ -50,7 +101,7 @@ Material, financial, temporal, sleep, or safety scarcity compresses planning hor
 
 ### Optimal & Information Foraging
 
-Under **Charnov's Marginal Value Theorem (MVT)** (Charnov, 1976), an optimal forager leaves a depleting patch when instantaneous intake falls below the global environment's average return rate (incorporating travel, search, handling, and safety costs). High travel/search costs trap organisms in depleted jobs, relationships, or neighborhoods; near-zero digital travel costs turn human **informavores** (Pirolli & Card, 1999) toward hyper-frequent patch switching guided by **information scent** (deepened in Report J).
+Under **Charnov's Marginal Value Theorem (MVT)** (Charnov, 1976), an optimal forager leaves a depleting patch when instantaneous intake falls below the global environment's average return rate (incorporating travel, search, handling, and safety costs). High travel/search costs trap organisms in depleted jobs, relationships, or neighborhoods; near-zero digital travel costs turn human **informavores** (Pirolli & Card, 1999) toward hyper-frequent patch switching guided by **information scent** (deepened in [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)).
 
 ### Habits as Control-Cost Reduction
 
@@ -80,16 +131,16 @@ An option can be physically unobstructed and financially free yet functionally i
 
 | Affordance Type | Action Made Possible | What Amplifies Salience | What Raises Cost | Primary Failure Mode | Deepened In |
 |---|---|---|---|---|---|
-| **Physical** | Locomotion, object manipulation | Spatial proximity, clear visibility | Biomechanical friction, injury, fatigue | Overexertion or unsafe exposure | Report F & Report L |
-| **Metabolic** | Nutrition, hydration, thermal balance | Deficit signals, scarcity | Search/handling time, cost | Hyper-palatable over-harvesting | Report D & Report E |
-| **Social** | Alliance, care, co-regulation | Warm prosody, trusted proximity | Reputational/shame tax, relational labor | Compliance traps or isolation | Report H |
-| **Institutional** | Legal recourse, credentials, services | Legible rules, formal channels | Bureaucratic friction, eligibility barriers | Administrative paralysis, alienation | Report I & Report L |
-| **Technological** | Extended reach, cognitive offloading | Clear UI cues, accessibility | Learning curve, financial access | Deskilling, algorithmic dependency | Report J |
-| **Cultural / Narrative** | Role participation, shared scripts | Familiar symbols, group identity | Divergence friction, identity mismatch | Rigid unreflective script compliance | Report I |
-| **Temporal** | Sequencing, window-bound execution | Deadlines, schedule legibility | Opportunity cost of competing timelines | Mistiming, deadline paralysis | Report K |
-| **Deontic** | Binding commitments, rule-governed acts | Normative/obligatory markers | Autonomy limits, sanction risk | Over-binding to exploitative rules | Report H & Report I |
-| **Predatory** | Instant relief/novelty capture | Engineered hyper-salience, zero friction | Long-term agency/recovery erosion | Compulsive platform/debt capture | Report J & Report K |
-| **Recovery** | Parasympathetic downshift, sleep, play | Safety, quiet, dark, protected time | Social/economic penalty for pausing | Blocked recovery & chronic state-lock | Report F |
+| **Physical** | Locomotion, object manipulation | Spatial proximity, clear visibility | Biomechanical friction, injury, fatigue | Overexertion or unsafe exposure | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) & [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Metabolic** | Nutrition, hydration, thermal balance | Deficit signals, scarcity | Search/handling time, cost | Hyper-palatable over-harvesting | [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md) & [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) |
+| **Social** | Alliance, care, co-regulation | Warm prosody, trusted proximity | Reputational/shame tax, relational labor | Compliance traps or isolation | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) |
+| **Institutional** | Legal recourse, credentials, services | Legible rules, formal channels | Bureaucratic friction, eligibility barriers | Administrative paralysis, alienation | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) & [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Technological** | Extended reach, cognitive offloading | Clear UI cues, accessibility | Learning curve, financial access | Deskilling, algorithmic dependency | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) |
+| **Cultural / Narrative** | Role participation, shared scripts | Familiar symbols, group identity | Divergence friction, identity mismatch | Rigid unreflective script compliance | [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) |
+| **Temporal** | Sequencing, window-bound execution | Deadlines, schedule legibility | Opportunity cost of competing timelines | Mistiming, deadline paralysis | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Deontic** | Binding commitments, rule-governed acts | Normative/obligatory markers | Autonomy limits, sanction risk | Over-binding to exploitative rules | [Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md) & [Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md) |
+| **Predatory** | Instant relief/novelty capture | Engineered hyper-salience, zero friction | Long-term agency/recovery erosion | Compulsive platform/debt capture | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) & [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Recovery** | Parasympathetic downshift, sleep, play | Safety, quiet, dark, protected time | Social/economic penalty for pausing | Blocked recovery & chronic state-lock | [Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md) |
 
 #### Constraint-to-Policy Map & Repertoire Width
 
@@ -213,7 +264,7 @@ Never convert observable behavioral proxies—**task completion, procrastination
 
 ## 9. Boundary Discipline: What Report G Owns vs. Later Reports
 
-Report G closes **Volume 2** by establishing the **action-selection ecology** (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). It hands off cleanly to **Volume 3**: **Report H** deepens social baseline mechanics, dominance/prestige hierarchies, shame psychoneuroimmunology, and norm enforcement; **Report I** scales collective prediction into culture, narrative, ideology, and institutions; **Report J** dissects engineered digital attention ecologies; and **Reports K–L** formalize nonlinear collapse dynamics, diagnostic guardrails, and full canon unification.
+Report G closes **Volume 2** by establishing the **action-selection ecology** (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). It hands off cleanly to **Volume 3**: **[Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)** deepens social baseline mechanics, dominance/prestige hierarchies, shame psychoneuroimmunology, and norm enforcement; **[Report I](./i-culture-narrative-ideology-and-collective-prediction-systems.md)** scales collective prediction into culture, narrative, ideology, and institutions; **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)** dissects engineered digital attention ecologies; and **Reports K–L** formalize nonlinear collapse dynamics, diagnostic guardrails, and full canon unification.
 
 ---
 
@@ -239,7 +290,7 @@ Report G closes **Volume 2** by establishing the **action-selection ecology** (`
 
 ## 12. What Report G Gives the Canon
 
-Report G completes **Volume 2** by converting internal physiological states into situated behavioral ecology (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). Volume 3 now opens with **Report H**, scaling this action-selection ecology into the human social operating system: coalitions, dominance vs. prestige, social-evaluative threat, shame, belonging, and norm enforcement.
+Report G completes **Volume 2** by converting internal physiological states into situated behavioral ecology (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). Volume 3 now opens with **[Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)**, scaling this action-selection ecology into the human social operating system: coalitions, dominance vs. prestige, social-evaluative threat, shame, belonging, and norm enforcement.
 
 ---
 

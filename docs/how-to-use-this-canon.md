@@ -11,16 +11,16 @@ description: Reliable loading loop, model instructions, safe behavioral interpre
 
 ## The Default Move
 
-For most AI/RAG systems, start with the **compiled packs** (`4 files, 419 KB total`) in `knowledge-packs/compiled-packs/`.
+For most AI/RAG systems, start with the **compiled packs** (`4 files, 438 KB total`) in `knowledge-packs/compiled-packs/`.
 
 They preserve the four-volume architecture while keeping file count low:
 
-1. **Vol. 1 (A–D)** — foundations of adaptive regulation (`156 KB`)
-2. **Vol. 2 (E–G)** — major operating domains I (`106 KB`)
-3. **Vol. 3 (H–J)** — major operating domains II (`83 KB`)
-4. **Vol. 4 (K–L)** — constraint, breakdown, and diagnostic layers (`74 KB`)
+1. **Vol. 1 (A–D)** — foundations of adaptive regulation (`161 KB`)
+2. **Vol. 2 (E–G)** — major operating domains I (`110 KB`)
+3. **Vol. 3 (H–J)** — major operating domains II (`87 KB`)
+4. **Vol. 4 (K–L)** — constraint, breakdown, and diagnostic layers (`79 KB`)
 
-Use the source reports (`12 files, 417 KB total`, `26 KB–47 KB` each) when you need tighter citation control, selective upload, or isolated report-level editing. Use the omnibus (`1 file, 419 KB`) only when your system handles large single-file knowledge sources well. Non-Git users can also [download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) directly.
+Use the source reports (`12 files, 460 KB total`, `29 KB–54 KB` each) when you need tighter citation control, selective upload, or isolated report-level editing. Use the omnibus (`1 file, 438 KB`) only when your system handles large single-file knowledge sources well. Non-Git users can also [download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) directly.
 
 ---
 
@@ -28,9 +28,9 @@ Use the source reports (`12 files, 417 KB total`, `26 KB–47 KB` each) when you
 
 | Format | Files | Size | Path | Best For | Avoid When |
 |---|---:|---|---|---|---|
-| **Source reports** *(Canonical authority)* | 12 | **417 KB** (`26 KB–47 KB` each) | `knowledge-packs/by-report/` | Precise retrieval, selective upload, source-level citation, editing, report-by-report inspection. | Your tool has a low file-count limit or you want broad coverage quickly. |
-| **Compiled packs** *(Recommended default)* | 4 | **419 KB** (`74 KB–156 KB` each) | `knowledge-packs/compiled-packs/` | Recommended default for most AI/RAG systems; balanced coverage with lower file count. | Your system performs best with very small atomic files or requires per-report citation boundaries. |
-| **Omnibus** | 1 | **419 KB** | `knowledge-packs/omnibus/` | One-file import, local archive, whole-corpus search, strong long-context models. | Your tool struggles with larger files or duplicates retrieval from overlapping packs. |
+| **Source reports** *(Canonical authority)* | 12 | **460 KB** (`29 KB–54 KB` each) | `knowledge-packs/by-report/` | Precise retrieval, selective upload, source-level citation, editing, report-by-report inspection. | Your tool has a low file-count limit or you want broad coverage quickly. |
+| **Compiled packs** *(Recommended default)* | 4 | **438 KB** (`79 KB–161 KB` each) | `knowledge-packs/compiled-packs/` | Recommended default for most AI/RAG systems; balanced coverage with lower file count. | Your system performs best with very small atomic files or requires per-report citation boundaries. |
+| **Omnibus** | 1 | **438 KB** | `knowledge-packs/omnibus/` | One-file import, local archive, whole-corpus search, strong long-context models. | Your tool struggles with larger files or duplicates retrieval from overlapping packs. |
 
 The individual source reports in `knowledge-packs/by-report/` are canonical. If a compiled pack or omnibus ever disagrees with a source report, the source report wins. Do **not** upload the omnibus plus compiled packs into the same small RAG system unless you know how it handles duplicates. That usually creates retrieval echo and makes the model cite the same idea twice while looking very pleased with itself.
 
@@ -40,7 +40,7 @@ The individual source reports in `knowledge-packs/by-report/` are canonical. If 
 
 Follow this six-step loop to confirm that your workspace actually retrieves and applies the canon instead of reciting pop psychology:
 
-1. **Choose the smallest useful unit.** Start with 1–2 source reports (`26 KB–47 KB` each) for a narrow inquiry, or the 4 compiled packs (`419 KB` total) for general behavioral interpretation. Load only **one** format unless deduplication is configured.
+1. **Choose the smallest useful unit.** Start with 1–2 source reports (`29 KB–54 KB` each) for a narrow inquiry, or the 4 compiled packs (`438 KB` total) for general behavioral interpretation. Load only **one** format unless deduplication is configured.
 2. **Check platform limits and privacy.** Verify your platform's current file-size, file-count, context, retention, and privacy policies before uploading—especially never paste personally identifiable clinical, student, employee, or health records into consumer AI tools without appropriate authorization.
 3. **Upload and confirm clean ingestion.** Confirm the platform accepted every file completely without silent truncation or parsing errors.
 4. **Frame the task with a starter instruction.** Instruct the model to keep Tier 1 invariants (`A-MBM`, `A-CLG`, `B-CWG`, `E-PMM`, `L-STD`, `L-CEC`, `L-UCR`) active backstage, route selectively to 1–3 Tier 2 lenses via Report L (`L-UCR`), and enforce Tier 3 clinical and crisis boundaries.
@@ -88,8 +88,8 @@ Recommended retrieval metadata:
 
 ```yaml
 canon: "Stunspot's Guide to Human Behavioral Neurobiology"
-version: "1.1"
-release_date: "2026-12-22"
+version: "1.2"
+release_date: "2026-12-24"
 source_type: "source_report | compiled_pack | omnibus"
 report_code: "A-L, if applicable"
 volume: "1-4, if applicable"
@@ -112,13 +112,13 @@ Recommended chunking behavior:
 
 Load either:
 
-- all **4 compiled packs** (`419 KB` total), or
-- the **1 omnibus file** (`419 KB`).
+- all **4 compiled packs** (`438 KB` total), or
+- the **1 omnibus file** (`438 KB`).
 
 Then ask the model to reason from the canon explicitly. For example:
 
 ```text
-Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing interpretive substrate. Keep Tier 1 invariants silent backstage, activate only the 1–3 relevant Tier 2 lenses via Report L's Selective Lens-Trigger Router (L-UCR), map energetic/social/cultural/platform constraints before trait attribution, apply state-trait guardrails (L-STD, L-CCM, L-CEC) before any stable-personality claim, and uphold hard clinical and crisis boundaries.
+Use Stunspot's Guide to Human Behavioral Neurobiology (v1.2) as your governing interpretive substrate. Keep Tier 1 invariants silent backstage, activate only the 1–3 relevant Tier 2 lenses via Report L's Selective Lens-Trigger Router (L-UCR), map energetic/social/cultural/platform constraints before trait attribution, apply state-trait guardrails (L-STD, L-CCM, L-CEC) before any stable-personality claim, and uphold hard clinical and crisis boundaries.
 ```
 
 ---
@@ -127,7 +127,7 @@ Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing i
 
 | Symptom | Likely Cause | Recovery Action |
 |---|---|---|
-| **Upload rejected, timed out, or silently truncated** | Single file exceeds platform upload or chunking limits. | Step down from **Omnibus (`419 KB`)** → **Compiled Packs (`74 KB–156 KB`)** → **Individual Source Reports (`26 KB–47 KB`)**, loading Report L plus only the 1–2 relevant domain reports. |
+| **Upload rejected, timed out, or silently truncated** | Single file exceeds platform upload or chunking limits. | Step down from **Omnibus (`438 KB`)** → **Compiled Packs (`79 KB–161 KB`)** → **Individual Source Reports (`29 KB–54 KB`)**, loading Report L plus only the 1–2 relevant domain reports. |
 | **Model ignores the canon and uses folk psychology or pop-neuro tropes** | Retrieval missed key guardrail sections or broad context diluted attention. | Narrow the uploaded set to 1–3 relevant reports and name the target Canon ID (e.g., `L-STD`, `L-CEC`, `E-PMM`, `F-PVA`) directly in your prompt. |
 | **Model cites duplicate passages or repeats frameworks** | Overlapping tiers (`by-report/`, `compiled-packs/`, `omnibus/`) were uploaded together without deduplication. | Remove redundant tiers and keep **one** format only. |
 | **Responses sound overly bureaucratic on simple factual questions** | Model announces Tier 1–3 artifact codes on routine lookups. | Point the model to Report L's **Interpretive Calibration Test (`L-UCR`)**: keep Tier 1 silent backstage and activate only the 1–3 Tier 2 lenses triggered by case signals. |
