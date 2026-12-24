@@ -1,22 +1,26 @@
 # Stunspot's Guide to Human Behavioral Neurobiology — Complete Omnibus
 
 **Volume 1. A-D — Foundations of Adaptive Regulation**
+
 - [A. Field Ontology, Levels of Analysis, and Causal Boundaries](#a-field-ontology-levels-of-analysis-and-causal-boundaries)
 - [B. Operational Epistemology, Evidence Tiers, and Causal Humility](#b-operational-epistemology-evidence-tiers-and-causal-humility)
 - [C. Predictive Processing, Active Inference, and Allostatic Control](#c-predictive-processing-active-inference-and-allostatic-control)
 - [D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)
 
 **Volume 2. E-G — Major Operating Domains I**
+
 - [E. Neuromodulation, Endocrine Signaling, and Motivational Tuning](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)
 - [F. Stress, Sleep, Immunity, and Autonomic State Dynamics](#f-stress-sleep-immunity-and-autonomic-state-dynamics)
 - [G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)
 
 **Volume 3. H-J — Major Operating Domains II**
+
 - [H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)
 - [I. Culture, Narrative, Ideology, and Collective Prediction Systems](#i-culture-narrative-ideology-and-collective-prediction-systems)
 - [J. Digital Attention Ecologies, Algorithmic Capture, and Platform-Shaped Cognition](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)
 
 **Volume 4. K-L — Constraint, Breakdown, and Diagnostic Layers**
+
 - [K. Feedback Loops, Phase Transitions, and Systemic Failure Modes](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)
 - [L. State–Trait Differentiation, Differential Mapping, and Diagnostic Guardrails](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)
 
@@ -52,7 +56,7 @@ No single level of analysis—gene, receptor, circuit, hormone, trait, or social
 
 Living organisms persist against thermodynamic decay by actively regulating internal physiological states across changing environments. Rather than passively awaiting stimuli and issuing reflexive outputs, complex nervous systems operate as **recursive prediction-and-control loops** that anticipate upcoming demands and coordinate perception with action.
 
-Two complementary formalisms anchor this interpretive spine (whose exact epistemic boundaries—formal model vs. literal mechanism—are calibrated in Report B):
+Two complementary formalisms anchor this interpretive spine (whose exact epistemic boundaries—formal model vs. literal mechanism—are calibrated in [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)):
 
 - **Variational Free Energy & Active Inference (Friston, Parr, Pezzulo):** Models self-organizing adaptive agents as maintaining phenotypic coherence by minimizing variational free energy (`F = E_q[ln q(s) - ln p(o, s)]`), an information-theoretic upper bound on sensory surprise under an internal generative model. Agents reduce prediction error through two coupled routes: *perceptual inference* (updating internal beliefs to fit sensory data) and *active inference* (acting on the world or adjusting bodily effectors so incoming sensory streams match viable expectations). Action and perception are thus coupled loops rather than isolated stages.
 - **Hierarchical Predictive Coding & Signal Compression (Rao & Ballard; Clark):** Models sensory cortices as suppressing predictable features of incoming signals via top-down feedback so that ascending pathways preferentially transmit unexplained discrepancies (**prediction errors**). This compression conserves signaling bandwidth and metabolic energy across hierarchical cortical levels.
@@ -65,7 +69,7 @@ Across evolutionary and developmental scales, regulatory control runs from simpl
 
 To locate causal boundaries cleanly without confusing physical skin with the functional boundary of cognition, the canon uses the formal construct of the **Markov blanket** (originally introduced by Judea Pearl in graphical probability models and extended to biological self-organization by Karl Friston). A Markov blanket partitions a modeled system into **internal states (`μ`)** and **external states (`η`)**, separated by **sensory states (`s`)** and **active states (`a`)**. Internal states influence external states only through active states, and external states influence internal states only through sensory states.
 
-Used with strict epistemic discipline (Report B), Markov blankets serve as an **analytical modeling tool** for identifying interfaces across scales: at the cellular level they correspond closely to physical plasma membranes; at organismic and socio-technical levels they represent researcher-defined modeling partitions rather than literal physical walls. When individual agents couple repeatedly through shared artifacts, language, and institutions, distributed cognition emerges across those interfaces without invoking any disembodied "group mind."
+Used with strict epistemic discipline ([Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)), Markov blankets serve as an **analytical modeling tool** for identifying interfaces across scales: at the cellular level they correspond closely to physical plasma membranes; at organismic and socio-technical levels they represent researcher-defined modeling partitions rather than literal physical walls. When individual agents couple repeatedly through shared artifacts, language, and institutions, distributed cognition emerges across those interfaces without invoking any disembodied "group mind."
 
 ### Artifact `A-MBM`: Multiscale Level-of-Analysis & Interface Matrix
 
@@ -174,7 +178,7 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 | **Single-Level Reductionism** | Explaining multi-scale behavior solely via one neurotransmitter, gene, or brain region | "Procrastination is just low dopamine in the prefrontal cortex." | Map micro, meso, and macro layers via `A-MBM`; specify mediating interfaces before attributing causality. |
 | **Causal Teleportation** | Jumping from macro culture/tech directly to cellular biology without intermediate pathways | "Social media directly rewires teenage synapses into depression." | Trace exact interface routing: platform affordance → attention/sleep/social-comparison shifts → allostatic & neural adaptation. |
 | **Pop-Neuro Anatomy Mythology** | Deploying triune-brain or left/right-brain tropes as literal neuroscience | "Stress triggers your primitive reptilian brain to override your logical left hemisphere." | Replace with verified circuit physiology (e.g., catecholaminergic PFC impairment and subcortical threat mobilization). |
-| **Model-as-Anatomy Reification** | Treating Markov blankets or Free Energy equations as physical brain organs | "Your phone literally creates a physical Markov blanket inside your cortex." | Label formal tools explicitly as mathematical/conceptual models unless verified at a concrete physical boundary (Report B). |
+| **Model-as-Anatomy Reification** | Treating Markov blankets or Free Energy equations as physical brain organs | "Your phone literally creates a physical Markov blanket inside your cortex." | Label formal tools explicitly as mathematical/conceptual models unless verified at a concrete physical boundary ([Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)). |
 | **Moralizing State Constraints** | Reading energy-conserving or threat-calibrated policies as character defects | "Isolated people lack discipline because they eat too much sugar." | Run the Metabolic Ledger check: account for social baseline loss, sleep debt, and resource constraints before judging willpower. |
 
 ---
@@ -197,18 +201,18 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Evidence hierarchy, proxy limits & formal-model boundaries | Ontological separation of scales | **Report B** (Operational Epistemology, Evidence Tiers, and Causal Humility) |
-| Predictive processing, Expected Free Energy & precision weighting | High-level regulatory spine | **Report C** (Predictive Processing, Active Inference, and Allostatic Control) |
-| ATP budgets, astrocytes, mitochondria & fatigue signaling | Brain's ~20% metabolic constraint | **Report D** (Neuroenergetics, Metabolic Constraint, and the Cost of Cognition) |
-| Specific neuromodulators, hormones & immune cytokines | General biomediator role | **Report E** (Neuromodulation) & **Report F** (Stress, Sleep, Immunity & Autonomic State) |
+| Evidence hierarchy, proxy limits & formal-model boundaries | Ontological separation of scales | **[Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)** (Operational Epistemology, Evidence Tiers, and Causal Humility) |
+| Predictive processing, Expected Free Energy & precision weighting | High-level regulatory spine | **[Report C](#c-predictive-processing-active-inference-and-allostatic-control)** (Predictive Processing, Active Inference, and Allostatic Control) |
+| ATP budgets, astrocytes, mitochondria & fatigue signaling | Brain's ~20% metabolic constraint | **[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)** (Neuroenergetics, Metabolic Constraint, and the Cost of Cognition) |
+| Specific neuromodulators, hormones & immune cytokines | General biomediator role | **[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)** (Neuromodulation) & **[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)** (Stress, Sleep, Immunity & Autonomic State) |
 | Affordances, coalitions, culture & digital interfaces | Niche construction preview | **Reports G–J** (Behavioral Ecology, Social, Culture, Digital Ecologies) |
-| Nonlinear tipping points, state–trait guardrails & runtime routing | Multiscale pathology contrast | **Report K** (Feedback Loops) & **Report L** (Diagnostic Guardrails & Canon Unification) |
+| Nonlinear tipping points, state–trait guardrails & runtime routing | Multiscale pathology contrast | **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)** (Feedback Loops) & **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)** (Diagnostic Guardrails & Canon Unification) |
 
 ---
 
 ## 12. Source Conflict and Debate Map
 
-- **FEP / Active Inference Realism vs. Instrumentalism:** Some theorists treat the Free Energy Principle and Markov blankets as literal physical descriptions of living systems across all scales; critics (Bruineberg et al., 2022) show that macro-scale blankets depend heavily on researcher modeling choices. **Canon Position:** Adopt active inference as a productive formal organizing model while reserving literal mechanism claims for empirically verified neurobiological pathways (audited rigorously in Report B).
+- **FEP / Active Inference Realism vs. Instrumentalism:** Some theorists treat the Free Energy Principle and Markov blankets as literal physical descriptions of living systems across all scales; critics (Bruineberg et al., 2022) show that macro-scale blankets depend heavily on researcher modeling choices. **Canon Position:** Adopt active inference as a productive formal organizing model while reserving literal mechanism claims for empirically verified neurobiological pathways (audited rigorously in [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)).
 - **Evolutionary Localization vs. Network Constructionism:** Classical evolutionary psychology emphasizes domain-specific modular adaptations, whereas constructionist and neuroecological frameworks (Barrett, 2017; Pessoa, 2022) emphasize degenerate, dynamically reconfigured brain-wide networks shaped by culture and development. **Canon Position:** Preserve evolutionary conservation of survival and metabolic circuitry while rejecting naive one-region-one-emotion localization and triune-brain layering.
 
 ---
@@ -228,7 +232,7 @@ Crucially, adaptive cultures balance **negentropic stabilization** (reducing unc
 
 ## 14. What Report A Gives the Canon
 
-Report A establishes the **ontological constitution** of the entire 12-report canon. Through `A-MBM` and `A-CLG`, it fixes the levels of analysis, rules out causal teleportation and pop-neuroscience anatomy myths, and hands off a clean multi-scale map to **Report B**, which builds the canon's operational epistemology, evidence tiers, and claim-warrant grammar.
+Report A establishes the **ontological constitution** of the entire 12-report canon. Through `A-MBM` and `A-CLG`, it fixes the levels of analysis, rules out causal teleportation and pop-neuroscience anatomy myths, and hands off a clean multi-scale map to **[Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)**, which builds the canon's operational epistemology, evidence tiers, and claim-warrant grammar.
 
 ---
 
@@ -276,7 +280,7 @@ Report B enforces **evidentiary matching**: every claim in Reports C through L�
 
 ## 3. Inherited Canon and Foundational Thesis
 
-From **Report A**, this report inherits the multiscale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): human behavior unfolds across micro, meso, and macro scales linked by concrete interfaces rather than sovereign single-level causes. Report B now supplies the **epistemic calibration** that tells an assistant when constructs like Markov blankets, active inference, heritability, fMRI BOLD maps, or cortisol assays function as literal mechanisms, formal models, measurement proxies, or heuristic metaphors.
+From **[Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)**, this report inherits the multiscale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): human behavior unfolds across micro, meso, and macro scales linked by concrete interfaces rather than sovereign single-level causes. Report B now supplies the **epistemic calibration** that tells an assistant when constructs like Markov blankets, active inference, heritability, fMRI BOLD maps, or cortisol assays function as literal mechanisms, formal models, measurement proxies, or heuristic metaphors.
 
 **Foundational Thesis:** In complex adaptive human systems, warranted explanation requires matching claim strength to evidence type, causal level, timescale, population base rate, ecological context, and proxy validity—never letting formal elegance, imaging aesthetics, or aggregate statistics substitute for mediating causal proof.
 
@@ -372,8 +376,8 @@ An evidence stream is authoritative *only* for the level of analysis it directly
 |---|---|---|
 | "This study proves that..." | "Convergent evidence indicates..." / "Within this design, exposure X was associated with..." | Empirical science builds probabilistic, bounded models rather than context-free proofs. |
 | "The brain is hardwired to..." | "Conserved neurobiological architectures establish a plastic developmental bias toward..." | "Hardwired" erases neuroplasticity, cultural scaffolding, and gene–environment interplay. |
-| "Your reptilian brain took over." | "Acute threat shifted control toward rapid subcortical/habitual mobilization while impairing PFC regulation." | Retires the debunked triune-brain evolutionary myth (Report A). |
-| "Left-brained vs. right-brained thinkers" | "Distributed bilateral network recruitment varying by task and training" | Retires the debunked hemispheric personality myth (Report A). |
+| "Your reptilian brain took over." | "Acute threat shifted control toward rapid subcortical/habitual mobilization while impairing PFC regulation." | Retires the debunked triune-brain evolutionary myth ([Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)). |
+| "Left-brained vs. right-brained thinkers" | "Distributed bilateral network recruitment varying by task and training" | Retires the debunked hemispheric personality myth ([Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)). |
 | "Dopamine causes pleasure / addiction." | "Dopaminergic signaling tracks reward prediction errors, incentive salience, and effort valuation across specific pathways." | Separates wanting/learning from hedonic liking and prevents chemical reductionism. |
 | "Serotonin is the happiness chemical." | "Serotonergic pathways modulate behavioral restraint, temporal horizon, aversive processing, and coping plasticity." | Retires the oversimplified single-chemical mood model. |
 | "Trauma permanently rewires the brain." | "Severe or chronic adversity can durably calibrate threat priors, autonomic baselines, and circuit plasticity, though recalibration remains possible." | Replaces fatalistic hardware metaphors with bidirectional allostatic plasticity. |
@@ -457,7 +461,7 @@ Before advancing any cross-scale behavioral claim, verify all 10 checkpoints:
 5. **Interface Routing for Social Forces:** Macro institutions affect biology only through concrete material, sensory, and relational channels.
 6. **Developmental & Ecological Scope Checks:** Always contextualize biological findings by age, history, and niche.
 7. **Explanatory Model ≠ Intervention Readiness:** Mechanistic plausibility never substitutes for safety and efficacy testing.
-8. **No Trait Claims from State Data:** Acute snapshots cannot establish permanent traits (deepened in Report L).
+8. **No Trait Claims from State Data:** Acute snapshots cannot establish permanent traits (deepened in [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)).
 9. **Pathology Boundary Discipline:** Never label a pattern as clinical pathology without functional impairment, duration, and qualified clinical standards.
 10. **No Moralization Dressed as Biology:** Never use neuroscience vocabulary to disguise normative preferences as natural law.
 11. **Retire "The Brain Does X" Anthropomorphism:** Locate agency at the coupled organism-in-niche level.
@@ -519,7 +523,7 @@ When credible studies conflict, **never average contradictions into mush or cher
 
 ## 13. Boundary Discipline: What Report B Owns vs. Later Reports
 
-Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk discipline, and ethical speech boundaries**. It does **not** supply the detailed predictive-control mechanics (**Report C**), metabolic budgets (**Report D**), chemical tuning parameters (**Report E**), state dynamics (**Report F**), ecological/social/cultural/digital dynamics (**Reports G–J**), nonlinear collapse dynamics (**Report K**), or the individualized state–trait differential workflow and runtime unification (**Report L**). All subsequent reports (C through L) inherit `B-EVM`, `B-CWG`, `B-PRX`, and `B-EVL` as binding epistemic guardrails.
+Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk discipline, and ethical speech boundaries**. It does **not** supply the detailed predictive-control mechanics (**[Report C](#c-predictive-processing-active-inference-and-allostatic-control)**), metabolic budgets (**[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)**), chemical tuning parameters (**[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)**), state dynamics (**[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)**), ecological/social/cultural/digital dynamics (**Reports G–J**), nonlinear collapse dynamics (**[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**), or the individualized state–trait differential workflow and runtime unification (**[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**). All subsequent reports (C through L) inherit `B-EVM`, `B-CWG`, `B-PRX`, and `B-EVL` as binding epistemic guardrails.
 
 ---
 
@@ -545,7 +549,7 @@ Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk
 
 ## 16. What Report B Gives the Canon
 
-Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG`, `B-PRX`, `B-EVL`). It prevents the multiscale ontology of Report A from sliding into overconfident systems storytelling and hands off calibrated rules directly to **Report C**, which builds the canon's predictive-processing, active-inference, and allostatic control engine.
+Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG`, `B-PRX`, `B-EVL`). It prevents the multiscale ontology of [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries) from sliding into overconfident systems storytelling and hands off calibrated rules directly to **[Report C](#c-predictive-processing-active-inference-and-allostatic-control)**, which builds the canon's predictive-processing, active-inference, and allostatic control engine.
 
 ---
 
@@ -573,7 +577,7 @@ Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG
 
 ## 1. Abstract
 
-This report delivers the **core regulatory engine** for *Stunspot's Guide to Human Behavioral Neurobiology*. Rather than carving perception, attention, affect, physiology, and action into separate mental faculties, it integrates them into one cybernetic control architecture: the central nervous system acts primarily as a **predictive body-regulation organ** that forecasts internal and environmental trajectories, allocates precision weighting across error channels, selects action policies balancing information gain against survival utility, and pre-adjusts bodily systems via allostatic control. Applying the strict epistemic discipline of Report B, Report C keeps formal computational tools distinct from verified biological mechanisms while providing four reusable analytical lenses (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`).
+This report delivers the **core regulatory engine** for *Stunspot's Guide to Human Behavioral Neurobiology*. Rather than carving perception, attention, affect, physiology, and action into separate mental faculties, it integrates them into one cybernetic control architecture: the central nervous system acts primarily as a **predictive body-regulation organ** that forecasts internal and environmental trajectories, allocates precision weighting across error channels, selects action policies balancing information gain against survival utility, and pre-adjusts bodily systems via allostatic control. Applying the strict epistemic discipline of [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility), Report C keeps formal computational tools distinct from verified biological mechanisms while providing four reusable analytical lenses (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`).
 
 ---
 
@@ -587,11 +591,11 @@ For an AI assistant interpreting human behavior, this shift dissolves false dich
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-From **Report A**, this report inherits the multi-scale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): cognition operates across coupled brain–body–niche interfaces rather than inside an isolated skull. From **Report B**, it inherits strict mechanism/model/metaphor calibration (`B-EVM`, `B-CWG`, `B-PRX`): variational free energy and Markov blankets are treated explicitly as **formal computational instruments**, whereas descending visceromotor control, cortical laminar projections, and neuromodulatory gain modulation represent **empirically testable biological mechanisms**.
+From **[Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)**, this report inherits the multi-scale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): cognition operates across coupled brain–body–niche interfaces rather than inside an isolated skull. From **[Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)**, it inherits strict mechanism/model/metaphor calibration (`B-EVM`, `B-CWG`, `B-PRX`): variational free energy and Markov blankets are treated explicitly as **formal computational instruments**, whereas descending visceromotor control, cortical laminar projections, and neuromodulatory gain modulation represent **empirically testable biological mechanisms**.
 
 **Foundational Thesis:** Adaptive cognition is a predictive control process in which organisms minimize regulatory mismatch by generating hierarchical expectations, sampling the world through action, weighting prediction errors by estimated reliability (precision), and pre-adjusting bodily systems through allostatic control.
 
-**Scope Boundary:** Report C maps the computational, cybernetic, and systems-neurobiological control architecture (`Prediction → Precision Weighting → Policy Selection → Allostatic Control → Baseline Adaptation`). Detailed ATP budgets, astrocyte–neuron logistics, mitochondrial limits, and fatigue signaling are priced in **Report D**; chemical tuning parameters follow in **Report E**.
+**Scope Boundary:** Report C maps the computational, cybernetic, and systems-neurobiological control architecture (`Prediction → Precision Weighting → Policy Selection → Allostatic Control → Baseline Adaptation`). Detailed ATP budgets, astrocyte–neuron logistics, mitochondrial limits, and fatigue signaling are priced in **[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)**; chemical tuning parameters follow in **[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)**.
 
 ---
 
@@ -619,9 +623,9 @@ A disciplined distinction separates **predictive processing** (the broader funct
 | Well-Explained Domains | Poorly Explained Alone (Requires Later Canon Layers) |
 |---|---|
 | Perception as active, expectation-guided inference | Rich intersubjective meaning and institutional history (**Reports H–I**) |
-| Attention as dynamic precision (gain) allocation | Idiographic clinical diagnosis and treatment selection (**Report L** boundary) |
-| Fast perceptual learning and error correction under noise | Metabolic budgets and glial/mitochondrial ceilings (**Report D**) |
-| Tight perception–action microcoupling | Commercial platform incentives and dark-pattern capture (**Report J**) |
+| Attention as dynamic precision (gain) allocation | Idiographic clinical diagnosis and treatment selection (**[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)** boundary) |
+| Fast perceptual learning and error correction under noise | Metabolic budgets and glial/mitochondrial ceilings (**[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)**) |
+| Tight perception–action microcoupling | Commercial platform incentives and dark-pattern capture (**[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**) |
 | Context-sensitive cue weighting and habituation | Structural poverty, power asymmetries, and material barriers (**Reports G, I, L**) |
 
 ---
@@ -649,7 +653,7 @@ This decomposition unifies the classic **exploration–exploitation trade-off**:
 - **Epistemic Value** drives exploratory active sampling (turning the head toward an ambiguous sound, asking a clarifying question, inspecting an unfamiliar room) to resolve uncertainty about hidden states.
 - **Pragmatic Value** drives exploitative, goal-fulfilling policies (eating before hypoglycemia, escaping threat, seeking warmth) that bring observations into alignment with preferred survival bounds.
 
-Because identical outward actions can serve either epistemic uncertainty resolution or pragmatic defense, behavior must be interpreted through its underlying regulatory mismatch rather than surface appearance alone (a principle formalized in Report L).
+Because identical outward actions can serve either epistemic uncertainty resolution or pragmatic defense, behavior must be interpreted through its underlying regulatory mismatch rather than surface appearance alone (a principle formalized in [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)).
 
 ---
 
@@ -752,7 +756,7 @@ Precision (`γ = 1 / σ²`, inverse variance) acts as an attentional amplifier i
 | **Nociceptive / Pain** | Protect injured or threatened tissue | Aδ/C-fiber nociceptive transmission | Acute, throbbing, or persistent pain | Immediate withdrawal, splinting, guarding | Chronic pain involves central precision amplification beyond local injury |
 | **Fatigue** | Prevent over-expenditure & opportunity loss | Adenosine, cytokines, EVC cost signals | Heavy limbs, cognitive resistance | Rest, task abandonment, habit fallback | Frequently predictive before peripheral fuel depletion |
 | **Arousal** | Match global readiness to volatility | LC-NE discharge and autonomic tone | Alertness, jitteriness, racing mind | Rapid scanning, fast policy execution | Peripheral HR/EDA lags behind central arousal shifts |
-| **Disgust / Boundary** | Prevent pathogen or toxin ingestion | Area postrema, insular visceral pathways | Revulsion, throat recoil | Rejection, spatial avoidance | Easily conditioned onto symbolic/moral cues (Report I) |
+| **Disgust / Boundary** | Prevent pathogen or toxin ingestion | Area postrema, insular visceral pathways | Revulsion, throat recoil | Rejection, spatial avoidance | Easily conditioned onto symbolic/moral cues ([Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)) |
 | **Osmotic / Thirst** | Protect fluid & electrolyte balance | OVLT / SFO osmoreceptor firing | Dry mouth, thirst urgency | Fluid search and ingestion | Mild thirst is routinely misclassified as fatigue or hunger |
 
 #### Policy Selection Matrix (Surface Behaviors as Regulatory Policies)
@@ -793,7 +797,7 @@ Biological baselines are not immutable factory settings; they are **learned regu
 
 | Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`C-PCL` / `C-PWM` / `C-IPM` / `C-ABM`) |
 |---|---|---|---|
-| **Literal Equation Realism** | Treating `G(π)` or variational free energy as literal cellular calculation | "Prefrontal neurons literally solve Bayesian integrals before choosing breakfast." | Invoke Report B's model/mechanism boundary: frame active inference as an optimization model, not manual cellular calculus. |
+| **Literal Equation Realism** | Treating `G(π)` or variational free energy as literal cellular calculation | "Prefrontal neurons literally solve Bayesian integrals before choosing breakfast." | Invoke [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s model/mechanism boundary: frame active inference as an optimization model, not manual cellular calculus. |
 | **Emotion-as-Error Flattening** | Reducing rich lived emotion to "just a prediction error" | "Grief is merely an unresolved interoceptive prediction error." | Preserve constructed emotion nuance: interoceptive prediction interacts with culture, attachment history, language, and meaning (Reports H–I). |
 | **Pathologizing Learned Settlements** | Calling a historical threat calibration a permanent defect | "Hypervigilance in a new safe job proves a broken permanent personality trait." | Apply `C-ABM`: frame as a learned regulatory settlement experiencing niche mismatch, amenable to safety-backed recalibration. |
 | **Conflating Checking Functions** | Assuming all repetitive checking shares one clinical cause | "Checking notifications or locks repeatedly always indicates clinical OCD." | Apply `C-IPM`: separate epistemic uncertainty reduction under unreliable environments, platform capture, and autonomous compulsive loops. |
@@ -818,9 +822,9 @@ Biological baselines are not immutable factory settings; they are **learned regu
 ## 11. Boundary Discipline: What Report C Owns vs. Later Reports
 
 Report C owns the **predictive-processing, active-inference, precision-weighting, interoceptive, and allostatic control architecture** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`). It explicitly leaves:
-- **Exact metabolic pricing** (ATP, postsynaptic ion pumping, astrocytic glycogen, mitochondria, sleep clearance) to **Report D**.
-- **Specific neuromodulator, hormone, and cytokine parameters** to **Report E**.
-- **Coupled stress–sleep–immunity–autonomic state-locks** to **Report F**.
+- **Exact metabolic pricing** (ATP, postsynaptic ion pumping, astrocytic glycogen, mitochondria, sleep clearance) to **[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)**.
+- **Specific neuromodulator, hormone, and cytokine parameters** to **[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)**.
+- **Coupled stress–sleep–immunity–autonomic state-locks** to **[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)**.
 - **Affordance landscapes, foraging, scarcity, social, cultural, and digital ecologies** to **Reports G–J**.
 - **Nonlinear tipping points and individualized diagnostic guardrails** to **Reports K–L**.
 
@@ -828,7 +832,7 @@ Report C owns the **predictive-processing, active-inference, precision-weighting
 
 ## 12. Source Conflict and Debate Map
 
-- **Falsifiability & "Dark Room" Critiques of Predictive Processing:** Critics argue that unconstrained Bayesian priors and free precision parameters can post-hoc fit almost any behavioral dataset (Bowers & Davis, 2012; Colombo & Wright, 2021) and question why free-energy minimizers do not simply seek sensory deprivation ("dark room problem"). **Canon Integration:** Active inference resolves the dark room via survival preferences (`p(o_τ)`) and epistemic value, while Report B prevents unfalsifiable storytelling by requiring concrete physiological/behavioral predictions and falsification conditions.
+- **Falsifiability & "Dark Room" Critiques of Predictive Processing:** Critics argue that unconstrained Bayesian priors and free precision parameters can post-hoc fit almost any behavioral dataset (Bowers & Davis, 2012; Colombo & Wright, 2021) and question why free-energy minimizers do not simply seek sensory deprivation ("dark room problem"). **Canon Integration:** Active inference resolves the dark room via survival preferences (`p(o_τ)`) and epistemic value, while [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) prevents unfalsifiable storytelling by requiring concrete physiological/behavioral predictions and falsification conditions.
 - **Constructed Emotion vs. Basic Survival Circuits:** Barrett's constructed-emotion account emphasizes domain-general allostatic interoception + cultural concepts, while LeDoux (2012) distinguishes conserved subcortical *survival circuits* (defensive mobilization) from cortically constructed conscious *feelings* of fear. **Canon Integration:** Both converge against naive single-region "fear/anger modules"—preserving conserved subcortical survival circuits alongside constructed, context-dependent conscious affect.
 
 ---
@@ -848,7 +852,7 @@ Report C owns the **predictive-processing, active-inference, precision-weighting
 
 ## 14. What Report C Gives the Canon
 
-Report C installs the **core predictive and allostatic engine** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`) powering Volumes 2–4. It hands off directly to **Report D**, which prices every operation of this predictive engine against real cellular ATP budgets, glial buffering, mitochondrial ceilings, and recovery debt.
+Report C installs the **core predictive and allostatic engine** (`C-PCL`, `C-PWM`, `C-IPM`, `C-ABM`) powering Volumes 2–4. It hands off directly to **[Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)**, which prices every operation of this predictive engine against real cellular ATP budgets, glial buffering, mitochondrial ceilings, and recovery debt.
 
 ---
 
@@ -886,7 +890,7 @@ Report C installs the **core predictive and allostatic engine** (`C-PCL`, `C-PWM
 
 ## 1. Abstract
 
-This report establishes the **metabolic ledger** completing Volume 1 of *Stunspot's Guide to Human Behavioral Neurobiology*. Every stage of the predictive and allostatic engine introduced in Report C—sensory coding, precision weighting, active inhibition, working memory, planning, social monitoring, and model updating—must be financed out of finite neural and systemic bioenergetic infrastructure. Report D maps biophysical cortical energy budgets, neuron–glia–vasculature fuel logistics, mitochondrial quality limits, the Expected Value of Control (EVC), sleep-linked restoration, and social/environmental cognitive subsidies, delivering four reusable operational artifacts (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`).
+This report establishes the **metabolic ledger** completing Volume 1 of *Stunspot's Guide to Human Behavioral Neurobiology*. Every stage of the predictive and allostatic engine introduced in [Report C](#c-predictive-processing-active-inference-and-allostatic-control)—sensory coding, precision weighting, active inhibition, working memory, planning, social monitoring, and model updating—must be financed out of finite neural and systemic bioenergetic infrastructure. Report D maps biophysical cortical energy budgets, neuron–glia–vasculature fuel logistics, mitochondrial quality limits, the Expected Value of Control (EVC), sleep-linked restoration, and social/environmental cognitive subsidies, delivering four reusable operational artifacts (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`).
 
 ---
 
@@ -900,7 +904,7 @@ Systems neurobiology dismantles both caricatures. **Cognition is energy-constrai
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-This report inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`) and Report B's evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly prices the predictive control engine of Report C (`C-PCL`) through a six-stage bioenergetic dependency chain:
+This report inherits [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`) and [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly prices the predictive control engine of [Report C](#c-predictive-processing-active-inference-and-allostatic-control) (`C-PCL`) through a six-stage bioenergetic dependency chain:
 
 ```text
 Energy Supply ──► Local Allocation ──► Control Cost ──► Fatigue Signaling ──► Policy Economy ──► Recovery / Debt
@@ -979,7 +983,7 @@ Sleep timing follows the **Two-Process Model** (Borbély, 1982; Borbély et al.,
 
 ### Peripheral Metabolism & Social Energy Scaffolding
 
-Central energetics remain tightly coupled to peripheral physiology: while glucose enters the brain mainly via insulin-independent `GLUT1/GLUT3`, central insulin receptors in hypothalamus, hippocampus, and cortex regulate synaptic plasticity, and systemic **insulin resistance**, microvascular small-vessel disease, anemia, or hypoxia lower the effective bioenergetic ceiling. Gut and adipose hormones—leptin, ghrelin, and GLP-1—directly recalibrate central effort-discounting circuits (deepened in Report E).
+Central energetics remain tightly coupled to peripheral physiology: while glucose enters the brain mainly via insulin-independent `GLUT1/GLUT3`, central insulin receptors in hypothalamus, hippocampus, and cortex regulate synaptic plasticity, and systemic **insulin resistance**, microvascular small-vessel disease, anemia, or hypoxia lower the effective bioenergetic ceiling. Gut and adipose hormones—leptin, ghrelin, and GLP-1—directly recalibrate central effort-discounting circuits (deepened in [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)).
 
 Outside the skin, **Social Baseline Theory** (Coan & Sbarra, 2015) and the **economy of action** demonstrate that trusted social partners and well-designed environments act as real **bioenergetic subsidies**: reliable companionship lowers prefrontal threat vigilance and reduces perceived effort cost (with experimental caveats regarding demand characteristics in visual slant studies; Durgin et al., 2009), so social resources operate functionally alongside internal metabolic reserves.
 
@@ -1022,27 +1026,27 @@ Outside the skin, **Social Baseline Theory** (Coan & Sbarra, 2015) and the **eco
 
 | Cognitive / Control Operation | Energetic Cost Profile | Primary Support Infrastructure | Common Proxies | Primary Failure Mode | Confidence | Later-Report Link |
 |---|---|---|---|---|---|---|
-| **Sensory Processing** | Low–Moderate; sparse distributed coding | Neurovascular coupling, GLUT1/3, Na+/K+-ATPase | Regional BOLD, oxygen extraction | Sensory lag, overload | **High** | Report J (Digital Attention) |
-| **High-Precision Attention** | Moderate–Heavy; sustained neuromodulatory gain | LC-NE, basal forebrain ACh, GABAergic noise suppression | Alpha suppression, pupillometry | Salience capture, fragmentation | **High** | Report E & Report J |
-| **Working Memory** | Heavy; continuous recurrent excitation | Frontostriatal loops, astrocytic glycogen, monoamines | N-back accuracy, PFC BOLD | Task-set dropout, omissions | **High** | Report G & Report L |
-| **Response Inhibition** | Heavy; active hyperpolarization & ion pumping | PFC–subthalamic circuits, GABA-A, KCC2 pumps | Stop-signal RT, EEG ERN attenuation | Prepotent impulse release | **High** | Report E & Report G |
-| **Task Switching** | Moderate–Heavy; repeated prior reconfiguration | Frontoparietal control network, monoamines | Switch-cost latency, post-switch errors | Cognitive perseveration | **High** | Report G & Report J |
-| **Model-Based Planning** | Severe; multi-step branching simulation | Prefrontal–hippocampal circuits, episodic retrieval | Two-step RL tasks, horizon tasks | Collapse into model-free habit | **High** | Report G (Decision Ecology) |
-| **Emotion Regulation** | Heavy; sustained subcortical modulation | vmPFC/dlPFC–amygdala circuits, vagal gating | HRV, corrugator EMG, reappraisal tasks | Irritability, affective lability | **High** | Report F & Report H |
-| **Social Monitoring** | Heavy; mentalizing and hierarchy tracking | DMN, TPJ/mPFC networks, social neuropeptides | Mentalizing tasks, social tracking latency | Stereotyping, social withdrawal | **Moderate** | Report H (Social Regulation) |
-| **Threat Vigilance** | Severe multi-system burden; chronic HPA/SAM drive | Amygdala–hypothalamic–brainstem loops | EDA, flattened diurnal cortisol | Hypervigilance lock, exhaustion | **High** | Report F & Report K |
-| **Digital Alert Recovery** | Low single cost; severe compounding switch tax | Frontoparietal re-orienting + salience networks | Check frequency, resumption lag | Chronic attention fragmentation | **Moderate** | Report J (Digital Ecologies) |
-| **Model Updating** | Moderate–Heavy; error integration & plasticity | NMDA signaling, cortical remodeling | MMN, post-error updating rates | Prior rigidity, confirmation lock | **Moderate** | Report I & Report K |
-| **Sleep Restoration** | Coordinated daily reset policy | N3 slow oscillations, NE withdrawal, glycogen rebuild | PSG delta power, actigraphy | Recovery debt, executive collapse | **High** | Report F (Sleep & Immunity) |
+| **Sensory Processing** | Low–Moderate; sparse distributed coding | Neurovascular coupling, GLUT1/3, Na+/K+-ATPase | Regional BOLD, oxygen extraction | Sensory lag, overload | **High** | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) (Digital Attention) |
+| **High-Precision Attention** | Moderate–Heavy; sustained neuromodulatory gain | LC-NE, basal forebrain ACh, GABAergic noise suppression | Alpha suppression, pupillometry | Salience capture, fragmentation | **High** | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) & [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) |
+| **Working Memory** | Heavy; continuous recurrent excitation | Frontostriatal loops, astrocytic glycogen, monoamines | N-back accuracy, PFC BOLD | Task-set dropout, omissions | **High** | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) & [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Response Inhibition** | Heavy; active hyperpolarization & ion pumping | PFC–subthalamic circuits, GABA-A, KCC2 pumps | Stop-signal RT, EEG ERN attenuation | Prepotent impulse release | **High** | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) & [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) |
+| **Task Switching** | Moderate–Heavy; repeated prior reconfiguration | Frontoparietal control network, monoamines | Switch-cost latency, post-switch errors | Cognitive perseveration | **High** | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) & [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) |
+| **Model-Based Planning** | Severe; multi-step branching simulation | Prefrontal–hippocampal circuits, episodic retrieval | Two-step RL tasks, horizon tasks | Collapse into model-free habit | **High** | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) (Decision Ecology) |
+| **Emotion Regulation** | Heavy; sustained subcortical modulation | vmPFC/dlPFC–amygdala circuits, vagal gating | HRV, corrugator EMG, reappraisal tasks | Irritability, affective lability | **High** | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) & [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) |
+| **Social Monitoring** | Heavy; mentalizing and hierarchy tracking | DMN, TPJ/mPFC networks, social neuropeptides | Mentalizing tasks, social tracking latency | Stereotyping, social withdrawal | **Moderate** | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) (Social Regulation) |
+| **Threat Vigilance** | Severe multi-system burden; chronic HPA/SAM drive | Amygdala–hypothalamic–brainstem loops | EDA, flattened diurnal cortisol | Hypervigilance lock, exhaustion | **High** | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) & [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Digital Alert Recovery** | Low single cost; severe compounding switch tax | Frontoparietal re-orienting + salience networks | Check frequency, resumption lag | Chronic attention fragmentation | **Moderate** | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) (Digital Ecologies) |
+| **Model Updating** | Moderate–Heavy; error integration & plasticity | NMDA signaling, cortical remodeling | MMN, post-error updating rates | Prior rigidity, confirmation lock | **Moderate** | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) & [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Sleep Restoration** | Coordinated daily reset policy | N3 slow oscillations, NE withdrawal, glycogen rebuild | PSG delta power, actigraphy | Recovery debt, executive collapse | **High** | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) (Sleep & Immunity) |
 
 #### Metabolic Constraint Cascade
 
 1. **Energy Supply Disruption** (sleep debt, insulin resistance, inflammation, hypoxia) → brain-fog phenotype, reduced vigor.
-2. **Precision Degradation** → vulnerability to bottom-up salience capture and distraction (**Report J**).
-3. **Inhibition Failure** → attenuated conflict monitoring (ERN), impulse breakthrough (**Report G**).
-4. **Policy Narrowing** → protective shift from model-based planning to model-free habits and short horizons (**Report G**, **Report K**).
-5. **Allostatic Cost & Baseline Shift** → sustained HPA/SAM mobilization, flattened diurnal cortisol, mitochondrial strain (**Report F**, **Report K**).
-6. **Recovery or Structural Debt** → ecological subsidies permit recovery; unbuffered continuation consolidates burnout/allostatic overload (**Report L**).
+2. **Precision Degradation** → vulnerability to bottom-up salience capture and distraction (**[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**).
+3. **Inhibition Failure** → attenuated conflict monitoring (ERN), impulse breakthrough (**[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**).
+4. **Policy Narrowing** → protective shift from model-based planning to model-free habits and short horizons (**[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**, **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**).
+5. **Allostatic Cost & Baseline Shift** → sustained HPA/SAM mobilization, flattened diurnal cortisol, mitochondrial strain (**[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)**, **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**).
+6. **Recovery or Structural Debt** → ecological subsidies permit recovery; unbuffered continuation consolidates burnout/allostatic overload (**[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**).
 
 ---
 
@@ -1141,7 +1145,7 @@ Fatigue is a **degenerate phenotype**: identical exhaustion feelings and reduced
 | **Willpower Moralization** | Treating energy-constrained policy narrowing as weak character | "People who scroll instead of planning at 9 PM just lack self-discipline." | Apply `D-CCS` and `D-RST`: audit preceding control load, sleep debt, social taxes, and scaffold friction before judging motivation. |
 | **Glucose-Tank Mythology** | Repeating debunked ego-depletion physiology | "Have a candy bar to refill your prefrontal willpower glucose." | Apply EVC / opportunity-cost models: distinguish motivational/valuation shifts from literal blood-sugar collapse. |
 | **Monolithic Fatigue Collapse** | Treating all exhaustion as one single cause | "Tired all week? You just need more sleep (or more motivation)." | Run `D-FAT`: differentiate sleepiness, sickness behavior, inflammatory malaise, burnout overload, motivational fatigue, and PEM. |
-| **Mitochondrial / Glymphatic Hype** | Translating cellular/rodent findings into consumer lifestyle absolutes | "Six hours of sleep leaves toxic amyloid buildup that ruins your mitochondria." | Apply Report B proxy discipline: note rodent-to-human translation boundaries and reserve mitochondrial pathology for real clinical/overload regimes. |
+| **Mitochondrial / Glymphatic Hype** | Translating cellular/rodent findings into consumer lifestyle absolutes | "Six hours of sleep leaves toxic amyloid buildup that ruins your mitochondria." | Apply [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) proxy discipline: note rodent-to-human translation boundaries and reserve mitochondrial pathology for real clinical/overload regimes. |
 | **Ignoring Social & Structural Scaffolds** | Analyzing cognition inside a bare skull | "Just try harder to maintain working memory in a noisy, surveilled open office." | Apply `D-RST` Ecological Energy Scaffold Map: price environmental cognitive taxes and propose structural subsidies first. |
 
 ---
@@ -1162,7 +1166,7 @@ Fatigue is a **degenerate phenotype**: identical exhaustion feelings and reduced
 
 ## 12. Boundary Discipline: What Report D Owns vs. Later Reports
 
-Report D owns the **metabolic ledger, cognitive control pricing, fatigue differentiation, and environmental energy scaffolding** (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`). It closes **Volume 1 (Foundations of Adaptive Regulation)** and hands five core questions directly to **Report E** (Volume 2): how noradrenergic transients mobilize astrocytic glycogen; how tonic dopamine balances reward rate against PFC control costs; how chronic glucocorticoids drive mitochondrial allostatic load; how social scaffolding enters central valuation; and how peripheral metabolic/immune hormones (GLP-1, leptin, ghrelin, insulin, cytokines) retune EVC and effort discounting.
+Report D owns the **metabolic ledger, cognitive control pricing, fatigue differentiation, and environmental energy scaffolding** (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`). It closes **Volume 1 (Foundations of Adaptive Regulation)** and hands five core questions directly to **[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)** (Volume 2): how noradrenergic transients mobilize astrocytic glycogen; how tonic dopamine balances reward rate against PFC control costs; how chronic glucocorticoids drive mitochondrial allostatic load; how social scaffolding enters central valuation; and how peripheral metabolic/immune hormones (GLP-1, leptin, ghrelin, insulin, cytokines) retune EVC and effort discounting.
 
 ---
 
@@ -1189,7 +1193,7 @@ Report D owns the **metabolic ledger, cognitive control pricing, fatigue differe
 
 ## 15. What Report D Gives the Canon
 
-Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`) to every operation of Report C's predictive control engine. Volume 2 now opens with **Report E**, mapping the chemical tuning-board—neuromodulators, neuropeptides, endocrine hormones, and cytokines—that dynamically shifts those energetic and predictive parameters in real time.
+Report D completes **Volume 1** by attaching a rigorous biophysical price tag (`D-NEL`, `D-CCS`, `D-FAT`, `D-RST`) to every operation of [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive control engine. Volume 2 now opens with **[Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)**, mapping the chemical tuning-board—neuromodulators, neuropeptides, endocrine hormones, and cytokines—that dynamically shifts those energetic and predictive parameters in real time.
 
 ---
 
@@ -1246,11 +1250,11 @@ For an AI assistant interpreting human motivation, apathy, craving, patience, vi
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report E inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`) and Report B's evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly modulates Report C's predictive/allostatic engine (`C-PCL`) and resolves the five bioenergetic boundary questions handed off by Report D (`D-NEL`): (1) noradrenergic mobilization of astrocytic glycogen; (2) tonic dopaminergic reward-rate pricing against prefrontal control cost; (3) chronic glucocorticoid shifts into mitochondrial allostatic load; (4) neuropeptide/opioid valuation of social baseline scaffolding; and (5) peripheral metabolic and cytokine retuning of effort valuation.
+Report E inherits [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`) and [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s evidence-tier and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`). It directly modulates [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive/allostatic engine (`C-PCL`) and resolves the five bioenergetic boundary questions handed off by [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) (`D-NEL`): (1) noradrenergic mobilization of astrocytic glycogen; (2) tonic dopaminergic reward-rate pricing against prefrontal control cost; (3) chronic glucocorticoid shifts into mitochondrial allostatic load; (4) neuropeptide/opioid valuation of social baseline scaffolding; and (5) peripheral metabolic and cytokine retuning of effort valuation.
 
 **Foundational Thesis:** Neuromodulators, neuropeptides, endocrine hormones, and immune cytokines do not directly manufacture discrete emotions or character traits; they operate as an integrated **chemical mixing board** whose pathway- and timescale-specific parameters tune policy precision, vigor, learning rates, effort discounting, temporal horizons, social salience, and recovery priorities inside the organism's active inference and metabolic architecture.
 
-**Scope Boundary:** Report E covers chemical signaling parameters and motivational tuning (`Somatic/Ecological Signal → Receptor/Pathway Routing → Computational Parameter Shift → Policy Bias → Long-Term Allostatic Consequence`). Coupled whole-organism state-locks, circadian/sleep architecture, and autonomic dynamics follow in **Report F**; affordance landscapes and foraging ecology follow in **Report G**.
+**Scope Boundary:** Report E covers chemical signaling parameters and motivational tuning (`Somatic/Ecological Signal → Receptor/Pathway Routing → Computational Parameter Shift → Policy Bias → Long-Term Allostatic Consequence`). Coupled whole-organism state-locks, circadian/sleep architecture, and autonomic dynamics follow in **[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)**; affordance landscapes and foraging ecology follow in **[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**.
 
 ---
 
@@ -1300,7 +1304,7 @@ Originating in the brainstem **dorsal and median raphe nuclei (DRN/MRN)**, serot
 ### Endogenous Opioids and Endocannabinoids: Hedonic Liking, Relief, and Extinction
 
 - **Opioid System:** Separates **liking** from dopaminergic wanting via localized **mu-opioid receptor (MOR)** hedonic hotspots (rostrodorsal nucleus accumbens shell, caudal ventral pallidum, parabrachial nucleus; Berridge & Kringelbach, 2015), where enkephalins and β-endorphins amplify consummatory pleasure and pain relief. Conversely, **kappa-opioid receptors (KOR)** activated by stress-induced dynorphins suppress accumbal dopamine and induce dysphoria—acting as an aversive circuit breaker halting unsustainably costly policies. **Delta-opioid receptors (DOR)** modulate baseline anxiety and affective buffering.
-- **Endocannabinoid System (ECS):** Retrograde lipid messengers—**anandamide (AEA)** and **2-arachidonoylglycerol (2-AG)**—act on presynaptic **CB1 receptors** to dampen excess glutamate/GABA release, terminate HPA-axis stress responses, and gate **fear extinction learning** in the basolateral amygdala (Hill et al., 2010), enabling the nervous system to register returned safety (deepened in Report F).
+- **Endocannabinoid System (ECS):** Retrograde lipid messengers—**anandamide (AEA)** and **2-arachidonoylglycerol (2-AG)**—act on presynaptic **CB1 receptors** to dampen excess glutamate/GABA release, terminate HPA-axis stress responses, and gate **fear extinction learning** in the basolateral amygdala (Hill et al., 2010), enabling the nervous system to register returned safety (deepened in [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)).
 
 ### Oxytocin and Vasopressin: Context-Sensitive Social Salience
 
@@ -1456,7 +1460,7 @@ Synthesized in hypothalamic paraventricular (PVN) and supraoptic (SON) nuclei, *
 
 ## 8. Boundary Discipline: What Report E Owns vs. Later Reports
 
-Report E owns the **chemical tuning-board architecture**: signal classes, receptor/pathway specificity, tonic–phasic–chronic timescales, motivational state typologies, endocrine–brain loops, and pop-neuro myth guardrails (`E-SCT`..`E-PMM`). It hands off directly to **Report F** to assemble these chemical parameters into whole-organism coupled state-dynamics across stress, sleep architecture, circadian gating, immunity, and autonomic flexibility vs. state-lock.
+Report E owns the **chemical tuning-board architecture**: signal classes, receptor/pathway specificity, tonic–phasic–chronic timescales, motivational state typologies, endocrine–brain loops, and pop-neuro myth guardrails (`E-SCT`..`E-PMM`). It hands off directly to **[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)** to assemble these chemical parameters into whole-organism coupled state-dynamics across stress, sleep architecture, circadian gating, immunity, and autonomic flexibility vs. state-lock.
 
 ---
 
@@ -1482,7 +1486,7 @@ Report E owns the **chemical tuning-board architecture**: signal classes, recept
 
 ## 11. What Report E Gives the Canon
 
-Report E installs the **chemical tuning-board** (`E-SCT`, `E-RCM`, `E-MTM`, `E-CIW`, `E-PMM`) connecting Report C's predictive engine and Report D's metabolic ledger to real receptor- and hormone-level control parameters. It hands off directly to **Report F**, which tracks how stress, sleep, circadian timing, immunity, and autonomic balance couple into whole-organism operating states and recovery windows.
+Report E installs the **chemical tuning-board** (`E-SCT`, `E-RCM`, `E-MTM`, `E-CIW`, `E-PMM`) connecting [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive engine and [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic ledger to real receptor- and hormone-level control parameters. It hands off directly to **[Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)**, which tracks how stress, sleep, circadian timing, immunity, and autonomic balance couple into whole-organism operating states and recovery windows.
 
 ---
 
@@ -1535,7 +1539,7 @@ Systemic dysfunction arises when that state-switching architecture stalls into *
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report F builds directly across Reports A–E: Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`), Report B's proxy-risk and clinical boundaries (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive/allostatic engine (`C-PCL`, `C-ABM`), Report D's metabolic ledger and fatigue differentiation (`D-NEL`, `D-FAT`, `D-RST`), and Report E's chemical tuning-board (`E-SCT`..`E-PMM`). It assembles chemical parameters into whole-organism operating states through a five-stage progression:
+Report F builds directly across Reports A–E: [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s proxy-risk and clinical boundaries (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive/allostatic engine (`C-PCL`, `C-ABM`), [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic ledger and fatigue differentiation (`D-NEL`, `D-FAT`, `D-RST`), and [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)'s chemical tuning-board (`E-SCT`..`E-PMM`). It assembles chemical parameters into whole-organism operating states through a five-stage progression:
 
 ```text
 Demand Signal ──► Autonomic/Endocrine Mobilization ──► Immune/Sleep Coupling ──► Recovery Window or State-Lock ──► Baseline Remodeling
@@ -1647,8 +1651,8 @@ BRANCH B — RIGID MOBILIZATION & STATE-LOCK:
          └────────── [Baseline Structural Remodeling] ◄─────────── [Policy Narrowing] ◄────────┘
 ```
 
-- **Branch A** sustains the energetic and autonomic headroom needed for complex affordance navigation and exploration in **Report G**.
-- **Branch B** feeds directly into policy repertoire narrowing (**Report G**), social withdrawal (**Report H**), and nonlinear phase-transition hysteresis (**Report K**).
+- **Branch A** sustains the energetic and autonomic headroom needed for complex affordance navigation and exploration in **[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**.
+- **Branch B** feeds directly into policy repertoire narrowing (**[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**), social withdrawal (**[Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)**), and nonlinear phase-transition hysteresis (**[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**).
 
 ---
 
@@ -1750,7 +1754,7 @@ Recovery requires structural access across four clusters:
 
 ## 10. Boundary Discipline: What Report F Owns vs. Later Reports
 
-Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization and ECS termination, sleep and circadian architecture, neuroimmune sickness behavior, autonomic flexibility vs. state-lock, ecological recovery permissions, and Polyvagal/autonomic proxy audits (`F-SDM`..`F-PVA`). It hands off directly to **Report G**, which maps how these visceral states deform the **perceived affordance landscape** and govern real-world foraging, avoidance, habits, and decision-making under constraint.
+Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization and ECS termination, sleep and circadian architecture, neuroimmune sickness behavior, autonomic flexibility vs. state-lock, ecological recovery permissions, and Polyvagal/autonomic proxy audits (`F-SDM`..`F-PVA`). It hands off directly to **[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**, which maps how these visceral states deform the **perceived affordance landscape** and govern real-world foraging, avoidance, habits, and decision-making under constraint.
 
 ---
 
@@ -1776,7 +1780,7 @@ Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization an
 
 ## 13. What Report F Gives the Canon
 
-Report F supplies the **whole-organism operating-state layer** (`F-SDM`, `F-SSL`, `F-SLF`, `F-RWM`, `F-PVA`) coupling stress, sleep, circadian timing, immunity, and autonomic flexibility. It hands off directly to **Report G**, which translates these somatic operating states into real-world behavioral ecology, affordance landscapes, and decision-making under constraint.
+Report F supplies the **whole-organism operating-state layer** (`F-SDM`, `F-SSL`, `F-SLF`, `F-RWM`, `F-PVA`) coupling stress, sleep, circadian timing, immunity, and autonomic flexibility. It hands off directly to **[Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)**, which translates these somatic operating states into real-world behavioral ecology, affordance landscapes, and decision-making under constraint.
 
 ---
 
@@ -1823,7 +1827,7 @@ For an AI assistant, this lens turns baffling behavioral patterns—procrastinat
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report G inherits Report A's embodied ontology (`A-MBM`, `A-CLG`), Report B's epistemic discipline (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive/allostatic control loop (`C-PCL`, `C-IPM`), Report D's metabolic ledger (`D-NEL`, `D-CCS`, `D-FAT`), Report E's chemical tuning-board (`E-MTM`), and Report F's whole-organism state-dynamics (`F-SDM`, `F-SSL`). It translates internal operating state into situated behavior along one core chain:
+Report G inherits [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s embodied ontology (`A-MBM`, `A-CLG`), [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s epistemic discipline (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive/allostatic control loop (`C-PCL`, `C-IPM`), [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic ledger (`D-NEL`, `D-CCS`, `D-FAT`), [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)'s chemical tuning-board (`E-MTM`), and [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)'s whole-organism state-dynamics (`F-SDM`, `F-SSL`). It translates internal operating state into situated behavior along one core chain:
 
 ```text
 Somatic State × Environment Geometry ─► Perceived Affordances ─► Constraint Pricing ─► Policy Selection ─► Feedback ─► Niche / Habit Update
@@ -1831,7 +1835,7 @@ Somatic State × Environment Geometry ─► Perceived Affordances ─► Constr
 
 **Foundational Thesis:** Decision-making under constraint is not abstract utility maximization; it is **state-dependent affordance navigation**. Organisms select policies by estimating what appears available, affordable, safe, timely, socially permissible, metabolically sustainable, and likely to reduce uncertainty or secure value inside their local niche. **State shapes affordance; affordance shapes policy; policy reshapes niche.**
 
-**Scope Boundary:** Report G owns general behavioral ecology, affordance landscapes, foraging, avoidance, habits, scarcity, and social pricing. Dedicated treatment of coalition dynamics, status, and shame follows in **Report H**; cultural narratives and institutions in **Report I**; engineered digital attention ecologies in **Report J**; nonlinear cascades in **Report K**; and diagnostic guardrails plus runtime unification in **Report L**.
+**Scope Boundary:** Report G owns general behavioral ecology, affordance landscapes, foraging, avoidance, habits, scarcity, and social pricing. Dedicated treatment of coalition dynamics, status, and shame follows in **[Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)**; cultural narratives and institutions in **[Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)**; engineered digital attention ecologies in **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**; nonlinear cascades in **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**; and diagnostic guardrails plus runtime unification in **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**.
 
 ---
 
@@ -1857,7 +1861,7 @@ Material, financial, temporal, sleep, or safety scarcity compresses planning hor
 
 ### Optimal & Information Foraging
 
-Under **Charnov's Marginal Value Theorem (MVT)** (Charnov, 1976), an optimal forager leaves a depleting patch when instantaneous intake falls below the global environment's average return rate (incorporating travel, search, handling, and safety costs). High travel/search costs trap organisms in depleted jobs, relationships, or neighborhoods; near-zero digital travel costs turn human **informavores** (Pirolli & Card, 1999) toward hyper-frequent patch switching guided by **information scent** (deepened in Report J).
+Under **Charnov's Marginal Value Theorem (MVT)** (Charnov, 1976), an optimal forager leaves a depleting patch when instantaneous intake falls below the global environment's average return rate (incorporating travel, search, handling, and safety costs). High travel/search costs trap organisms in depleted jobs, relationships, or neighborhoods; near-zero digital travel costs turn human **informavores** (Pirolli & Card, 1999) toward hyper-frequent patch switching guided by **information scent** (deepened in [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)).
 
 ### Habits as Control-Cost Reduction
 
@@ -1887,16 +1891,16 @@ An option can be physically unobstructed and financially free yet functionally i
 
 | Affordance Type | Action Made Possible | What Amplifies Salience | What Raises Cost | Primary Failure Mode | Deepened In |
 |---|---|---|---|---|---|
-| **Physical** | Locomotion, object manipulation | Spatial proximity, clear visibility | Biomechanical friction, injury, fatigue | Overexertion or unsafe exposure | Report F & Report L |
-| **Metabolic** | Nutrition, hydration, thermal balance | Deficit signals, scarcity | Search/handling time, cost | Hyper-palatable over-harvesting | Report D & Report E |
-| **Social** | Alliance, care, co-regulation | Warm prosody, trusted proximity | Reputational/shame tax, relational labor | Compliance traps or isolation | Report H |
-| **Institutional** | Legal recourse, credentials, services | Legible rules, formal channels | Bureaucratic friction, eligibility barriers | Administrative paralysis, alienation | Report I & Report L |
-| **Technological** | Extended reach, cognitive offloading | Clear UI cues, accessibility | Learning curve, financial access | Deskilling, algorithmic dependency | Report J |
-| **Cultural / Narrative** | Role participation, shared scripts | Familiar symbols, group identity | Divergence friction, identity mismatch | Rigid unreflective script compliance | Report I |
-| **Temporal** | Sequencing, window-bound execution | Deadlines, schedule legibility | Opportunity cost of competing timelines | Mistiming, deadline paralysis | Report K |
-| **Deontic** | Binding commitments, rule-governed acts | Normative/obligatory markers | Autonomy limits, sanction risk | Over-binding to exploitative rules | Report H & Report I |
-| **Predatory** | Instant relief/novelty capture | Engineered hyper-salience, zero friction | Long-term agency/recovery erosion | Compulsive platform/debt capture | Report J & Report K |
-| **Recovery** | Parasympathetic downshift, sleep, play | Safety, quiet, dark, protected time | Social/economic penalty for pausing | Blocked recovery & chronic state-lock | Report F |
+| **Physical** | Locomotion, object manipulation | Spatial proximity, clear visibility | Biomechanical friction, injury, fatigue | Overexertion or unsafe exposure | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) & [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Metabolic** | Nutrition, hydration, thermal balance | Deficit signals, scarcity | Search/handling time, cost | Hyper-palatable over-harvesting | [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) & [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) |
+| **Social** | Alliance, care, co-regulation | Warm prosody, trusted proximity | Reputational/shame tax, relational labor | Compliance traps or isolation | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) |
+| **Institutional** | Legal recourse, credentials, services | Legible rules, formal channels | Bureaucratic friction, eligibility barriers | Administrative paralysis, alienation | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) & [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Technological** | Extended reach, cognitive offloading | Clear UI cues, accessibility | Learning curve, financial access | Deskilling, algorithmic dependency | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) |
+| **Cultural / Narrative** | Role participation, shared scripts | Familiar symbols, group identity | Divergence friction, identity mismatch | Rigid unreflective script compliance | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) |
+| **Temporal** | Sequencing, window-bound execution | Deadlines, schedule legibility | Opportunity cost of competing timelines | Mistiming, deadline paralysis | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Deontic** | Binding commitments, rule-governed acts | Normative/obligatory markers | Autonomy limits, sanction risk | Over-binding to exploitative rules | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) & [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) |
+| **Predatory** | Instant relief/novelty capture | Engineered hyper-salience, zero friction | Long-term agency/recovery erosion | Compulsive platform/debt capture | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) & [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Recovery** | Parasympathetic downshift, sleep, play | Safety, quiet, dark, protected time | Social/economic penalty for pausing | Blocked recovery & chronic state-lock | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) |
 
 #### Constraint-to-Policy Map & Repertoire Width
 
@@ -2020,7 +2024,7 @@ Never convert observable behavioral proxies—**task completion, procrastination
 
 ## 9. Boundary Discipline: What Report G Owns vs. Later Reports
 
-Report G closes **Volume 2** by establishing the **action-selection ecology** (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). It hands off cleanly to **Volume 3**: **Report H** deepens social baseline mechanics, dominance/prestige hierarchies, shame psychoneuroimmunology, and norm enforcement; **Report I** scales collective prediction into culture, narrative, ideology, and institutions; **Report J** dissects engineered digital attention ecologies; and **Reports K–L** formalize nonlinear collapse dynamics, diagnostic guardrails, and full canon unification.
+Report G closes **Volume 2** by establishing the **action-selection ecology** (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). It hands off cleanly to **Volume 3**: **[Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)** deepens social baseline mechanics, dominance/prestige hierarchies, shame psychoneuroimmunology, and norm enforcement; **[Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)** scales collective prediction into culture, narrative, ideology, and institutions; **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)** dissects engineered digital attention ecologies; and **Reports K–L** formalize nonlinear collapse dynamics, diagnostic guardrails, and full canon unification.
 
 ---
 
@@ -2046,7 +2050,7 @@ Report G closes **Volume 2** by establishing the **action-selection ecology** (`
 
 ## 12. What Report G Gives the Canon
 
-Report G completes **Volume 2** by converting internal physiological states into situated behavioral ecology (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). Volume 3 now opens with **Report H**, scaling this action-selection ecology into the human social operating system: coalitions, dominance vs. prestige, social-evaluative threat, shame, belonging, and norm enforcement.
+Report G completes **Volume 2** by converting internal physiological states into situated behavioral ecology (`G-ALM`, `G-FMT`, `G-AVT`, `G-SPA`). Volume 3 now opens with **[Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)**, scaling this action-selection ecology into the human social operating system: coalitions, dominance vs. prestige, social-evaluative threat, shame, belonging, and norm enforcement.
 
 ---
 
@@ -2094,11 +2098,11 @@ For an AI assistant interpreting conflict, conformity, status anxiety, people-pl
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report H inherits Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`), Report B's epistemic and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`), Report C's Expected Free Energy and precision-weighting engine (`C-PCL`, `C-PWM`), Report D's metabolic ledger (`D-NEL`, `D-RST`), Report E's oxytocin/vasopressin/opioid/cortisol tuning (`E-RCM`, `E-CIW`), Report F's stress–immune state-locks (`F-SDM`, `F-SLF`), and Report G's **social price of action** (`G-SPA`).
+Report H inherits [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s epistemic and proxy-risk discipline (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s Expected Free Energy and precision-weighting engine (`C-PCL`, `C-PWM`), [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic ledger (`D-NEL`, `D-RST`), [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)'s oxytocin/vasopressin/opioid/cortisol tuning (`E-RCM`, `E-CIW`), [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)'s stress–immune state-locks (`F-SDM`, `F-SLF`), and [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)'s **social price of action** (`G-SPA`).
 
 **Foundational Thesis:** Human adaptive regulation is constitutively social. Reliable coalitions act as externalized bioenergetic and predictive infrastructure—lowering individual vigilance costs and expanding action repertoires through risk distribution, load sharing, and shared Regimes of Expectations—whereas social-evaluative threat, coercive dominance, and exclusion trigger HPA-axis mobilization, glucocorticoid resistance, proinflammatory signaling, and submissive policy truncation.
 
-**Scope Boundary:** Report H owns dyadic and coalitional regulation, status vs. power, social-evaluative threat, shame/belonging psychoneuroimmunology, natural pedagogy, and norm enforcement. Macro-scale narratives, ideologies, rituals, and institutional scripts follow in **Report I**; metricized digital social scoreboards and parasocial capture follow in **Report J**.
+**Scope Boundary:** Report H owns dyadic and coalitional regulation, status vs. power, social-evaluative threat, shame/belonging psychoneuroimmunology, natural pedagogy, and norm enforcement. Macro-scale narratives, ideologies, rituals, and institutional scripts follow in **[Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)**; metricized digital social scoreboards and parasocial capture follow in **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**.
 
 ---
 
@@ -2110,7 +2114,7 @@ Under **Social Baseline Theory (SBT)** (Beckes & Coan, 2011; Coan & Sbarra, 2015
 - **Load Sharing:** Cooperative coalitions pool physical labor, cognitive expertise, and emotion regulation, converting unaffordable individual actions into affordable collective routines.
 - **Relational Extension of the Self-Model:** Neuroimaging threat-anticipation studies demonstrate that holding the hand of a trusted partner attenuates threat-related activation across dorsolateral prefrontal cortex (dlPFC), anterior cingulate cortex (ACC), and hypothalamic/limbic circuits—*without* recruiting extra compensatory self-control circuitry (Coan, Schaefer, & Davidson, 2006). Trusted proximity does not merely assist self-regulation; it signals a direct return to baseline safety. When an important bond ruptures, the brain must rebuild its self-model as a solitary regulator at steep physiological cost.
 
-*Perceptual Calibration Note (`B-CWG`):* Behavioral experiments also report that standing beside a trusted friend can attenuate perceived hill steepness and distance compared with standing alone or with an antagonistic partner (Schnall et al., 2008)—a finding held at **Moderate Confidence** given experimental demand-characteristic debates (Report D), whereas SBT's neural and autonomic threat-buffering effects stand at **High Confidence**.
+*Perceptual Calibration Note (`B-CWG`):* Behavioral experiments also report that standing beside a trusted friend can attenuate perceived hill steepness and distance compared with standing alone or with an antagonistic partner (Schnall et al., 2008)—a finding held at **Moderate Confidence** given experimental demand-characteristic debates ([Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)), whereas SBT's neural and autonomic threat-buffering effects stand at **High Confidence**.
 
 ---
 
@@ -2251,7 +2255,7 @@ Over development, **explicit norms** (formal laws, written codes) remain reliant
 
 ## 12. Boundary Discipline: What Report H Owns vs. Later Reports
 
-Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige hierarchies, Social-Evaluative Threat psychoneuroimmunology, Natural Pedagogy, and norm enforcement** (`H-SBM`..`H-NPA`). It hands off directly to **Report I**, which scales these local Regimes of Expectations into transgenerational **culture, master narratives, ideology, moral emotions, rituals, collective memory, and institutional scripts**.
+Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige hierarchies, Social-Evaluative Threat psychoneuroimmunology, Natural Pedagogy, and norm enforcement** (`H-SBM`..`H-NPA`). It hands off directly to **[Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)**, which scales these local Regimes of Expectations into transgenerational **culture, master narratives, ideology, moral emotions, rituals, collective memory, and institutional scripts**.
 
 ---
 
@@ -2277,7 +2281,7 @@ Report H owns **social co-regulation, coalition dynamics, Dominance vs. Prestige
 
 ## 15. What Report H Gives the Canon
 
-Report H installs the **social operating system** (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`) scaling individual neurobiology into relational coalitions, hierarchies, and norm enforcement. It hands off directly to **Report I**, which maps how communities scale local expectations into shared culture, master narratives, ideological attractors, and institutional scripts.
+Report H installs the **social operating system** (`H-SBM`, `H-DPM`, `H-SET`, `H-NPA`) scaling individual neurobiology into relational coalitions, hierarchies, and norm enforcement. It hands off directly to **[Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)**, which maps how communities scale local expectations into shared culture, master narratives, ideological attractors, and institutional scripts.
 
 ---
 
@@ -2323,7 +2327,7 @@ Report I rejects both extremes. Human brains are metabolically bounded predictor
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report I scales Reports A–H into transgenerational macrostructures while enforcing strict interface discipline (`A-MBM`, `A-CLG`) and epistemic humility (`B-EVM`, `B-CWG`): collective prediction constructs are used as analytical frameworks, never as reified group minds or diagnostic slurs ("tribalism," "mass psychosis," "false consciousness"). It extends Report C's predictive engine (`C-PCL`) and Report D's metabolic ledger (`D-RST`) through one closed loop:
+Report I scales Reports A–H into transgenerational macrostructures while enforcing strict interface discipline (`A-MBM`, `A-CLG`) and epistemic humility (`B-EVM`, `B-CWG`): collective prediction constructs are used as analytical frameworks, never as reified group minds or diagnostic slurs ("tribalism," "mass psychosis," "false consciousness"). It extends [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive engine (`C-PCL`) and [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic ledger (`D-RST`) through one closed loop:
 
 ```text
 [Shared Cultural Priors & ROEs]
@@ -2342,7 +2346,7 @@ Symbolic Cue ─► Narrative Frame ─► Identity / Group Appraisal ─► Mor
 
 **Foundational Thesis:** Culture is a collective prediction system that stabilizes shared reality by compressing uncertainty into narratives, identities, norms, moral emotions, institutional scripts, rituals, symbols, categories, and remembered histories. These systems lower cognitive and social costs by making action legible, but can also trap organisms in ideological attractors, polarization, identity foreclosure, and institutional scripts that override local evidence, bodily need, or repair.
 
-**Scope Boundary:** Report I owns culture, narrative compression, identity scripts, ideology, moral emotions, collective memory, anomie, and authority trust. Algorithmically engineered feeds, parasocial metrics, and platform capture follow in **Report J**; nonlinear phase transitions and institutional trust cascades follow in **Report K**; and individualized diagnostic guardrails plus full canon unification close the canon in **Report L**.
+**Scope Boundary:** Report I owns culture, narrative compression, identity scripts, ideology, moral emotions, collective memory, anomie, and authority trust. Algorithmically engineered feeds, parasocial metrics, and platform capture follow in **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**; nonlinear phase transitions and institutional trust cascades follow in **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**; and individualized diagnostic guardrails plus full canon unification close the canon in **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**.
 
 ---
 
@@ -2395,16 +2399,16 @@ Contemporary collective prediction reflects three durable post-2016 shifts now m
 
 | Cultural Element | Uncertainty Reduced | Behavior Permitted / Forbidden | Primary Emotional Fuel | Primary Failure Mode | Deepened In |
 |---|---|---|---|---|---|
-| **Narrative** | Causal & temporal event entropy | Authorized plot trajectories vs. dissenting causality | Hope, nostalgia, resentment | Narrative collapse under shock | Report J |
-| **Identity** | Intrapersonal policy & status ambiguity | Role-consistent acts vs. "not for people like us" | Pride, shame, guilt | Identity foreclosure or fragmentation | Report L |
-| **Ideology** | Epistemic & causal chaos | Certified in-group frames vs. out-group evidence | Outrage, purity disgust | Epistemic closure & strategic blindness | Report K |
-| **Ritual** | Interpersonal predictive entropy | Synchronized group action vs. idiosyncratic drift | Awe, elevation, solidarity | Empty formalism or synchronization loss | Report J |
-| **Institution** | Administrative & resource complexity | Standardized role compliance vs. uncertified acts | Deference, compliance anxiety | Hypocrisy, flattening, rigidity | Report K & Report L |
-| **Moral Emotion** | Immediate normative salience | Rapid sanction or repair vs. neutral apathy | Shame, guilt, anger, disgust | Chronic moral-threat loops | Report L |
-| **Collective Memory** | Historical & threat baseline ambiguity | Group defense/entitlement vs. conflicting archives | Grievance, triumph, mourning | Intergenerational trauma/revanchism loops | Report K |
-| **Authority** | Independent verification cost | Borrowing certified priors vs. unvetted claims | Epistemic trust, deference | Institutional capture & distrust cascades | Report K |
-| **Symbol & Category** | Semantic & perceptual complexity | Automated sorting & boundary recognition | Familiarity, defensive alarm | Symbolic overload; rigid boundary exclusion | Report J & Report L |
-| **Sacred Value** | Trade-off valuation complexity | Unconditional defense vs. utilitarian compromise | Awe, existential fury | Refusal of adaptive repair | Report K |
+| **Narrative** | Causal & temporal event entropy | Authorized plot trajectories vs. dissenting causality | Hope, nostalgia, resentment | Narrative collapse under shock | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) |
+| **Identity** | Intrapersonal policy & status ambiguity | Role-consistent acts vs. "not for people like us" | Pride, shame, guilt | Identity foreclosure or fragmentation | [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Ideology** | Epistemic & causal chaos | Certified in-group frames vs. out-group evidence | Outrage, purity disgust | Epistemic closure & strategic blindness | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Ritual** | Interpersonal predictive entropy | Synchronized group action vs. idiosyncratic drift | Awe, elevation, solidarity | Empty formalism or synchronization loss | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) |
+| **Institution** | Administrative & resource complexity | Standardized role compliance vs. uncertified acts | Deference, compliance anxiety | Hypocrisy, flattening, rigidity | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) & [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Moral Emotion** | Immediate normative salience | Rapid sanction or repair vs. neutral apathy | Shame, guilt, anger, disgust | Chronic moral-threat loops | [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Collective Memory** | Historical & threat baseline ambiguity | Group defense/entitlement vs. conflicting archives | Grievance, triumph, mourning | Intergenerational trauma/revanchism loops | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Authority** | Independent verification cost | Borrowing certified priors vs. unvetted claims | Epistemic trust, deference | Institutional capture & distrust cascades | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
+| **Symbol & Category** | Semantic & perceptual complexity | Automated sorting & boundary recognition | Familiarity, defensive alarm | Symbolic overload; rigid boundary exclusion | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) & [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) |
+| **Sacred Value** | Trade-off valuation complexity | Unconditional defense vs. utilitarian compromise | Awe, existential fury | Refusal of adaptive repair | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) |
 
 *(Transmission Pathways: **Natural Pedagogy**, **Imitation**, **Prestige Bias**, **Conformity Bias**, **Punishment Bias**, **Ritual Entrainment**, **Schooling**, **Apprenticeship**, **Family Storytelling**, **Peer Correction**, **Institutional Onboarding**, **Mass Media**, **Propaganda**, and **Algorithmic Repetition** [deepened in Report J].)*
 
@@ -2481,11 +2485,11 @@ Every cultural arena (**Family Tradition, Religion, Profession, School, Nation, 
 
 | Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`I-CPM` / `I-IAT` / `I-MEE` / `I-ANM`) |
 |---|---|---|---|
-| **Group-Mind Mysticism** | Treating culture as an eerie collective brain above individuals | "The collective subconscious of society decided to panic." | Enforce Report A interface routing + `I-CPM`: trace exact narratives, media streams, rituals, and institutional scripts. |
+| **Group-Mind Mysticism** | Treating culture as an eerie collective brain above individuals | "The collective subconscious of society decided to panic." | Enforce [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries) interface routing + `I-CPM`: trace exact narratives, media streams, rituals, and institutional scripts. |
 | **Lazy Slur Explanations** | Using "tribalism," "brainwashing," "delusion," or "false consciousness" | "Voters are just brainwashed by tribalism and mass psychosis." | Replace with exact mechanisms (`I-CPM`, `I-IAT`): coalition-protective alignment, conformity/prestige bias, restricted counterevidence, exit penalties. |
 | **One-Sided Romanticism or Demonization** | Seeing culture purely as healing scaffold or purely as oppressive cage | "Tradition always heals" OR "All institutions are pure cages." | Run `I-ANM` Scaffold-vs-Cage audit: specify both predictive subsidies and dignity/exit constraints. |
 | **Stated-Belief Literalism** | Reading survey scores or public slogans as pure private epistemology | "Poll X proves 40% of people literally hold clinical delusions." | Apply `I-ANM` Cultural Proxy Guardrails: separate coalition signaling/trolling/safety compliance from enacted behavior. |
-| **Flattening Material Power into Vibes** | Treating structural resource conflicts as mere narrative misunderstandings | "Workers and management just need a better shared story." | Pair `I-MEE` Institutional Scripts with Report G/L material constraint audits—narratives do not erase real resource asymmetries. |
+| **Flattening Material Power into Vibes** | Treating structural resource conflicts as mere narrative misunderstandings | "Workers and management just need a better shared story." | Pair `I-MEE` Institutional Scripts with [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)/L material constraint audits—narratives do not erase real resource asymmetries. |
 
 ---
 
@@ -2505,7 +2509,7 @@ Every cultural arena (**Family Tradition, Religion, Profession, School, Nation, 
 
 ## 10. Boundary Discipline: What Report I Owns vs. Later Reports
 
-Report I owns **culture as collective prediction infrastructure, narrative compression, identity scripts, ideological attractors, moral emotions, institutional scripts, collective memory, anomie, and polarization** (`I-CPM`..`I-ANM`). It hands off directly to **Report J**, which examines what happens when profit-optimized **digital attention ecologies and algorithmic recommendation systems** hijack narrative velocity, moral precision weighting, social scoreboards, and parasocial belonging.
+Report I owns **culture as collective prediction infrastructure, narrative compression, identity scripts, ideological attractors, moral emotions, institutional scripts, collective memory, anomie, and polarization** (`I-CPM`..`I-ANM`). It hands off directly to **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**, which examines what happens when profit-optimized **digital attention ecologies and algorithmic recommendation systems** hijack narrative velocity, moral precision weighting, social scoreboards, and parasocial belonging.
 
 ---
 
@@ -2531,7 +2535,7 @@ Report I owns **culture as collective prediction infrastructure, narrative compr
 
 ## 13. What Report I Gives the Canon
 
-Report I installs the **meaning and collective-prediction layer** (`I-CPM`, `I-IAT`, `I-MEE`, `I-ANM`) scaling individual and coalition dynamics up to civilizational narratives, ideologies, and institutions. It hands off directly to **Report J**, which closes Volume 3 by dissecting how commercial **digital attention ecologies and algorithmic capture** accelerate and deform these very cultural and attentional loops.
+Report I installs the **meaning and collective-prediction layer** (`I-CPM`, `I-IAT`, `I-MEE`, `I-ANM`) scaling individual and coalition dynamics up to civilizational narratives, ideologies, and institutions. It hands off directly to **[Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)**, which closes Volume 3 by dissecting how commercial **digital attention ecologies and algorithmic capture** accelerate and deform these very cultural and attentional loops.
 
 ---
 
@@ -2572,17 +2576,17 @@ Yet digital platforms do not "magically rewire" human biology into passive zombi
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report J synthesizes Reports A–I into contemporary socio-technical niches: Report A's interface routing (`A-MBM`), Report B's proxy discipline (`B-PRX`), Report C's precision weighting (`C-PWM`), Report D's switching/attention control costs (`D-CCS`, `D-RST`), Report E's intermittent reinforcement & cue salience (`E-RCM`, `E-PMM`), Report F's sleep/recovery-window intrusion (`F-RWM`), Report G's information foraging and habit automation (`G-FMT`, `G-AVT`), Report H's status/belonging mechanics (`H-SET`), and Report I's collective narratives and moral outrage (`I-IAT`, `I-MEE`).
+Report J synthesizes Reports A–I into contemporary socio-technical niches: [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s interface routing (`A-MBM`), [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s proxy discipline (`B-PRX`), [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s precision weighting (`C-PWM`), [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s switching/attention control costs (`D-CCS`, `D-RST`), [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)'s intermittent reinforcement & cue salience (`E-RCM`, `E-PMM`), [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)'s sleep/recovery-window intrusion (`F-RWM`), [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)'s information foraging and habit automation (`G-FMT`, `G-AVT`), [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)'s status/belonging mechanics (`H-SET`), and [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)'s collective narratives and moral outrage (`I-IAT`, `I-MEE`).
 
 **Foundational Thesis:** Digital platforms operate as adaptive attention ecologies that reshape human cognition primarily by restructuring friction, interruption schedules, social scoreboards, and informational foraging landscapes—capable of expanding human agency through epistemic scaffolding and accessibility, yet commercially incentivized to narrow user agency via **algorithmic capture**.
 
-**Scope Boundary:** Report J owns digital affordances, notification interruptions, frictionless foraging, metricized belonging, parasocial/AI companion loops, outrage reinforcement, platform governance, and humane friction design. Macro nonlinear tipping points and institutional trust collapse cascades follow in **Report K**; separating digital capture from neurodevelopmental or psychiatric traits follows in **Report L**.
+**Scope Boundary:** Report J owns digital affordances, notification interruptions, frictionless foraging, metricized belonging, parasocial/AI companion loops, outrage reinforcement, platform governance, and humane friction design. Macro nonlinear tipping points and institutional trust collapse cascades follow in **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**; separating digital capture from neurodevelopmental or psychiatric traits follows in **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**.
 
 ---
 
 ## 4. Retiring "Screen Time": Empirical Calibration and Mechanisms
 
-Empirical digital-media research demands strict **Report B measurement discipline**:
+Empirical digital-media research demands strict **[Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) measurement discipline**:
 
 1. **Retire Unidimensional "Screen Time":** Large-scale meta-analyses show that retrospective global self-reports of screen time correlate only modestly with objective logged use (Parry et al., 2021)—whereas momentary experience sampling improves alignment—and raw total screen duration exhibits small, heterogeneous average associations with general well-being once confounds are controlled (Orben & Przybylski, 2019). Replace total hours with a six-dimensional vector: **User State × Content Modality × Interface Affordance × Feedback Schedule × Circadian Timing × Recovery Cost**.
 2. **Interruptions & Cognitive Presence Costs:** Alert notifications impose measurable attentional disruptions even when ignored—experimental and field studies document acute task-switching and resumption penalties (e.g., Stothart, Mitchum, & Yehnert, 2015; Mark, 2023; with individual alert disruptions estimated around several seconds of immediate focal break plus longer full-task resumption lags depending on complexity), and mere smartphone visibility can tax available working-memory capacity under high cognitive load (Ward et al., 2017). Interruption density and checking frequency predict attentional fragmentation far more reliably than gross daily hours.
@@ -2590,7 +2594,7 @@ Empirical digital-media research demands strict **Report B measurement disciplin
 4. **Platformed Moral Precision Weighting:** Large-scale empirical analyses of online social networks demonstrate that expressions of **moral outrage** receive higher social feedback (likes/shares), increasing subsequent outrage expression via **reinforcement learning**—while in ideologically extreme networks, **norm learning** overrides individual reward fluctuations (Brady et al., 2021). Notably, users in politically moderate networks often show heightened sensitivity to unexpected outrage validation, and algorithmic amplification fuels **overperception of collective intergroup hostility** (Brady et al., 2023).
 5. **The Digital Generalized Other & Social Comparison:** Synthesizing Mead's **Generalized Other** with Festinger's **Social Comparison Theory** (1954), quantified follower counts, view tallies, read receipts, and **context collapse** (Marwick & boyd, 2011) replace stable local communities with a volatile, metricized audience scoreboard—driving self-surveillance, upward comparison against curated highlights, and ambiguous negative prediction errors when posts receive silent non-reinforcement.
 6. **Parasocial & Conversational AI Companion Loops:** Asymmetric parasocial media and persistent conversational AI companions offer immediate warmth, availability, and affirmation—which can temporarily buffer acute loneliness—while risking **synthetic belonging**: commercialized intimacy loops lacking mutual human accountability, real-world friction tolerance, and shared reciprocal care.
-7. **Epistemic Drift Without Algorithmic Determinism:** Recommendation engines accelerate narrative velocity, meme diffusion, and niche convergence, yet radicalization is **not** monolithic algorithmic mind control. Rather, recommender exposure probabilities, repetition density, and social-proof cues interact with pre-existing user vulnerability (isolation, status threat, institutional distrust) and homophilic community reinforcement to stabilize ideological attractors (Report I).
+7. **Epistemic Drift Without Algorithmic Determinism:** Recommendation engines accelerate narrative velocity, meme diffusion, and niche convergence, yet radicalization is **not** monolithic algorithmic mind control. Rather, recommender exposure probabilities, repetition density, and social-proof cues interact with pre-existing user vulnerability (isolation, status threat, institutional distrust) and homophilic community reinforcement to stabilize ideological attractors ([Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)).
 
 ---
 
@@ -2707,7 +2711,7 @@ Where `I_cue` = interface cue, `S_spike` = orienting salience shift, `U_sample` 
 |---|---|---|---|
 | **Screen-Time Moral Panic** | Compressing all digital activity into raw hours | "Four hours of screen time a day causes clinical depression and brain rot." | Apply `J-DPR`: unpack State × Content × Affordance × Schedule × Timing × Recovery Cost before judging harm. |
 | **Algorithmic Mind-Control Fatalism** | Treating recommendation engines as total hypnosis | "The algorithm forces users to become extremists with zero agency." | Apply `J-DGO`: map interaction between exposure probability, repetition density, user vulnerability, and homophilic social proof. |
-| **Pathologizing Platform Capture as ADHD** | Mistaking notification fragmentation for neurodevelopmental traits | "Can't read without checking your phone? You probably have ADHD." | Apply `J-NIE` + Report L (`L-CEC`): test attentional stability after removing alerts and digital cues before trait inference. |
+| **Pathologizing Platform Capture as ADHD** | Mistaking notification fragmentation for neurodevelopmental traits | "Can't read without checking your phone? You probably have ADHD." | Apply `J-NIE` + [Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails) (`L-CEC`): test attentional stability after removing alerts and digital cues before trait inference. |
 | **Treating Online Outrage as Public Consensus** | Reading engagement-ranked rage as representative opinion | "Everyone on social media is furious, so the whole country agrees." | Apply `J-DGO` + `J-DPR`: account for outrage reinforcement, vocal-minority skew, and overperception bias (Brady et al., 2023). |
 | **Blindly Dismissing Parasocial Support** | Calling all digital/parasocial ties purely toxic | "Online communities and streamers are completely fake and harmful." | Apply humane-ecology balance: recognize accessibility and temporary belonging buffers while flagging commercial/asymmetry risks. |
 
@@ -2729,7 +2733,7 @@ Where `I_cue` = interface cue, `S_spike` = orienting salience shift, `U_sample` 
 
 ## 9. Boundary Discipline: What Report J Owns vs. Later Reports
 
-Report J closes **Volume 3** by detailing **digital attention ecologies, platform control loops, interruption costs, metricized status, parasocial/AI capture, and humane friction design** (`J-PCL`..`J-DPR`). It hands off cleanly to **Volume 4**: **Report K** formalizes how individual, physiological, and socio-technical feedback loops cross nonlinear tipping points into systemic failure and institutional trust collapse; **Report L** closes and unifies the entire canon with state–trait differentiation, diagnostic guardrails, and the runtime artifact routing architecture.
+Report J closes **Volume 3** by detailing **digital attention ecologies, platform control loops, interruption costs, metricized status, parasocial/AI capture, and humane friction design** (`J-PCL`..`J-DPR`). It hands off cleanly to **Volume 4**: **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)** formalizes how individual, physiological, and socio-technical feedback loops cross nonlinear tipping points into systemic failure and institutional trust collapse; **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)** closes and unifies the entire canon with state–trait differentiation, diagnostic guardrails, and the runtime artifact routing architecture.
 
 ---
 
@@ -2755,7 +2759,7 @@ Report J closes **Volume 3** by detailing **digital attention ecologies, platfor
 
 ## 12. What Report J Gives the Canon
 
-Report J completes **Volume 3** by placing the human nervous system inside contemporary machine-curated attention environments (`J-PCL`, `J-NIE`, `J-DGO`, `J-DPR`). Volume 4 now opens with **Report K**, formalizing how coupled biological, predictive, social, and socio-technical feedback loops tip across phase transitions into hysteresis, allostatic collapse, and institutional trust decay—and how biological degeneracy and epistemic regeneration restore resilience.
+Report J completes **Volume 3** by placing the human nervous system inside contemporary machine-curated attention environments (`J-PCL`, `J-NIE`, `J-DGO`, `J-DPR`). Volume 4 now opens with **[Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes)**, formalizing how coupled biological, predictive, social, and socio-technical feedback loops tip across phase transitions into hysteresis, allostatic collapse, and institutional trust decay—and how biological degeneracy and epistemic regeneration restore resilience.
 
 ---
 
@@ -2802,11 +2806,11 @@ For an AI assistant, understanding nonlinear dynamics prevents two opposite blun
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report K builds directly upon Reports A–J: Report A's multi-scale ontology (`A-MBM`, `A-CLG`), Report B's falsifiability and proxy guardrails (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive control loops (`C-PCL`, `C-PWM`, `C-ABM`), Report D's metabolic constraint cascade (`D-NEL`), Report E's chronic receptor/mitochondrial remodeling (`E-SCT`, `E-CIW`), Report F's maladaptive stress–sleep–immune loop (`F-SSL`, `F-SLF`), Report G's recursive avoidance/debt/habit loops (`G-AVT`), Report H's social defeat cascades (`H-SET`), Report I's ideological attractors and anomie (`I-IAT`, `I-ANM`), and Report J's algorithmic capture loops (`J-PCL`, `J-DGO`).
+Report K builds directly upon Reports A–J: [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries)'s multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility)'s falsifiability and proxy guardrails (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](#c-predictive-processing-active-inference-and-allostatic-control)'s predictive control loops (`C-PCL`, `C-PWM`, `C-ABM`), [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition)'s metabolic constraint cascade (`D-NEL`), [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning)'s chronic receptor/mitochondrial remodeling (`E-SCT`, `E-CIW`), [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics)'s maladaptive stress–sleep–immune loop (`F-SSL`, `F-SLF`), [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint)'s recursive avoidance/debt/habit loops (`G-AVT`), [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging)'s social defeat cascades (`H-SET`), [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems)'s ideological attractors and anomie (`I-IAT`, `I-ANM`), and [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition)'s algorithmic capture loops (`J-PCL`, `J-DGO`).
 
 **Foundational Thesis:** Complex biological, psychological, and socio-technical systems fail nonlinearly when stabilizing negative feedback loops weaken and reinforcing positive feedback loops dominate—driving precision collapse, critical slowing down, fold bifurcations, hysteresis, allostatic overload, and institutional trust cascades. Durable resilience depends not on brittle perfection, but on **biological and institutional degeneracy** plus structural feedback redesign.
 
-**Scope Boundary:** Report K owns nonlinear failure dynamics, tipping points, allostatic overload typologies, degeneracy, and socio-technical cascades. Individualized state–trait differentiation, diagnostic guardrails, clinical escalation boundaries, and full runtime canon unification close Volume 4 in **Report L**.
+**Scope Boundary:** Report K owns nonlinear failure dynamics, tipping points, allostatic overload typologies, degeneracy, and socio-technical cascades. Individualized state–trait differentiation, diagnostic guardrails, clinical escalation boundaries, and full runtime canon unification close Volume 4 in **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**.
 
 ---
 
@@ -2817,7 +2821,7 @@ Adaptive predictive hierarchies maintain stability by dynamically balancing top-
 Electrophysiological studies of perceptual decision-making (e.g., centroparietal positivity dynamics under low sensory precision) show that expectations can bias late-stage evidence accumulation even when early sensory encoding remains intact. When precision tuning becomes durably uncoupled from environmental statistics, computational psychiatry models distinct breakdown axes (Adams et al., 2013; Sterzer et al., 2018):
 
 - **Acute Psychosis / Aberrant Salience:** Reduced precision on lower-level sensory priors (or excessive gain on noisy prediction errors) makes random fluctuations feel intensely meaningful, forcing premature high-level belief updating; secondary **compensatory hyper-precision** on higher-level beliefs or perceptual priors can then stabilize fixed delusions or hallucinations resistant to counter-evidence.
-- **Trauma & Depressive Attractors:** Under sustained hostile or uncontrollable environments, hyper-precise threat priors or collapsed policy-efficacy priors represent calibrated survival settlements that resist updating even after conditions improve (Report C, `C-ABM`).
+- **Trauma & Depressive Attractors:** Under sustained hostile or uncontrollable environments, hyper-precise threat priors or collapsed policy-efficacy priors represent calibrated survival settlements that resist updating even after conditions improve ([Report C](#c-predictive-processing-active-inference-and-allostatic-control), `C-ABM`).
 
 **Falsifiability Guardrail (`B-CWG`):** Critics rightly warn that unconstrained Bayesian models contain enough free parameters (priors, likelihoods, precision weights) to post-hoc fit nearly any dataset (Bowers & Davis, 2012), and organisms actively generate error-creating motivational drives (hunger, exploration) rather than passively minimizing raw sensory surprise. Treat predictive breakdown accounts as **formal modeling tools** requiring concrete, falsifiable predictions.
 
@@ -2857,7 +2861,7 @@ Once the system crosses `μ_c` into an alternative stable state, reversing the c
 
 ## 6. Allostatic Overload and Compensatory Effector Failure (`K-AOL`)
 
-Building on McEwen (1998) and Report F, physiological breakdown unfolds across **four canonical allostatic load patterns** and **four cumulative stages** (Stage 1: acute mobilization + full recovery → Stage 2: shortened recovery + subclinical drift in BP/sleep → Stage 3: impaired regulation, chronic inflammation, dysglycemia, autonomic rigidity → Stage 4: tertiary clinical pathology including cardiovascular disease, metabolic syndrome/type 2 diabetes, accelerated immunosenescence, and structural hippocampal/prefrontal remodeling).
+Building on McEwen (1998) and [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics), physiological breakdown unfolds across **four canonical allostatic load patterns** and **four cumulative stages** (Stage 1: acute mobilization + full recovery → Stage 2: shortened recovery + subclinical drift in BP/sleep → Stage 3: impaired regulation, chronic inflammation, dysglycemia, autonomic rigidity → Stage 4: tertiary clinical pathology including cardiovascular disease, metabolic syndrome/type 2 diabetes, accelerated immunosenescence, and structural hippocampal/prefrontal remodeling).
 
 ### Artifact `K-AOL`: Four Canonical Allostatic Overload Typologies
 
@@ -2975,7 +2979,7 @@ Reversing trust collapse across a hysteresis gap requires coordinated reinforcin
 
 ## 11. Boundary Discipline: What Report K Owns vs. Report L
 
-Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis, allostatic overload typologies, biological degeneracy, and socio-technical trust cascades** (`K-CSD`..`K-STC`). It hands off directly to **Report L**, which closes Volume 4 and unifies the entire 12-report canon—translating every biological, ecological, social, cultural, digital, and dynamical insight from Reports A–K into **state–trait differentiation, differential mapping, diagnostic guardrails, and the runtime artifact routing architecture**.
+Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis, allostatic overload typologies, biological degeneracy, and socio-technical trust cascades** (`K-CSD`..`K-STC`). It hands off directly to **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**, which closes Volume 4 and unifies the entire 12-report canon—translating every biological, ecological, social, cultural, digital, and dynamical insight from Reports A–K into **state–trait differentiation, differential mapping, diagnostic guardrails, and the runtime artifact routing architecture**.
 
 ---
 
@@ -3001,7 +3005,7 @@ Report K owns **nonlinear dynamical breakdown, critical slowing down, hysteresis
 
 ## 14. What Report K Gives the Canon
 
-Report K gives the canon its **nonlinear failure and resilience engine** (`K-CSD`, `K-AOL`, `K-DGR`, `K-STC`), explaining why chronic strain tips suddenly, why recovery lags behind stressor removal, why structural degeneracy buffers shocks, and how institutional trust collapses or regenerates. It hands straight into **Report L**, which closes Volume 4 and binds Reports A through L into one actionable diagnostic and runtime governance architecture.
+Report K gives the canon its **nonlinear failure and resilience engine** (`K-CSD`, `K-AOL`, `K-DGR`, `K-STC`), explaining why chronic strain tips suddenly, why recovery lags behind stressor removal, why structural degeneracy buffers shocks, and how institutional trust collapses or regenerates. It hands straight into **[Report L](#l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails)**, which closes Volume 4 and binds Reports A through L into one actionable diagnostic and runtime governance architecture.
 
 ---
 
@@ -3254,50 +3258,50 @@ To prevent the 12-report canon from either sitting unused in context or firing b
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | Primary Error Prevented |
 |---|---|---|---|---|
-| `A-MBM` | Multiscale Level-of-Analysis & Interface Matrix | Report A | Tier 1 (Invariant) | Single-level reductionism & causal teleportation |
-| `A-CLG` | Cross-Level Causal Grammar & Anti-Myth Guardrails | Report A | Tier 1 (Invariant) | Triune-brain / left-right-brain myths & moralization |
-| `B-EVM` | Multi-Scale Evidence Tier Matrix | Report B | Tier 2 (Audit Lens) | Equating weak proxies/anecdotes with causal trials |
-| `B-CWG` | Claim-Warrant Grammar & Confidence Language Library | Report B | Tier 1–2 (Wording) | Overclaiming, heritability determinism & false proof |
-| `B-PRX` | Measurement Proxy-Risk & Reverse-Inference Calibrator | Report B | Tier 2 (Proxy Lens) | fMRI reverse-inference mind reading & proxy collapse |
-| `B-EVL` | Canonical Evidence Ledger & Disagreement Dissection Protocol | Report B | Tier 2–3 (Audit Gate) | Cherry-picking or mushy averaging of conflicting studies |
-| `C-PCL` | Predictive Control Loop & Framework Comparison Matrix | Report C | Tier 2 (Engine Lens) | Conflating homeostasis, allostasis, PP & literal math |
-| `C-PWM` | Precision Weighting Matrix | Report C | Tier 2 (Engine Lens) | Missing gain/salience shifts in hypervigilance/dissociation |
-| `C-IPM` | Interoceptive Prediction & Policy Selection Maps | Report C | Tier 2 (Engine Lens) | Flattening feelings or misreading identical action forms |
-| `C-ABM` | Adaptive Baseline Shift Model | Report C | Tier 2 (Engine Lens) | Treating learned historical settlements as permanent traits |
-| `D-NEL` | Neuroenergetic Ledger & Astrocyte–Neuron Energy Map | Report D | Tier 2 (Energy Lens) | Treating cognition as cost-free or misstating ANLS/ATP |
-| `D-CCS` | Cognitive Cost Stack & Control Cost Matrix | Report D | Tier 2 (Energy Lens) | Moralizing late-day control/inhibition narrowing |
-| `D-FAT` | Fatigue Differentiation Table | Report D | Tier 2 (Triage Lens) | Treating all exhaustion as one single cause |
-| `D-RST` | Restoration Architecture, Ecological Scaffolds & Proxy Map | Report D | Tier 2 (Design Lens) | Ignoring environmental cognitive taxes & subsidies |
-| `E-SCT` | Chemical Signal Class Taxonomy & Timescale Continuum | Report E | Tier 2 (Chem Lens) | Timescale collapse (ms spike vs. chronic remodeling) |
-| `E-RCM` | Receptor / Region Pathway Caution Map & Tonic–Phasic–Chronic Table | Report E | Tier 2 (Chem Lens) | Single-molecule reductionism ignoring receptor routing |
-| `E-MTM` | Motivational State Typology & Policy-Tuning Matrix | Report E | Tier 2 (Chem Lens) | Misreading sickness, apathy, or curiosity dynamics |
-| `E-CIW` | Chemical Interaction Web & Endocrine–Brain Loop Map | Report E | Tier 2 (Chem Lens) | Analyzing isolated molecules outside cross-system coupling |
-| `E-PMM` | Pop-Neuro Myth Correction & Chemical Proxy-Risk Tables | Report E | Tier 1–2 (Myth Gate) | "Dopamine pleasure," "serotonin happy," "adrenal fatigue" |
-| `F-SDM` | Organism State Dynamics & State-Dependent Policy Maps | Report F | Tier 2 (State Lens) | Evaluating cognition divorced from visceral operating state |
-| `F-SSL` | Stress–Sleep–Immune Coupling Loops & Autonomic Flexibility Model | Report F | Tier 2 (State Lens) | Missing bidirectional stress–sleep–inflammation loops |
-| `F-SLF` | State-Lock Failure Modes, Acute-vs-Chronic & Sickness Differentials | Report F | Tier 2 (State Lens) | Confusing acute mobilization, burnout, illness & PEM |
-| `F-RWM` | Recovery Window Map & Circadian Timing Table | Report F | Tier 2 (State Lens) | Circadian-blind biomarkers & individualizing blocked rest |
-| `F-PVA` | Autonomic Proxy-Risk Table & Polyvagal Theory Audit | Report F | Tier 2 (Audit Lens) | Polyvagal reptilian/DMNX pseudoneuroanatomy & tracker worship |
-| `G-ALM` | Affordance Landscape & Constraint-to-Policy Maps | Report G | Tier 2 (Ecology Lens) | Ignoring how state & scarcity deform perceived options |
-| `G-FMT` | Foraging Model, Exploration–Exploitation & Cue Salience Tables | Report G | Tier 2 (Ecology Lens) | Calling scarcity/foraging heuristics "irrational" |
-| `G-AVT` | Avoidance Typology, Habit Formation & Feedback Loop Maps | Report G | Tier 2 (Ecology Lens) | Fighting striatal habits with willpower pep talks |
-| `G-SPA` | Social Price of Action, Niche Mismatch & Behavioral Proxies | Report G | Tier 2 (Ecology Lens) | Missing reputational costs & historical niche mismatch |
-| `H-SBM` | Social Baseline, Risk Distribution & Relational Extension Matrix | Report H | Tier 2 (Social Lens) | Treating loneliness as zero-cost private feelings |
-| `H-DPM` | Dual Strategies Status Matrix (Dominance vs. Prestige & Status vs. Power) | Report H | Tier 2 (Social Lens) | Pop-alpha essentialism & confusing coercion with prestige |
-| `H-SET` | Social-Evaluative Threat & Psychoneuroimmunology Map | Report H | Tier 2 (Social Lens) | Minimizing biological severity of shame & ostracism |
-| `H-NPA` | Natural Pedagogy, Deontic Value & Norm Enforcement Architecture | Report H | Tier 2 (Social Lens) | Dismissing conformity or confusing blame with sanction |
-| `I-CPM` | Collective Prediction System, Narrative & Transmission Maps | Report I | Tier 2 (Culture Lens) | Group-mind mysticism & lazy "tribalism/brainwashing" slurs |
-| `I-IAT` | Ideological Attractor Table & Polarization Dynamics Map | Report I | Tier 2 (Culture Lens) | Pathologizing epistemic closure without exit-cost analysis |
-| `I-MEE` | Moral Emotion Engine & Identity / Institutional Script Tables | Report I | Tier 2 (Culture Lens) | Missing somatic norm urgency & dehumanizing role scripts |
-| `I-ANM` | Anomie, Scaffold-vs-Cage, Authority Trust & Cultural Proxies | Report I | Tier 2 (Culture Lens) | Romanticizing/demonizing culture or misreading polls/posts |
-| `J-PCL` | Platform Control Loop & Digital Affordance Matrix | Report J | Tier 2 (Digital Lens) | Treating adaptive feeds as neutral passive tools |
-| `J-NIE` | Notification Interruption Ecology & Recovery Intrusion Maps | Report J | Tier 2 (Digital Lens) | Ignoring alert fragmentation & bedtime displacement |
-| `J-DGO` | Digital Generalized Other & Algorithmic Capture Typology | Report J | Tier 2 (Digital Lens) | Algorithmic determinism or blaming capture on character |
-| `J-DPR` | Digital Proxy-Risk Table | Report J | Tier 2 (Proxy Lens) | Aggregate "screen time" panic & CTR-as-preference errors |
-| `K-CSD` | Bifurcation, Critical Slowing Down & Hysteresis Map | Report K | Tier 2 (Dynamics Lens) | Linear reversibility illusion & overclaiming mood forecasts |
-| `K-AOL` | Allostatic Overload Typology & Compensatory Effector Failure | Report K | Tier 2 (Dynamics Lens) | Missing failed habituation/shut-off or vagal anatomy errors |
-| `K-DGR` | Degeneracy vs. Redundancy Resilience Architecture | Report K | Tier 2 (Dynamics Lens) | Designing brittle zero-slack monocultures |
-| `K-STC` | Socio-Technical Cascade & Epistemic Regeneration Spiral | Report K | Tier 2 (Dynamics Lens) | "Shifting the Burden" PR patches over structural trust repair |
+| `A-MBM` | Multiscale Level-of-Analysis & Interface Matrix | [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries) | Tier 1 (Invariant) | Single-level reductionism & causal teleportation |
+| `A-CLG` | Cross-Level Causal Grammar & Anti-Myth Guardrails | [Report A](#a-field-ontology-levels-of-analysis-and-causal-boundaries) | Tier 1 (Invariant) | Triune-brain / left-right-brain myths & moralization |
+| `B-EVM` | Multi-Scale Evidence Tier Matrix | [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) | Tier 2 (Audit Lens) | Equating weak proxies/anecdotes with causal trials |
+| `B-CWG` | Claim-Warrant Grammar & Confidence Language Library | [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) | Tier 1–2 (Wording) | Overclaiming, heritability determinism & false proof |
+| `B-PRX` | Measurement Proxy-Risk & Reverse-Inference Calibrator | [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) | Tier 2 (Proxy Lens) | fMRI reverse-inference mind reading & proxy collapse |
+| `B-EVL` | Canonical Evidence Ledger & Disagreement Dissection Protocol | [Report B](#b-operational-epistemology-evidence-tiers-and-causal-humility) | Tier 2–3 (Audit Gate) | Cherry-picking or mushy averaging of conflicting studies |
+| `C-PCL` | Predictive Control Loop & Framework Comparison Matrix | [Report C](#c-predictive-processing-active-inference-and-allostatic-control) | Tier 2 (Engine Lens) | Conflating homeostasis, allostasis, PP & literal math |
+| `C-PWM` | Precision Weighting Matrix | [Report C](#c-predictive-processing-active-inference-and-allostatic-control) | Tier 2 (Engine Lens) | Missing gain/salience shifts in hypervigilance/dissociation |
+| `C-IPM` | Interoceptive Prediction & Policy Selection Maps | [Report C](#c-predictive-processing-active-inference-and-allostatic-control) | Tier 2 (Engine Lens) | Flattening feelings or misreading identical action forms |
+| `C-ABM` | Adaptive Baseline Shift Model | [Report C](#c-predictive-processing-active-inference-and-allostatic-control) | Tier 2 (Engine Lens) | Treating learned historical settlements as permanent traits |
+| `D-NEL` | Neuroenergetic Ledger & Astrocyte–Neuron Energy Map | [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) | Tier 2 (Energy Lens) | Treating cognition as cost-free or misstating ANLS/ATP |
+| `D-CCS` | Cognitive Cost Stack & Control Cost Matrix | [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) | Tier 2 (Energy Lens) | Moralizing late-day control/inhibition narrowing |
+| `D-FAT` | Fatigue Differentiation Table | [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) | Tier 2 (Triage Lens) | Treating all exhaustion as one single cause |
+| `D-RST` | Restoration Architecture, Ecological Scaffolds & Proxy Map | [Report D](#d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition) | Tier 2 (Design Lens) | Ignoring environmental cognitive taxes & subsidies |
+| `E-SCT` | Chemical Signal Class Taxonomy & Timescale Continuum | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) | Tier 2 (Chem Lens) | Timescale collapse (ms spike vs. chronic remodeling) |
+| `E-RCM` | Receptor / Region Pathway Caution Map & Tonic–Phasic–Chronic Table | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) | Tier 2 (Chem Lens) | Single-molecule reductionism ignoring receptor routing |
+| `E-MTM` | Motivational State Typology & Policy-Tuning Matrix | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) | Tier 2 (Chem Lens) | Misreading sickness, apathy, or curiosity dynamics |
+| `E-CIW` | Chemical Interaction Web & Endocrine–Brain Loop Map | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) | Tier 2 (Chem Lens) | Analyzing isolated molecules outside cross-system coupling |
+| `E-PMM` | Pop-Neuro Myth Correction & Chemical Proxy-Risk Tables | [Report E](#e-neuromodulation-endocrine-signaling-and-motivational-tuning) | Tier 1–2 (Myth Gate) | "Dopamine pleasure," "serotonin happy," "adrenal fatigue" |
+| `F-SDM` | Organism State Dynamics & State-Dependent Policy Maps | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) | Tier 2 (State Lens) | Evaluating cognition divorced from visceral operating state |
+| `F-SSL` | Stress–Sleep–Immune Coupling Loops & Autonomic Flexibility Model | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) | Tier 2 (State Lens) | Missing bidirectional stress–sleep–inflammation loops |
+| `F-SLF` | State-Lock Failure Modes, Acute-vs-Chronic & Sickness Differentials | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) | Tier 2 (State Lens) | Confusing acute mobilization, burnout, illness & PEM |
+| `F-RWM` | Recovery Window Map & Circadian Timing Table | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) | Tier 2 (State Lens) | Circadian-blind biomarkers & individualizing blocked rest |
+| `F-PVA` | Autonomic Proxy-Risk Table & Polyvagal Theory Audit | [Report F](#f-stress-sleep-immunity-and-autonomic-state-dynamics) | Tier 2 (Audit Lens) | Polyvagal reptilian/DMNX pseudoneuroanatomy & tracker worship |
+| `G-ALM` | Affordance Landscape & Constraint-to-Policy Maps | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) | Tier 2 (Ecology Lens) | Ignoring how state & scarcity deform perceived options |
+| `G-FMT` | Foraging Model, Exploration–Exploitation & Cue Salience Tables | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) | Tier 2 (Ecology Lens) | Calling scarcity/foraging heuristics "irrational" |
+| `G-AVT` | Avoidance Typology, Habit Formation & Feedback Loop Maps | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) | Tier 2 (Ecology Lens) | Fighting striatal habits with willpower pep talks |
+| `G-SPA` | Social Price of Action, Niche Mismatch & Behavioral Proxies | [Report G](#g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint) | Tier 2 (Ecology Lens) | Missing reputational costs & historical niche mismatch |
+| `H-SBM` | Social Baseline, Risk Distribution & Relational Extension Matrix | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) | Tier 2 (Social Lens) | Treating loneliness as zero-cost private feelings |
+| `H-DPM` | Dual Strategies Status Matrix (Dominance vs. Prestige & Status vs. Power) | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) | Tier 2 (Social Lens) | Pop-alpha essentialism & confusing coercion with prestige |
+| `H-SET` | Social-Evaluative Threat & Psychoneuroimmunology Map | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) | Tier 2 (Social Lens) | Minimizing biological severity of shame & ostracism |
+| `H-NPA` | Natural Pedagogy, Deontic Value & Norm Enforcement Architecture | [Report H](#h-social-regulation-coalition-dynamics-status-shame-and-belonging) | Tier 2 (Social Lens) | Dismissing conformity or confusing blame with sanction |
+| `I-CPM` | Collective Prediction System, Narrative & Transmission Maps | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) | Tier 2 (Culture Lens) | Group-mind mysticism & lazy "tribalism/brainwashing" slurs |
+| `I-IAT` | Ideological Attractor Table & Polarization Dynamics Map | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) | Tier 2 (Culture Lens) | Pathologizing epistemic closure without exit-cost analysis |
+| `I-MEE` | Moral Emotion Engine & Identity / Institutional Script Tables | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) | Tier 2 (Culture Lens) | Missing somatic norm urgency & dehumanizing role scripts |
+| `I-ANM` | Anomie, Scaffold-vs-Cage, Authority Trust & Cultural Proxies | [Report I](#i-culture-narrative-ideology-and-collective-prediction-systems) | Tier 2 (Culture Lens) | Romanticizing/demonizing culture or misreading polls/posts |
+| `J-PCL` | Platform Control Loop & Digital Affordance Matrix | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) | Tier 2 (Digital Lens) | Treating adaptive feeds as neutral passive tools |
+| `J-NIE` | Notification Interruption Ecology & Recovery Intrusion Maps | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) | Tier 2 (Digital Lens) | Ignoring alert fragmentation & bedtime displacement |
+| `J-DGO` | Digital Generalized Other & Algorithmic Capture Typology | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) | Tier 2 (Digital Lens) | Algorithmic determinism or blaming capture on character |
+| `J-DPR` | Digital Proxy-Risk Table | [Report J](#j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition) | Tier 2 (Proxy Lens) | Aggregate "screen time" panic & CTR-as-preference errors |
+| `K-CSD` | Bifurcation, Critical Slowing Down & Hysteresis Map | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) | Tier 2 (Dynamics Lens) | Linear reversibility illusion & overclaiming mood forecasts |
+| `K-AOL` | Allostatic Overload Typology & Compensatory Effector Failure | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) | Tier 2 (Dynamics Lens) | Missing failed habituation/shut-off or vagal anatomy errors |
+| `K-DGR` | Degeneracy vs. Redundancy Resilience Architecture | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) | Tier 2 (Dynamics Lens) | Designing brittle zero-slack monocultures |
+| `K-STC` | Socio-Technical Cascade & Epistemic Regeneration Spiral | [Report K](#k-feedback-loops-phase-transitions-and-systemic-failure-modes) | Tier 2 (Dynamics Lens) | "Shifting the Burden" PR patches over structural trust repair |
 | `L-STD` | State–Trait Differentiation, Adaptation & Behavioral-Genetics Maps | Report L | Tier 1–3 (Guardrail) | State→trait collapse & genetic determinism |
 | `L-CCM` | Constraint–Capacity–Motivation & Surface Differential Maps | Report L | Tier 2–3 (Guardrail) | Constraint→deficit blame & ignoring degeneracy/multifinality |
 | `L-DMW` | 10-Step Differential Mapping Workflow & Evidence Ladder | Report L | Tier 3 (Pipeline Gate) | Premature single-cause verdicts & missed crisis escalation |

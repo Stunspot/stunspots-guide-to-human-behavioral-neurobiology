@@ -1,3 +1,51 @@
+---
+type: Reference
+title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+description: "The organism-state layer: stress physiology, sleep architecture, immune signaling, autonomic state shifts, and recovery dynamics."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - stress
+  - sleep
+  - immunity
+  - autonomic
+  - f-sdm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (20 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-SDM"
+x-cd-volume: "Volume 2. E-G — Major Operating Domains I"
+---
 # F. Stress, Sleep, Immunity, and Autonomic State Dynamics
 
 ## 1. Abstract
@@ -16,7 +64,7 @@ Systemic dysfunction arises when that state-switching architecture stalls into *
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report F builds directly across Reports A–E: Report A's embodied multi-scale ontology (`A-MBM`, `A-CLG`), Report B's proxy-risk and clinical boundaries (`B-EVM`, `B-CWG`, `B-PRX`), Report C's predictive/allostatic engine (`C-PCL`, `C-ABM`), Report D's metabolic ledger and fatigue differentiation (`D-NEL`, `D-FAT`, `D-RST`), and Report E's chemical tuning-board (`E-SCT`..`E-PMM`). It assembles chemical parameters into whole-organism operating states through a five-stage progression:
+Report F builds directly across Reports A–E: [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)'s embodied multi-scale ontology (`A-MBM`, `A-CLG`), [Report B](./b-operational-epistemology-evidence-tiers-and-causal-humility.md)'s proxy-risk and clinical boundaries (`B-EVM`, `B-CWG`, `B-PRX`), [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive/allostatic engine (`C-PCL`, `C-ABM`), [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic ledger and fatigue differentiation (`D-NEL`, `D-FAT`, `D-RST`), and [Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)'s chemical tuning-board (`E-SCT`..`E-PMM`). It assembles chemical parameters into whole-organism operating states through a five-stage progression:
 
 ```text
 Demand Signal ──► Autonomic/Endocrine Mobilization ──► Immune/Sleep Coupling ──► Recovery Window or State-Lock ──► Baseline Remodeling
@@ -128,8 +176,8 @@ BRANCH B — RIGID MOBILIZATION & STATE-LOCK:
          └────────── [Baseline Structural Remodeling] ◄─────────── [Policy Narrowing] ◄────────┘
 ```
 
-- **Branch A** sustains the energetic and autonomic headroom needed for complex affordance navigation and exploration in **Report G**.
-- **Branch B** feeds directly into policy repertoire narrowing (**Report G**), social withdrawal (**Report H**), and nonlinear phase-transition hysteresis (**Report K**).
+- **Branch A** sustains the energetic and autonomic headroom needed for complex affordance navigation and exploration in **[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**.
+- **Branch B** feeds directly into policy repertoire narrowing (**[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**), social withdrawal (**[Report H](./h-social-regulation-coalition-dynamics-status-shame-and-belonging.md)**), and nonlinear phase-transition hysteresis (**[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**).
 
 ---
 
@@ -231,7 +279,7 @@ Recovery requires structural access across four clusters:
 
 ## 10. Boundary Discipline: What Report F Owns vs. Later Reports
 
-Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization and ECS termination, sleep and circadian architecture, neuroimmune sickness behavior, autonomic flexibility vs. state-lock, ecological recovery permissions, and Polyvagal/autonomic proxy audits (`F-SDM`..`F-PVA`). It hands off directly to **Report G**, which maps how these visceral states deform the **perceived affordance landscape** and govern real-world foraging, avoidance, habits, and decision-making under constraint.
+Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization and ECS termination, sleep and circadian architecture, neuroimmune sickness behavior, autonomic flexibility vs. state-lock, ecological recovery permissions, and Polyvagal/autonomic proxy audits (`F-SDM`..`F-PVA`). It hands off directly to **[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**, which maps how these visceral states deform the **perceived affordance landscape** and govern real-world foraging, avoidance, habits, and decision-making under constraint.
 
 ---
 
@@ -257,7 +305,7 @@ Report F owns **whole-organism coupled state dynamics**: SAM/HPA mobilization an
 
 ## 13. What Report F Gives the Canon
 
-Report F supplies the **whole-organism operating-state layer** (`F-SDM`, `F-SSL`, `F-SLF`, `F-RWM`, `F-PVA`) coupling stress, sleep, circadian timing, immunity, and autonomic flexibility. It hands off directly to **Report G**, which translates these somatic operating states into real-world behavioral ecology, affordance landscapes, and decision-making under constraint.
+Report F supplies the **whole-organism operating-state layer** (`F-SDM`, `F-SSL`, `F-SLF`, `F-RWM`, `F-PVA`) coupling stress, sleep, circadian timing, immunity, and autonomic flexibility. It hands off directly to **[Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)**, which translates these somatic operating states into real-world behavioral ecology, affordance landscapes, and decision-making under constraint.
 
 ---
 

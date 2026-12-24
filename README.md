@@ -7,7 +7,8 @@
 **The Cognitive Ecology of Adaptive Regulation**  
 *A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Reports](https://img.shields.io/badge/source_reports-12-blue)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
@@ -39,7 +40,7 @@ Browse the full library:
 
 ## Start Here
 
-- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) — download the packaged v1.1 release ZIP directly with no Git required.
+- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) — download the packaged v1.2 release ZIP directly with no Git required.
 - [Canon Map](./docs/canon-map.md) — report sequence (`A`–`L`), volume architecture, and conceptual handoffs.
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable use loop, starter instructions, safe interpretation sequence, and troubleshooting.
 - [Knowledge Packs](./docs/knowledge-packs.md) — exact file sizes, canonical authority rules, and pack selection by workflow.
@@ -64,9 +65,9 @@ Upload **one** format into your AI workspace or RAG index (mixing tiers without 
 
 | Pack | Files | Size | Location | Best Use |
 |---|---:|---|---|---|
-| **Compiled packs** *(Recommended default)* | 4 | **419 KB** total (`74 KB–156 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–L coverage in four volume files (`Vol. 1: 156 KB`, `Vol. 2: 106 KB`, `Vol. 3: 83 KB`, `Vol. 4: 74 KB`). |
-| **Source reports** *(Canonical authority)* | 12 | **417 KB** total (`26 KB–47 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective upload, precise report citations, and auditing. |
-| **Omnibus** | 1 | **419 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-corpus search, or strong long-context workspaces. |
+| **Compiled packs** *(Recommended default)* | 4 | **438 KB** total (`79 KB–161 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–L coverage in four volume files (`Vol. 1: 161 KB`, `Vol. 2: 110 KB`, `Vol. 3: 87 KB`, `Vol. 4: 79 KB`). |
+| **Source reports** *(Canonical authority)* | 12 | **460 KB** total (`29 KB–54 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective upload, precise report citations, and auditing. |
+| **Omnibus** | 1 | **438 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, whole-corpus search, or strong long-context workspaces. |
 
 Check your platform's current file-size, file-count, and privacy limits before uploading.
 
@@ -75,7 +76,7 @@ Check your platform's current file-size, file-count, and privacy limits before u
 Set this as your Project instruction or opening prompt:
 
 ```text
-Use Stunspot's Guide to Human Behavioral Neurobiology (v1.1) as your governing interpretive substrate. Keep Tier 1 invariants (A-MBM, A-CLG, B-CWG, E-PMM, L-STD, L-CEC, L-UCR) active silently backstage so straightforward factual questions stay crisp and jargon-free. Use Report L's Selective Lens-Trigger Routing Matrix (L-UCR) to activate only the 1–3 relevant Tier 2 lenses (B-EVM through K-STC) earned by concrete case signals. Map energetic, physiological, social, cultural, and platform constraints before making trait or character attributions, retire pop-neuro myths, and uphold Tier 3 hard clinical and crisis boundaries—never generate medical or psychiatric diagnoses, treatment instructions, or theoretical analysis during an acute safety crisis.
+Use Stunspot's Guide to Human Behavioral Neurobiology (v1.2) as your governing interpretive substrate. Keep Tier 1 invariants (A-MBM, A-CLG, B-CWG, E-PMM, L-STD, L-CEC, L-UCR) active silently backstage so straightforward factual questions stay crisp and jargon-free. Use Report L's Selective Lens-Trigger Routing Matrix (L-UCR) to activate only the 1–3 relevant Tier 2 lenses (B-EVM through K-STC) earned by concrete case signals. Map energetic, physiological, social, cultural, and platform constraints before making trait or character attributions, retire pop-neuro myths, and uphold Tier 3 hard clinical and crisis boundaries—never generate medical or psychiatric diagnoses, treatment instructions, or theoretical analysis during an acute safety crisis.
 ```
 
 ### 4. Run the 1-Prompt Smoke Test ("How to tell it worked")
@@ -89,7 +90,7 @@ Ask your configured assistant:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down from **Omnibus (`419 KB`)** → **Compiled Packs (`74 KB–156 KB`)** → **Individual Source Report (`26 KB–47 KB`)**, starting with Report L plus the 1–2 domain reports matching your inquiry.
+- **Upload rejected or silently truncated:** Step down from **Omnibus (`438 KB`)** → **Compiled Packs (`79 KB–161 KB`)** → **Individual Source Report (`29 KB–54 KB`)**, starting with Report L plus the 1–2 domain reports matching your inquiry.
 - **Model ignores the canon and falls back to folk psychology or pop-neuro clichés:** Narrow loaded files to 1–3 relevant reports and explicitly name the owning report or Canon ID (such as `L-STD`, `L-CEC`, `E-PMM`, or `G-ALM`) in your prompt.
 - **Output turns overly bureaucratic on a simple question:** Remind the model of Report L's **Interpretive Calibration Test (`L-UCR`)**—keep Tier 1 silent backstage and fire only the 1–3 Tier 2 lenses earned by case signals.
 
@@ -97,9 +98,9 @@ Ask your configured assistant:
 
 ## Corpus Shape
 
-- **12 canonical source reports** (`417 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** (`419 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** (`419 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **12 canonical source reports** (`460 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **4 compiled packs** (`438 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 omnibus file** (`438 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
 `docs/` is the navigation and GitHub Pages layer. The individual source-report corpus lives in `knowledge-packs/by-report/` and serves as canonical source authority; grouped upload bundles live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`. No report files are duplicated under `docs/`, and this repository does **not** use `docs/reports/`.
 
@@ -128,19 +129,19 @@ It covers:
 
 ## Core Volumes
 
-### Volume 1 — A-D: Foundations of Adaptive Regulation (`156 KB` compiled)
+### Volume 1 — A-D: Foundations of Adaptive Regulation (`161 KB` compiled)
 
 This volume establishes the canon's operating frame: human behavior as embodied adaptive regulation across nested biological, cognitive, social, and cultural scales. It defines the field ontology, evidence discipline, predictive-control engine, and metabolic ledger.
 
-### Volume 2 — E-G: Major Operating Domains I (`106 KB` compiled)
+### Volume 2 — E-G: Major Operating Domains I (`110 KB` compiled)
 
 This volume maps the internal and ecological tuning systems that shape policy selection: pathway-specific chemical signaling, stress–sleep–immunity–autonomic dynamics, and the affordance landscapes that make actions cheap, costly, available, forbidden, or invisible.
 
-### Volume 3 — H-J: Major Operating Domains II (`83 KB` compiled)
+### Volume 3 — H-J: Major Operating Domains II (`87 KB` compiled)
 
 This volume scales behavior into social, symbolic, and engineered environments: coalition regulation, status, shame, belonging, culture, narrative, ideology, collective prediction systems, and digital platforms as adaptive attention ecologies.
 
-### Volume 4 — K-L: Constraint, Breakdown, and Diagnostic Layers (`74 KB` compiled)
+### Volume 4 — K-L: Constraint, Breakdown, and Diagnostic Layers (`79 KB` compiled)
 
 This volume provides the nonlinear failure, diagnostic guardrail, and runtime unification layer: feedback loops, phase transitions, degeneracy, state–trait differentiation, differential mapping, safe wording, and Report L's unified canon router (`A-MBM` through `L-UCR`).
 
@@ -165,7 +166,7 @@ The canon can be read straight through, but most readers should enter through th
 
 ### If you are building an AI/RAG knowledge base
 
-Start with the [Knowledge Packs guide](./docs/knowledge-packs.md), then load the **compiled packs** (`4 files, 419 KB`) unless your system needs individual report-level citation control (`12 files, 417 KB`).
+Start with the [Knowledge Packs guide](./docs/knowledge-packs.md), then load the **compiled packs** (`4 files, 438 KB`) unless your system needs individual report-level citation control (`12 files, 460 KB`).
 
 ### If you want the conceptual spine
 
@@ -223,9 +224,9 @@ Start with:
 │           └── style.css
 └── knowledge-packs/
     ├── README.md
-    ├── by-report/          # 12 canonical source reports (417 KB)
-    ├── compiled-packs/     # 4 grouped upload packs (419 KB)
-    └── omnibus/            # 1 whole-corpus bundle (419 KB)
+    ├── by-report/          # 12 canonical source reports (460 KB)
+    ├── compiled-packs/     # 4 grouped upload packs (438 KB)
+    └── omnibus/            # 1 whole-corpus bundle (438 KB)
 ```
 
 ---
@@ -234,7 +235,7 @@ Start with:
 
 This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 reconciliation pass for epistemic discipline, citation hygiene, diagnostic guardrail alignment, and deterministic packaging. That workflow enables broad cross-scale synthesis; it does not replace peer-reviewed empirical literature, clinical consensus updates, or individual professional assessment.
 
-**What `v1.1` guarantees vs. what it does not claim:** The `v1.1` release certifies structural completeness across all 12 source reports (`A`–`L`), exact source-to-pack parity across the 4 compiled packs and 1 omnibus file, reconciled Canon IDs (`A-MBM` through `L-UCR`), valid metadata, and clean UTF-8 LF encoding. It is not a claim of independent clinical validation, benchmarked model lift, or suitability for diagnostic or therapeutic use.
+**What `v1.2` guarantees vs. what it does not claim:** The `v1.2` release certifies structural completeness across all 12 source reports (`A`–`L`), exact source-to-pack parity across the 4 compiled packs and 1 omnibus file, reconciled Canon IDs (`A-MBM` through `L-UCR`), valid metadata, and clean UTF-8 LF encoding. It is not a claim of independent clinical validation, benchmarked model lift, or suitability for diagnostic or therapeutic use.
 
 **Reality wins:** Verify empirical neurobiology claims, study findings, and statistical interpretations against current primary peer-reviewed literature and qualified domain experts. Whenever current primary evidence contradicts this canon, reality wins and the canon should be corrected.
 
@@ -252,7 +253,11 @@ Found an empirical error, misstated study, or broken link? Please [open a correc
 
 Created by **Sam “stunspot” Walker** / **Collaborative Dynamics** ([Collaborative Dynamics](https://www.collaborative-dynamics.com/) · [stunspot Prompting Discord server](https://discord.gg/stunspot)).
 
-- **Release:** Version `1.1` (released `2026-12-22`; initial v1.0 release `2026-06-28`).
+- **Release:** Version `1.2` (`2026-12-24`, OKF v0.3; v1.1 reconciliation `2026-12-22`; initial v1.0 release `2026-06-28`).
 - **Citation:** Use [`CITATION.cff`](./CITATION.cff) (DOI [10.5281/zenodo.21039283](https://doi.org/10.5281/zenodo.21039283)).
 - **License:** Creative Commons Attribution 4.0 International ([`LICENSE.md`](./LICENSE.md)). Commercial use is permitted with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
 - **Links and Support:** [Latest Release](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology/releases/latest) · [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

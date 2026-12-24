@@ -1,3 +1,60 @@
+---
+type: Reference
+title: "I. Culture, Narrative, Ideology, and Collective Prediction Systems"
+description: "The meaning layer: culture as collective prediction infrastructure, narrative as compression, ideology as precision architecture, and institutions as stabilizers or cages."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - culture
+  - narrative
+  - ideology
+  - collective
+  - i-cpm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: canon-b-evm
+    resource: "/b-operational-epistemology-evidence-tiers-and-causal-humility.md"
+    title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+  - id: canon-c-pcl
+    resource: "/c-predictive-processing-active-inference-and-allostatic-control.md"
+    title: "C. Predictive Processing, Active Inference, and Allostatic Control"
+  - id: canon-d-nel
+    resource: "/d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md"
+    title: "D. Neuroenergetics, Metabolic Constraint, and the Cost of Cognition"
+  - id: canon-e-sct
+    resource: "/e-neuromodulation-endocrine-signaling-and-motivational-tuning.md"
+    title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
+  - id: canon-f-sdm
+    resource: "/f-stress-sleep-immunity-and-autonomic-state-dynamics.md"
+    title: "F. Stress, Sleep, Immunity, and Autonomic State Dynamics"
+  - id: canon-g-alm
+    resource: "/g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md"
+    title: "G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint"
+  - id: canon-h-sbm
+    resource: "/h-social-regulation-coalition-dynamics-status-shame-and-belonging.md"
+    title: "H. Social Regulation, Coalition Dynamics, Status, Shame, and Belonging"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-CPM"
+x-cd-volume: "Volume 3. H-J — Major Operating Domains II"
+---
 # I. Culture, Narrative, Ideology, and Collective Prediction Systems
 
 ## 1. Abstract
@@ -16,7 +73,7 @@ Report I rejects both extremes. Human brains are metabolically bounded predictor
 
 ## 3. Inherited Canon, Scope, and Foundational Thesis
 
-Report I scales Reports A–H into transgenerational macrostructures while enforcing strict interface discipline (`A-MBM`, `A-CLG`) and epistemic humility (`B-EVM`, `B-CWG`): collective prediction constructs are used as analytical frameworks, never as reified group minds or diagnostic slurs ("tribalism," "mass psychosis," "false consciousness"). It extends Report C's predictive engine (`C-PCL`) and Report D's metabolic ledger (`D-RST`) through one closed loop:
+Report I scales Reports A–H into transgenerational macrostructures while enforcing strict interface discipline (`A-MBM`, `A-CLG`) and epistemic humility (`B-EVM`, `B-CWG`): collective prediction constructs are used as analytical frameworks, never as reified group minds or diagnostic slurs ("tribalism," "mass psychosis," "false consciousness"). It extends [Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)'s predictive engine (`C-PCL`) and [Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)'s metabolic ledger (`D-RST`) through one closed loop:
 
 ```text
 [Shared Cultural Priors & ROEs]
@@ -35,7 +92,7 @@ Symbolic Cue ─► Narrative Frame ─► Identity / Group Appraisal ─► Mor
 
 **Foundational Thesis:** Culture is a collective prediction system that stabilizes shared reality by compressing uncertainty into narratives, identities, norms, moral emotions, institutional scripts, rituals, symbols, categories, and remembered histories. These systems lower cognitive and social costs by making action legible, but can also trap organisms in ideological attractors, polarization, identity foreclosure, and institutional scripts that override local evidence, bodily need, or repair.
 
-**Scope Boundary:** Report I owns culture, narrative compression, identity scripts, ideology, moral emotions, collective memory, anomie, and authority trust. Algorithmically engineered feeds, parasocial metrics, and platform capture follow in **Report J**; nonlinear phase transitions and institutional trust cascades follow in **Report K**; and individualized diagnostic guardrails plus full canon unification close the canon in **Report L**.
+**Scope Boundary:** Report I owns culture, narrative compression, identity scripts, ideology, moral emotions, collective memory, anomie, and authority trust. Algorithmically engineered feeds, parasocial metrics, and platform capture follow in **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**; nonlinear phase transitions and institutional trust cascades follow in **[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**; and individualized diagnostic guardrails plus full canon unification close the canon in **[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**.
 
 ---
 
@@ -88,16 +145,16 @@ Contemporary collective prediction reflects three durable post-2016 shifts now m
 
 | Cultural Element | Uncertainty Reduced | Behavior Permitted / Forbidden | Primary Emotional Fuel | Primary Failure Mode | Deepened In |
 |---|---|---|---|---|---|
-| **Narrative** | Causal & temporal event entropy | Authorized plot trajectories vs. dissenting causality | Hope, nostalgia, resentment | Narrative collapse under shock | Report J |
-| **Identity** | Intrapersonal policy & status ambiguity | Role-consistent acts vs. "not for people like us" | Pride, shame, guilt | Identity foreclosure or fragmentation | Report L |
-| **Ideology** | Epistemic & causal chaos | Certified in-group frames vs. out-group evidence | Outrage, purity disgust | Epistemic closure & strategic blindness | Report K |
-| **Ritual** | Interpersonal predictive entropy | Synchronized group action vs. idiosyncratic drift | Awe, elevation, solidarity | Empty formalism or synchronization loss | Report J |
-| **Institution** | Administrative & resource complexity | Standardized role compliance vs. uncertified acts | Deference, compliance anxiety | Hypocrisy, flattening, rigidity | Report K & Report L |
-| **Moral Emotion** | Immediate normative salience | Rapid sanction or repair vs. neutral apathy | Shame, guilt, anger, disgust | Chronic moral-threat loops | Report L |
-| **Collective Memory** | Historical & threat baseline ambiguity | Group defense/entitlement vs. conflicting archives | Grievance, triumph, mourning | Intergenerational trauma/revanchism loops | Report K |
-| **Authority** | Independent verification cost | Borrowing certified priors vs. unvetted claims | Epistemic trust, deference | Institutional capture & distrust cascades | Report K |
-| **Symbol & Category** | Semantic & perceptual complexity | Automated sorting & boundary recognition | Familiarity, defensive alarm | Symbolic overload; rigid boundary exclusion | Report J & Report L |
-| **Sacred Value** | Trade-off valuation complexity | Unconditional defense vs. utilitarian compromise | Awe, existential fury | Refusal of adaptive repair | Report K |
+| **Narrative** | Causal & temporal event entropy | Authorized plot trajectories vs. dissenting causality | Hope, nostalgia, resentment | Narrative collapse under shock | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) |
+| **Identity** | Intrapersonal policy & status ambiguity | Role-consistent acts vs. "not for people like us" | Pride, shame, guilt | Identity foreclosure or fragmentation | [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Ideology** | Epistemic & causal chaos | Certified in-group frames vs. out-group evidence | Outrage, purity disgust | Epistemic closure & strategic blindness | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Ritual** | Interpersonal predictive entropy | Synchronized group action vs. idiosyncratic drift | Awe, elevation, solidarity | Empty formalism or synchronization loss | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) |
+| **Institution** | Administrative & resource complexity | Standardized role compliance vs. uncertified acts | Deference, compliance anxiety | Hypocrisy, flattening, rigidity | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) & [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Moral Emotion** | Immediate normative salience | Rapid sanction or repair vs. neutral apathy | Shame, guilt, anger, disgust | Chronic moral-threat loops | [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Collective Memory** | Historical & threat baseline ambiguity | Group defense/entitlement vs. conflicting archives | Grievance, triumph, mourning | Intergenerational trauma/revanchism loops | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Authority** | Independent verification cost | Borrowing certified priors vs. unvetted claims | Epistemic trust, deference | Institutional capture & distrust cascades | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
+| **Symbol & Category** | Semantic & perceptual complexity | Automated sorting & boundary recognition | Familiarity, defensive alarm | Symbolic overload; rigid boundary exclusion | [Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md) & [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md) |
+| **Sacred Value** | Trade-off valuation complexity | Unconditional defense vs. utilitarian compromise | Awe, existential fury | Refusal of adaptive repair | [Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md) |
 
 *(Transmission Pathways: **Natural Pedagogy**, **Imitation**, **Prestige Bias**, **Conformity Bias**, **Punishment Bias**, **Ritual Entrainment**, **Schooling**, **Apprenticeship**, **Family Storytelling**, **Peer Correction**, **Institutional Onboarding**, **Mass Media**, **Propaganda**, and **Algorithmic Repetition** [deepened in Report J].)*
 
@@ -174,11 +231,11 @@ Every cultural arena (**Family Tradition, Religion, Profession, School, Nation, 
 
 | Failure Mode | Mechanism | AI / Analytical Manifestation | Canon Repair Move (`I-CPM` / `I-IAT` / `I-MEE` / `I-ANM`) |
 |---|---|---|---|
-| **Group-Mind Mysticism** | Treating culture as an eerie collective brain above individuals | "The collective subconscious of society decided to panic." | Enforce Report A interface routing + `I-CPM`: trace exact narratives, media streams, rituals, and institutional scripts. |
+| **Group-Mind Mysticism** | Treating culture as an eerie collective brain above individuals | "The collective subconscious of society decided to panic." | Enforce [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md) interface routing + `I-CPM`: trace exact narratives, media streams, rituals, and institutional scripts. |
 | **Lazy Slur Explanations** | Using "tribalism," "brainwashing," "delusion," or "false consciousness" | "Voters are just brainwashed by tribalism and mass psychosis." | Replace with exact mechanisms (`I-CPM`, `I-IAT`): coalition-protective alignment, conformity/prestige bias, restricted counterevidence, exit penalties. |
 | **One-Sided Romanticism or Demonization** | Seeing culture purely as healing scaffold or purely as oppressive cage | "Tradition always heals" OR "All institutions are pure cages." | Run `I-ANM` Scaffold-vs-Cage audit: specify both predictive subsidies and dignity/exit constraints. |
 | **Stated-Belief Literalism** | Reading survey scores or public slogans as pure private epistemology | "Poll X proves 40% of people literally hold clinical delusions." | Apply `I-ANM` Cultural Proxy Guardrails: separate coalition signaling/trolling/safety compliance from enacted behavior. |
-| **Flattening Material Power into Vibes** | Treating structural resource conflicts as mere narrative misunderstandings | "Workers and management just need a better shared story." | Pair `I-MEE` Institutional Scripts with Report G/L material constraint audits—narratives do not erase real resource asymmetries. |
+| **Flattening Material Power into Vibes** | Treating structural resource conflicts as mere narrative misunderstandings | "Workers and management just need a better shared story." | Pair `I-MEE` Institutional Scripts with [Report G](./g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md)/L material constraint audits—narratives do not erase real resource asymmetries. |
 
 ---
 
@@ -198,7 +255,7 @@ Every cultural arena (**Family Tradition, Religion, Profession, School, Nation, 
 
 ## 10. Boundary Discipline: What Report I Owns vs. Later Reports
 
-Report I owns **culture as collective prediction infrastructure, narrative compression, identity scripts, ideological attractors, moral emotions, institutional scripts, collective memory, anomie, and polarization** (`I-CPM`..`I-ANM`). It hands off directly to **Report J**, which examines what happens when profit-optimized **digital attention ecologies and algorithmic recommendation systems** hijack narrative velocity, moral precision weighting, social scoreboards, and parasocial belonging.
+Report I owns **culture as collective prediction infrastructure, narrative compression, identity scripts, ideological attractors, moral emotions, institutional scripts, collective memory, anomie, and polarization** (`I-CPM`..`I-ANM`). It hands off directly to **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**, which examines what happens when profit-optimized **digital attention ecologies and algorithmic recommendation systems** hijack narrative velocity, moral precision weighting, social scoreboards, and parasocial belonging.
 
 ---
 
@@ -224,7 +281,7 @@ Report I owns **culture as collective prediction infrastructure, narrative compr
 
 ## 13. What Report I Gives the Canon
 
-Report I installs the **meaning and collective-prediction layer** (`I-CPM`, `I-IAT`, `I-MEE`, `I-ANM`) scaling individual and coalition dynamics up to civilizational narratives, ideologies, and institutions. It hands off directly to **Report J**, which closes Volume 3 by dissecting how commercial **digital attention ecologies and algorithmic capture** accelerate and deform these very cultural and attentional loops.
+Report I installs the **meaning and collective-prediction layer** (`I-CPM`, `I-IAT`, `I-MEE`, `I-ANM`) scaling individual and coalition dynamics up to civilizational narratives, ideologies, and institutions. It hands off directly to **[Report J](./j-digital-attention-ecologies-algorithmic-capture-and-platform-shaped-cognition.md)**, which closes Volume 3 by dissecting how commercial **digital attention ecologies and algorithmic capture** accelerate and deform these very cultural and attentional loops.
 
 ---
 

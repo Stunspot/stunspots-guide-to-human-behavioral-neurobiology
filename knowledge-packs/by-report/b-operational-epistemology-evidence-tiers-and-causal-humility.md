@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "B. Operational Epistemology, Evidence Tiers, and Causal Humility"
+description: "The evidence discipline: how to keep formal models, empirical findings, proxy measures, clinical claims, and speculative synthesis from collapsing into one big confident soup."
+tags:
+  - behavioral-neurobiology
+  - adaptive-regulation
+  - operational
+  - epistemology
+  - evidence
+  - tiers
+  - b-evm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-mbm
+    resource: "/a-field-ontology-levels-of-analysis-and-causal-boundaries.md"
+    title: "A. Field Ontology, Levels of Analysis, and Causal Boundaries"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039283"
+    title: "Stunspot's Guide to Human Behavioral Neurobiology (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Human Behavioral Neurobiology"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-EVM"
+x-cd-volume: "Volume 1. A-D — Foundations of Adaptive Regulation"
+---
 # B. Operational Epistemology, Evidence Tiers, and Causal Humility
 
 ## 1. Abstract
@@ -16,7 +52,7 @@ Report B enforces **evidentiary matching**: every claim in Reports C through L�
 
 ## 3. Inherited Canon and Foundational Thesis
 
-From **Report A**, this report inherits the multiscale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): human behavior unfolds across micro, meso, and macro scales linked by concrete interfaces rather than sovereign single-level causes. Report B now supplies the **epistemic calibration** that tells an assistant when constructs like Markov blankets, active inference, heritability, fMRI BOLD maps, or cortisol assays function as literal mechanisms, formal models, measurement proxies, or heuristic metaphors.
+From **[Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)**, this report inherits the multiscale ontology (`A-MBM`) and cross-level causal grammar (`A-CLG`): human behavior unfolds across micro, meso, and macro scales linked by concrete interfaces rather than sovereign single-level causes. Report B now supplies the **epistemic calibration** that tells an assistant when constructs like Markov blankets, active inference, heritability, fMRI BOLD maps, or cortisol assays function as literal mechanisms, formal models, measurement proxies, or heuristic metaphors.
 
 **Foundational Thesis:** In complex adaptive human systems, warranted explanation requires matching claim strength to evidence type, causal level, timescale, population base rate, ecological context, and proxy validity—never letting formal elegance, imaging aesthetics, or aggregate statistics substitute for mediating causal proof.
 
@@ -112,8 +148,8 @@ An evidence stream is authoritative *only* for the level of analysis it directly
 |---|---|---|
 | "This study proves that..." | "Convergent evidence indicates..." / "Within this design, exposure X was associated with..." | Empirical science builds probabilistic, bounded models rather than context-free proofs. |
 | "The brain is hardwired to..." | "Conserved neurobiological architectures establish a plastic developmental bias toward..." | "Hardwired" erases neuroplasticity, cultural scaffolding, and gene–environment interplay. |
-| "Your reptilian brain took over." | "Acute threat shifted control toward rapid subcortical/habitual mobilization while impairing PFC regulation." | Retires the debunked triune-brain evolutionary myth (Report A). |
-| "Left-brained vs. right-brained thinkers" | "Distributed bilateral network recruitment varying by task and training" | Retires the debunked hemispheric personality myth (Report A). |
+| "Your reptilian brain took over." | "Acute threat shifted control toward rapid subcortical/habitual mobilization while impairing PFC regulation." | Retires the debunked triune-brain evolutionary myth ([Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)). |
+| "Left-brained vs. right-brained thinkers" | "Distributed bilateral network recruitment varying by task and training" | Retires the debunked hemispheric personality myth ([Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md)). |
 | "Dopamine causes pleasure / addiction." | "Dopaminergic signaling tracks reward prediction errors, incentive salience, and effort valuation across specific pathways." | Separates wanting/learning from hedonic liking and prevents chemical reductionism. |
 | "Serotonin is the happiness chemical." | "Serotonergic pathways modulate behavioral restraint, temporal horizon, aversive processing, and coping plasticity." | Retires the oversimplified single-chemical mood model. |
 | "Trauma permanently rewires the brain." | "Severe or chronic adversity can durably calibrate threat priors, autonomic baselines, and circuit plasticity, though recalibration remains possible." | Replaces fatalistic hardware metaphors with bidirectional allostatic plasticity. |
@@ -197,7 +233,7 @@ Before advancing any cross-scale behavioral claim, verify all 10 checkpoints:
 5. **Interface Routing for Social Forces:** Macro institutions affect biology only through concrete material, sensory, and relational channels.
 6. **Developmental & Ecological Scope Checks:** Always contextualize biological findings by age, history, and niche.
 7. **Explanatory Model ≠ Intervention Readiness:** Mechanistic plausibility never substitutes for safety and efficacy testing.
-8. **No Trait Claims from State Data:** Acute snapshots cannot establish permanent traits (deepened in Report L).
+8. **No Trait Claims from State Data:** Acute snapshots cannot establish permanent traits (deepened in [Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)).
 9. **Pathology Boundary Discipline:** Never label a pattern as clinical pathology without functional impairment, duration, and qualified clinical standards.
 10. **No Moralization Dressed as Biology:** Never use neuroscience vocabulary to disguise normative preferences as natural law.
 11. **Retire "The Brain Does X" Anthropomorphism:** Locate agency at the coupled organism-in-niche level.
@@ -259,7 +295,7 @@ When credible studies conflict, **never average contradictions into mush or cher
 
 ## 13. Boundary Discipline: What Report B Owns vs. Later Reports
 
-Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk discipline, and ethical speech boundaries**. It does **not** supply the detailed predictive-control mechanics (**Report C**), metabolic budgets (**Report D**), chemical tuning parameters (**Report E**), state dynamics (**Report F**), ecological/social/cultural/digital dynamics (**Reports G–J**), nonlinear collapse dynamics (**Report K**), or the individualized state–trait differential workflow and runtime unification (**Report L**). All subsequent reports (C through L) inherit `B-EVM`, `B-CWG`, `B-PRX`, and `B-EVL` as binding epistemic guardrails.
+Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk discipline, and ethical speech boundaries**. It does **not** supply the detailed predictive-control mechanics (**[Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)**), metabolic budgets (**[Report D](./d-neuroenergetics-metabolic-constraint-and-the-cost-of-cognition.md)**), chemical tuning parameters (**[Report E](./e-neuromodulation-endocrine-signaling-and-motivational-tuning.md)**), state dynamics (**[Report F](./f-stress-sleep-immunity-and-autonomic-state-dynamics.md)**), ecological/social/cultural/digital dynamics (**Reports G–J**), nonlinear collapse dynamics (**[Report K](./k-feedback-loops-phase-transitions-and-systemic-failure-modes.md)**), or the individualized state–trait differential workflow and runtime unification (**[Report L](./l-statetrait-differentiation-differential-mapping-and-diagnostic-guardrails.md)**). All subsequent reports (C through L) inherit `B-EVM`, `B-CWG`, `B-PRX`, and `B-EVL` as binding epistemic guardrails.
 
 ---
 
@@ -285,7 +321,7 @@ Report B owns the canon's **evidentiary rules, claim-warrant grammar, proxy-risk
 
 ## 16. What Report B Gives the Canon
 
-Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG`, `B-PRX`, `B-EVL`). It prevents the multiscale ontology of Report A from sliding into overconfident systems storytelling and hands off calibrated rules directly to **Report C**, which builds the canon's predictive-processing, active-inference, and allostatic control engine.
+Report B installs the canon's **epistemic immune architecture** (`B-EVM`, `B-CWG`, `B-PRX`, `B-EVL`). It prevents the multiscale ontology of [Report A](./a-field-ontology-levels-of-analysis-and-causal-boundaries.md) from sliding into overconfident systems storytelling and hands off calibrated rules directly to **[Report C](./c-predictive-processing-active-inference-and-allostatic-control.md)**, which builds the canon's predictive-processing, active-inference, and allostatic control engine.
 
 ---
 
