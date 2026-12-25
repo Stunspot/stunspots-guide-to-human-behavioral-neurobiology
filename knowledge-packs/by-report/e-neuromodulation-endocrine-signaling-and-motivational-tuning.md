@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "E. Neuromodulation, Endocrine Signaling, and Motivational Tuning"
-description: "The chemical tuning-board: dopamine, norepinephrine, serotonin, acetylcholine, oxytocin, opioids, endocrine hormones, metabolic signals, and cytokines as control parameters rather than simplistic \"mood chemicals.\"."
+description: "The chemical tuning-board: dopamine, norepinephrine, serotonin, acetylcholine, oxytocin, opioids, endocrine hormones, metabolic signals, and cytokines as control parameters rather than simplistic \"mood chemicals.\""
 tags:
   - behavioral-neurobiology
   - adaptive-regulation
