@@ -1,0 +1,43 @@
+{
+  "title": "Stunspot's Guide to Human Behavioral Neurobiology",
+  "description": "A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "human-behavioral-neurobiology",
+    "behavioral-neurobiology",
+    "adaptive-regulation",
+    "predictive-processing",
+    "active-inference",
+    "allostasis",
+    "social-baseline-theory",
+    "behavioral-ecology",
+    "culture-and-cognition",
+    "digital-attention-ecologies",
+    "diagnostic-guardrails",
+    "rag",
+    "knowledge-systems",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

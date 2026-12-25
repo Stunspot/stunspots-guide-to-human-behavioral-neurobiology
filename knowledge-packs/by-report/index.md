@@ -18,7 +18,7 @@ x-cd-repository: "https://github.com/Stunspot/stunspots-guide-to-human-behaviora
 
 # Volume 2. E-G — Major Operating Domains I
 
-* [E. Neuromodulation, Endocrine Signaling, and Motivational Tuning](e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) - The chemical tuning-board: dopamine, norepinephrine, serotonin, acetylcholine, oxytocin, opioids, endocrine hormones, metabolic signals, and cytokines as control parameters rather than simplistic "mood chemicals.".
+* [E. Neuromodulation, Endocrine Signaling, and Motivational Tuning](e-neuromodulation-endocrine-signaling-and-motivational-tuning.md) - The chemical tuning-board: dopamine, norepinephrine, serotonin, acetylcholine, oxytocin, opioids, endocrine hormones, metabolic signals, and cytokines as control parameters rather than simplistic "mood chemicals."
 * [F. Stress, Sleep, Immunity, and Autonomic State Dynamics](f-stress-sleep-immunity-and-autonomic-state-dynamics.md) - The organism-state layer: stress physiology, sleep architecture, immune signaling, autonomic state shifts, and recovery dynamics.
 * [G. Behavioral Ecology, Affordance Landscapes, and Decision Under Constraint](g-behavioral-ecology-affordance-landscapes-and-decision-under-constraint.md) - The action ecology: behavior as policy selection under scarcity, affordance structure, cost gradients, risk, uncertainty, and environmental constraint.
 
